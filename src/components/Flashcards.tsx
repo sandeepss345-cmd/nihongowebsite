@@ -1,0 +1,292 @@
+import { useState, useEffect, useCallback } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import type { VocabItem } from '../types'
+
+const SVG_BGS = [
+  `<svg viewBox="0 0 440 260" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="g" cx="50%" cy="40%"><stop offset="0%" stop-color="#fdf0f5"/><stop offset="100%" stop-color="#e8dbc4"/></radialGradient></defs><rect width="440" height="260" fill="url(#g)"/><path d="M220 255 L220 120 M220 130 L170 80 M220 125 L270 75 M220 140 L185 105 M220 135 L255 100" stroke="#a67832" stroke-width="3" fill="none" opacity="0.2" stroke-linecap="round"/><circle cx="165" cy="68" r="32" fill="#d4708a" opacity="0.25"/><circle cx="218" cy="52" r="36" fill="#b8506e" opacity="0.2"/><circle cx="272" cy="62" r="30" fill="#d4708a" opacity="0.25"/><circle cx="192" cy="92" r="22" fill="#e89aaf" opacity="0.18"/><circle cx="248" cy="88" r="22" fill="#d4708a" opacity="0.18"/></svg>`,
+  `<svg viewBox="0 0 440 260" xmlns="http://www.w3.org/2000/svg"><rect width="440" height="260" fill="#1a0e14"/><rect x="90" y="42" width="260" height="20" fill="#c0392b" opacity="0.5" rx="3"/><rect x="108" y="70" width="224" height="13" fill="#c0392b" opacity="0.35" rx="2"/><rect x="113" y="83" width="16" height="177" fill="#c0392b" opacity="0.35" rx="2"/><rect x="311" y="83" width="16" height="177" fill="#c0392b" opacity="0.35" rx="2"/><path d="M78 42 Q220 8 362 42" stroke="#ff5c8a" stroke-width="1.5" fill="none" opacity="0.5"/></svg>`,
+  `<svg viewBox="0 0 440 260" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8dbc4"/><stop offset="100%" stop-color="#e4d4ba"/></linearGradient></defs><rect width="440" height="260" fill="url(#sky)"/><path d="M220 30 L55 230 L385 230 Z" fill="#3a2214" opacity="0.06"/><path d="M220 30 L188 100 L252 100 Z" fill="white" opacity="0.7"/><path d="M220 30 L55 230 L385 230 Z" stroke="#d4708a" stroke-width="1.5" fill="none" opacity="0.25"/></svg>`,
+]
+
+const BG_URLS = SVG_BGS.map(s => `data:image/svg+xml;base64,${btoa(s)}`)
+
+interface Props { vocab: VocabItem[]; dark?: boolean }
+
+export default function Flashcards({ vocab }: Props) {
+  const [idx, setIdx] = useState(0)
+  const [flipped, setFlipped] = useState(false)
+  const [dir, setDir] = useState(1)
+  const [glitch, setGlitch] = useState(false)
+
+  if (!vocab.length) return <Empty msg="No vocabulary for this lesson." />
+
+  const item = vocab[idx]
+  const pct = ((idx + 1) / vocab.length) * 100
+  const bgUrl = BG_URLS[idx % BG_URLS.length]
+
+  const go = useCallback((d: number) => {
+    setDir(d)
+    setFlipped(false)
+    setTimeout(() => setIdx(i => (i + d + vocab.length) % vocab.length), 80)
+  }, [vocab.length])
+
+  function handleFlip() {
+    if (!flipped) {
+      setGlitch(true)
+      setTimeout(() => { setGlitch(false); setFlipped(true) }, 200)
+    } else {
+      setFlipped(false)
+    }
+  }
+
+  // Keyboard navigation
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'ArrowLeft') go(-1)
+      if (e.key === 'ArrowRight') go(1)
+      if (e.key === ' ') { e.preventDefault(); handleFlip() }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [go, flipped])
+
+  return (
+    <div style={s.wrap}>
+      <div style={s.header}>
+        <div>
+          <div style={s.title}>語彙 · Vocabulary</div>
+          <div style={s.sub}>Tap the card to reveal meaning</div>
+        </div>
+        <div style={s.counter}>
+          <span style={s.cNum}>{idx + 1}</span>
+          <span style={s.cOf}>/{vocab.length}</span>
+        </div>
+      </div>
+
+      {/* Progress */}
+      <div style={s.track}>
+        <motion.div style={s.fill} animate={{ width: pct + '%' }} transition={{ duration: 0.35 }} />
+      </div>
+
+      {/* 3D Card */}
+      <div style={s.cardOuter} className="perspective-1000">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={idx}
+            initial={{ opacity: 0, x: dir * 70 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -dir * 70 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            style={{ width: '100%', perspective: '1200px' }}
+          >
+            <motion.div
+              onClick={handleFlip}
+              animate={{ 
+                rotateY: flipped ? 180 : 0, 
+                rotateX: flipped ? -5 : 0,
+                scale: flipped ? 1.08 : 1, y: flipped ? -15 : 0 
+              }}
+              transition={{ duration: 0.7, type: 'spring', stiffness: 160, damping: 14 }}
+              style={{
+                width: '100%', minHeight: '320px', position: 'relative',
+                transformStyle: 'preserve-3d', cursor: 'pointer',
+              }}
+            >
+              {/* Front face */}
+              <motion.div
+                whileHover={{ scale: 1.02, y: -6, boxShadow: '0 30px 60px rgba(255,92,138,0.25)' }}
+                whileTap={{ scale: 0.99 }}
+                style={{
+                  ...s.cardFace,
+                  backgroundImage: `url("${bgUrl}")`,
+                  backgroundSize: 'cover', backgroundPosition: 'center',
+                  backfaceVisibility: 'hidden',
+                  position: 'absolute', inset: 0,
+                }}
+              >
+                <div style={{ ...s.overlay, background: 'rgba(255,255,255,0.75)' }} />
+
+                {/* Glitch effect on flip */}
+                {glitch && <>
+                  <div style={s.glitch1} />
+                  <div style={s.glitch2} />
+                  <div style={s.scanPass} />
+                </>}
+
+                {/* Scan line */}
+                <motion.div
+                  style={s.scanLine}
+                  animate={{ y: ['-100%', '250%'] }}
+                  transition={{ duration: 4, repeat: Infinity, repeatDelay: 3, ease: 'linear' }}
+                />
+
+                <div style={s.cardBody}>
+                  <motion.div
+                    initial={{ scale: 0.4, opacity: 0 }}
+                    animate={{ scale: 1, opacity: 1 }}
+                    transition={{ delay: 0.05, type: 'spring', stiffness: 200 }}
+                    style={s.emoji}
+                  >
+                    {item.emoji || '🌸'}
+                  </motion.div>
+                  <div style={s.word}>{item.word}</div>
+                  {item.reading && <div style={s.reading}>{item.reading}</div>}
+                  <div style={s.hint}>
+                    <span style={s.dotSmall} />tap to reveal<span style={s.dotSmall} />
+                  </div>
+                </div>
+
+                <div style={s.cTL} /><div style={s.cBR} />
+              </motion.div>
+
+              {/* Back face */}
+              <motion.div
+                style={{
+                  ...s.cardFace,
+                  background: 'linear-gradient(135deg, var(--bg-card), var(--bg-card2))',
+                  backfaceVisibility: 'hidden',
+                  transform: 'rotateY(180deg)',
+                  position: 'absolute', inset: 0,
+                }}
+              >
+                <div style={{ ...s.overlay, background: 'rgba(239,227,206,0.92)' }} />
+                
+                <div style={s.cardBody}>
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.5, filter: 'blur(10px)' }}
+                    animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+                    transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                    style={s.meaning}
+                  >{item.meaning}</motion.div>
+                  <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} style={s.wordBack}>
+                    {item.word}
+                  </motion.div>
+                  <motion.div initial={{ opacity: 0 }} animate={{ opacity: 0.6 }} transition={{ delay: 0.18 }} style={s.emojiSmall}>
+                    {item.emoji}
+                  </motion.div>
+                  {['RECOGNIZED', 'MEANING LOADED', '✓ VERIFIED'].map((t, i) => (
+                    <motion.div key={t} initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.25 + i * 0.08 }} style={s.techLine}>{t}</motion.div>
+                  ))}
+                </div>
+
+                <div style={s.cTL} /><div style={s.cBR} />
+              </motion.div>
+            </motion.div>
+          </motion.div>
+        </AnimatePresence>
+      </div>
+
+      {/* Controls */}
+      <div style={s.controls}>
+        <motion.button whileHover={{ x: -4 }} whileTap={{ scale: 0.95 }} onClick={() => go(-1)} style={s.navBtn}>← 前</motion.button>
+        <motion.button whileHover={{ scale: 1.07 }} whileTap={{ scale: 0.93 }} onClick={handleFlip} style={s.flipBtn}>
+          {flipped ? '↩ Hide' : '↩ Flip'}
+        </motion.button>
+        <motion.button whileHover={{ x: 4 }} whileTap={{ scale: 0.95 }} onClick={() => go(1)} style={s.navBtn}>次 →</motion.button>
+      </div>
+
+      {/* Dots */}
+      <div style={s.dots}>
+        {vocab.slice(0, 30).map((_, i) => (
+          <motion.div
+            key={i}
+            onClick={() => { setDir(i > idx ? 1 : -1); setIdx(i); setFlipped(false) }}
+            animate={{ width: i === idx ? 22 : 6, background: i === idx ? 'var(--sakura-dark)' : 'var(--sakura-pale)' }}
+            style={s.dot2}
+          />
+        ))}
+      </div>
+      <p style={s.keyHint}>← → arrow keys · space to flip</p>
+    </div>
+  )
+}
+
+export function Empty({ msg, dark }: { msg: string; dark?: boolean }) {
+  return (
+    <div style={{
+      color: dark ? 'rgba(255,255,255,0.3)' : 'var(--text-light)',
+      padding: '3rem', textAlign: 'center', fontFamily: 'DM Sans, sans-serif',
+    }}>{msg}</div>
+  )
+}
+
+const s: Record<string, React.CSSProperties> = {
+  wrap: { 
+    display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.25rem', 
+    background: 'radial-gradient(circle at top right, rgba(255,92,138,0.05), transparent 60%), radial-gradient(circle at bottom left, rgba(255,200,0,0.05), transparent 60%)',
+    padding: '2.5rem', borderRadius: '32px', position: 'relative', overflow: 'hidden',
+    boxShadow: 'inset 0 0 100px rgba(0,0,0,0.03)',
+  },
+  header: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', width: '100%' },
+  title: { fontFamily: 'Cormorant Garamond, serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
+  sub: { fontSize: '0.72rem', color: 'var(--text-light)', letterSpacing: '1px' },
+  counter: { display: 'flex', alignItems: 'baseline', gap: '2px' },
+  cNum: { fontFamily: 'Cormorant Garamond, serif', fontSize: '2rem', fontWeight: 600, color: 'var(--sakura-dark)' },
+  cOf: { fontSize: '1rem', color: 'var(--text-light)' },
+  track: { width: '100%', height: '3px', background: 'var(--bg-deep)', borderRadius: '4px', overflow: 'hidden' },
+  fill: { height: '100%', background: 'linear-gradient(90deg, var(--sakura), var(--gold))', borderRadius: '4px', boxShadow: '0 0 12px var(--sakura-glow)' },
+  cardOuter: { width: '100%', maxWidth: '480px' },
+  cardFace: {
+    width: '100%', height: '100%', borderRadius: '22px', 
+    boxShadow: '0 28px 80px rgba(26,14,6,0.14)',
+    border: '1px solid rgba(212,112,138,0.18)',
+    display: 'flex', alignItems: 'center', justifyContent: 'center',
+    overflow: 'hidden',
+  },
+  overlay: { position: 'absolute', inset: 0, transition: 'background 0.3s' },
+  glitch1: {
+    position: 'absolute', inset: 0, zIndex: 5,
+    background: 'rgba(212,112,138,0.12)',
+    animation: 'glitch-clip 0.2s steps(1) infinite',
+    pointerEvents: 'none',
+  },
+  glitch2: {
+    position: 'absolute', inset: 0, zIndex: 5,
+    background: 'rgba(166,120,50,0.08)',
+    animation: 'glitch-clip 0.14s steps(1) infinite reverse',
+    pointerEvents: 'none',
+  },
+  scanPass: {
+    position: 'absolute', left: 0, right: 0, height: '100%',
+    background: 'linear-gradient(transparent 40%, rgba(212,112,138,0.06) 50%, transparent 60%)',
+    animation: 'scan-line 0.2s linear',
+    pointerEvents: 'none', zIndex: 4,
+  },
+  scanLine: {
+    position: 'absolute', left: 0, right: 0, height: '60px',
+    background: 'linear-gradient(transparent, rgba(212,112,138,0.04), transparent)',
+    pointerEvents: 'none', zIndex: 1,
+  },
+  cardBody: {
+    position: 'relative', zIndex: 2, display: 'flex', flexDirection: 'column',
+    alignItems: 'center', gap: '0.8rem', padding: '2.5rem',
+  },
+  emoji: { fontSize: '3.8rem', lineHeight: 1, filter: 'drop-shadow(0 4px 15px rgba(212,112,138,0.5))' },
+  word: { fontFamily: 'Noto Serif JP, serif', fontSize: '2.4rem', fontWeight: 400, color: 'var(--text-main)', textAlign: 'center' },
+  reading: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.85rem', color: 'var(--text-light)' },
+  hint: { display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.68rem', color: 'var(--text-light)', letterSpacing: '2px' },
+  dotSmall: { width: '4px', height: '4px', borderRadius: '50%', background: 'var(--sakura)', display: 'inline-block' },
+  meaning: { fontFamily: 'Cormorant Garamond, serif', fontSize: '2.2rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center' },
+  wordBack: { fontFamily: 'Noto Serif JP, serif', fontSize: '1rem', color: 'var(--text-mid)' },
+  emojiSmall: { fontSize: '1.5rem' },
+  techLine: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.55rem', color: 'var(--gold)', letterSpacing: '2px', opacity: 0.7 },
+  cTL: { position: 'absolute', top: 14, left: 14, width: 20, height: 20, borderTop: '1.5px solid rgba(166,120,50,0.35)', borderLeft: '1.5px solid rgba(166,120,50,0.35)' },
+  cBR: { position: 'absolute', bottom: 14, right: 14, width: 20, height: 20, borderBottom: '1.5px solid rgba(166,120,50,0.35)', borderRight: '1.5px solid rgba(166,120,50,0.35)' },
+  controls: { display: 'flex', gap: '1rem', alignItems: 'center' },
+  navBtn: {
+    background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--sakura-dark)',
+    padding: '8px 24px', borderRadius: '40px', cursor: 'pointer',
+    fontFamily: 'DM Sans, sans-serif', fontSize: '0.9rem', fontWeight: 500,
+    boxShadow: 'var(--shadow-card)',
+  },
+  flipBtn: {
+    background: 'var(--ink)', color: 'var(--bg-card)',
+    padding: '10px 32px', border: 'none', borderRadius: '40px', cursor: 'pointer',
+    fontFamily: 'DM Sans, sans-serif', fontSize: '0.9rem', fontWeight: 500,
+    boxShadow: '0 6px 22px rgba(26,14,6,0.25)',
+  },
+  dots: { display: 'flex', gap: '4px', alignItems: 'center', flexWrap: 'wrap', justifyContent: 'center', maxWidth: '340px' },
+  dot2: { height: '6px', borderRadius: '10px', cursor: 'pointer' },
+  keyHint: { fontSize: '0.6rem', color: 'var(--text-light)', fontFamily: 'JetBrains Mono, monospace', textAlign: 'center' },
+}

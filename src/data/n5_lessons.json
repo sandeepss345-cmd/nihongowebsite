@@ -1,0 +1,4012 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 — はじめまして",
+      "topic": "Introductions",
+      "vocabulary": [
+        {
+          "word": "わたし",
+          "meaning": "I / Me",
+          "emoji": "🙋"
+        },
+        {
+          "word": "あなた",
+          "meaning": "You",
+          "emoji": "👉"
+        },
+        {
+          "word": "あのひと",
+          "meaning": "That person",
+          "emoji": "🧑"
+        },
+        {
+          "word": "せんせい",
+          "meaning": "Teacher",
+          "emoji": "👨‍🏫"
+        },
+        {
+          "word": "きょうし",
+          "meaning": "Teacher (profession)",
+          "emoji": "📖"
+        },
+        {
+          "word": "がくせい",
+          "meaning": "Student",
+          "emoji": "🎓"
+        },
+        {
+          "word": "かいしゃいん",
+          "meaning": "Company employee",
+          "emoji": "💼"
+        },
+        {
+          "word": "いしゃ",
+          "meaning": "Doctor",
+          "emoji": "🩺"
+        },
+        {
+          "word": "けんきゅうしゃ",
+          "meaning": "Researcher",
+          "emoji": "🔬"
+        },
+        {
+          "word": "エンジニア",
+          "meaning": "Engineer",
+          "emoji": "⚙️"
+        },
+        {
+          "word": "だいがく",
+          "meaning": "University",
+          "emoji": "🏛️"
+        },
+        {
+          "word": "びょういん",
+          "meaning": "Hospital",
+          "emoji": "🏥"
+        },
+        {
+          "word": "でんき",
+          "meaning": "Electricity / Electric",
+          "emoji": "⚡"
+        },
+        {
+          "word": "なまえ",
+          "meaning": "Name",
+          "emoji": "📛"
+        },
+        {
+          "word": "くに",
+          "meaning": "Country",
+          "emoji": "🌍"
+        },
+        {
+          "word": "なんさい",
+          "meaning": "How old?",
+          "emoji": "🎂"
+        },
+        {
+          "word": "はい",
+          "meaning": "Yes",
+          "emoji": "✅"
+        },
+        {
+          "word": "いいえ",
+          "meaning": "No",
+          "emoji": "❌"
+        },
+        {
+          "word": "そうです",
+          "meaning": "That's right",
+          "emoji": "👍"
+        },
+        {
+          "word": "どうぞよろしく",
+          "meaning": "Nice to meet you",
+          "emoji": "🤝"
+        },
+        {
+          "word": "わたし ✨",
+          "meaning": "I / Me",
+          "emoji": "🙋"
+        },
+        {
+          "word": "あなた ✨",
+          "meaning": "You",
+          "emoji": "👉"
+        },
+        {
+          "word": "あのひと ✨",
+          "meaning": "That person",
+          "emoji": "🧑"
+        },
+        {
+          "word": "せんせい ✨",
+          "meaning": "Teacher",
+          "emoji": "👨‍🏫"
+        },
+        {
+          "word": "きょうし ✨",
+          "meaning": "Teacher (profession)",
+          "emoji": "📖"
+        },
+        {
+          "word": "がくせい ✨",
+          "meaning": "Student",
+          "emoji": "🎓"
+        },
+        {
+          "word": "かいしゃいん ✨",
+          "meaning": "Company employee",
+          "emoji": "💼"
+        },
+        {
+          "word": "いしゃ ✨",
+          "meaning": "Doctor",
+          "emoji": "🩺"
+        },
+        {
+          "word": "けんきゅうしゃ ✨",
+          "meaning": "Researcher",
+          "emoji": "🔬"
+        },
+        {
+          "word": "エンジニア ✨",
+          "meaning": "Engineer",
+          "emoji": "⚙️"
+        },
+        {
+          "word": "だいがく ✨",
+          "meaning": "University",
+          "emoji": "🏛️"
+        },
+        {
+          "word": "びょういん ✨",
+          "meaning": "Hospital",
+          "emoji": "🏥"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "N1 は N2 です",
+          "explanation": "This is the fundamental Japanese sentence structure meaning 'N1 is N2'. は (wa) marks the topic, and です (desu) is the polite copula meaning 'to be'. This pattern is used to identify or describe what something or someone is.",
+          "examples": [
+            "わたしは がくせいです。— I am a student.",
+            "あのひとは せんせいです。— That person is a teacher.",
+            "これは ほんです。— This is a book.",
+            "かれは いしゃです。— He is a doctor.",
+            "わたしの なまえは さくらです。— My name is Sakura.",
+            "ミラーさんは アメリカじんです。— Mr. Miller is American.",
+            "やまださんは かいしゃいんです。— Mr. Yamada is a company employee.",
+            "これは でんきです。— This is electricity/an electrical item.",
+            "あのかたは けんきゅうしゃです。— That person is a researcher.",
+            "わたしは エンジニアです。— I am an engineer."
+          ]
+        },
+        {
+          "point": "N1 は N2 じゃ ありません",
+          "explanation": "The polite negative form of です. Used to say 'N1 is NOT N2'. じゃありません (ja arimasen) is the standard negative. More formal speech uses ではありません (de wa arimasen).",
+          "examples": [
+            "わたしは せんせいじゃ ありません。— I am not a teacher.",
+            "これは ほんじゃ ありません。— This is not a book.",
+            "かれは がくせいじゃ ありません。— He is not a student.",
+            "ここは びょういんじゃ ありません。— This is not a hospital.",
+            "わたしは にほんじんじゃ ありません。— I am not Japanese.",
+            "あのひとは いしゃじゃ ありません。— That person is not a doctor.",
+            "これは でんきじゃ ありません。— This is not an electrical item.",
+            "わたしは エンジニアじゃ ありません。— I am not an engineer.",
+            "やまださんは かいしゃいんじゃ ありません。— Mr. Yamada is not a company employee.",
+            "ここは だいがくじゃ ありません。— This is not a university."
+          ]
+        },
+        {
+          "point": "～ですか (Question form)",
+          "explanation": "Adding か (ka) to the end of a です sentence makes it a yes/no question. The intonation rises at the end. No question mark is traditionally used in Japanese writing, though it appears in modern texts.",
+          "examples": [
+            "がくせいですか。— Are you a student?",
+            "せんせいですか。— Are you a teacher?",
+            "にほんじんですか。— Are you Japanese?",
+            "いしゃですか。— Are you a doctor?",
+            "ミラーさんですか。— Are you Mr. Miller?"
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "一",
+          "reading": "いち",
+          "meaning": "One",
+          "emoji": "1️⃣"
+        },
+        {
+          "kanji": "二",
+          "reading": "に",
+          "meaning": "Two",
+          "emoji": "2️⃣"
+        },
+        {
+          "kanji": "三",
+          "reading": "さん",
+          "meaning": "Three",
+          "emoji": "3️⃣"
+        },
+        {
+          "kanji": "四",
+          "reading": "し／よん",
+          "meaning": "Four",
+          "emoji": "4️⃣"
+        },
+        {
+          "kanji": "五",
+          "reading": "ご",
+          "meaning": "Five",
+          "emoji": "5️⃣"
+        }
+      ],
+      "listening": [
+        "はじめまして。わたしは やまだです。",
+        "あなたは がくせいですか。",
+        "はい、そうです。わたしは だいがくせいです。",
+        "どうぞ よろしく おねがいします。",
+        "わたしは インドじんです。エンジニアです。",
+        "はじめまして。わたしは やまだです。 (More audio)",
+        "あなたは がくせいですか。 (More audio)",
+        "はい、そうです。わたしは だいがくせいです。 (More audio)",
+        "どうぞ よろしく おねがいします。 (More audio)",
+        "わたしは インドじんです。エンジニアです。 (More audio)",
+        "はじめまして。わたしは やまだです。 (More audio)",
+        "あなたは がくせいですか。 (More audio)",
+        "はい、そうです。わたしは だいがくせいです。 (More audio)",
+        "どうぞ よろしく おねがいします。 (More audio)",
+        "わたしは インドじんです。エンジニアです。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "How do you say 'I am a student'?",
+          "options": [
+            "わたしは せんせいです",
+            "わたしは がくせいです",
+            "あなたは がくせいです",
+            "わたしは がくせいじゃ ありません"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'じゃ ありません' mean?",
+          "options": [
+            "Yes it is",
+            "That's right",
+            "Is not",
+            "Thank you"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the meaning of 'くに'?",
+          "options": [
+            "City",
+            "Country",
+            "School",
+            "Hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you make a yes/no question in Japanese?",
+          "options": [
+            "Add の at the end",
+            "Add か at the end",
+            "Add は at the start",
+            "Add です at the start"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'どうぞよろしく' mean?",
+          "options": [
+            "Goodbye",
+            "Thank you",
+            "Nice to meet you",
+            "Excuse me"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I am a student'? (Extra 6)",
+          "options": [
+            "わたしは せんせいです",
+            "わたしは がくせいです",
+            "あなたは がくせいです",
+            "わたしは がくせいじゃ ありません"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'じゃ ありません' mean? (Extra 7)",
+          "options": [
+            "Yes it is",
+            "That's right",
+            "Is not",
+            "Thank you"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the meaning of 'くに'? (Extra 8)",
+          "options": [
+            "City",
+            "Country",
+            "School",
+            "Hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you make a yes/no question in Japanese? (Extra 9)",
+          "options": [
+            "Add の at the end",
+            "Add か at the end",
+            "Add は at the start",
+            "Add です at the start"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'どうぞよろしく' mean? (Extra 10)",
+          "options": [
+            "Goodbye",
+            "Thank you",
+            "Nice to meet you",
+            "Excuse me"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I am a student'? (Extra 11)",
+          "options": [
+            "わたしは せんせいです",
+            "わたしは がくせいです",
+            "あなたは がくせいです",
+            "わたしは がくせいじゃ ありません"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'じゃ ありません' mean? (Extra 12)",
+          "options": [
+            "Yes it is",
+            "That's right",
+            "Is not",
+            "Thank you"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the meaning of 'くに'? (Extra 13)",
+          "options": [
+            "City",
+            "Country",
+            "School",
+            "Hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you make a yes/no question in Japanese? (Extra 14)",
+          "options": [
+            "Add の at the end",
+            "Add か at the end",
+            "Add は at the start",
+            "Add です at the start"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'どうぞよろしく' mean? (Extra 15)",
+          "options": [
+            "Goodbye",
+            "Thank you",
+            "Nice to meet you",
+            "Excuse me"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 — これ、それ、あれ",
+      "topic": "Demonstratives",
+      "vocabulary": [
+        {
+          "word": "これ",
+          "meaning": "This (near speaker)",
+          "emoji": "👇"
+        },
+        {
+          "word": "それ",
+          "meaning": "That (near listener)",
+          "emoji": "👉"
+        },
+        {
+          "word": "あれ",
+          "meaning": "That over there (far)",
+          "emoji": "☝️"
+        },
+        {
+          "word": "この",
+          "meaning": "This ~ (noun modifier)",
+          "emoji": "📌"
+        },
+        {
+          "word": "その",
+          "meaning": "That ~ (noun modifier)",
+          "emoji": "🔖"
+        },
+        {
+          "word": "あの",
+          "meaning": "That ~ over there (modifier)",
+          "emoji": "🏷️"
+        },
+        {
+          "word": "ほん",
+          "meaning": "Book",
+          "emoji": "📖"
+        },
+        {
+          "word": "えんぴつ",
+          "meaning": "Pencil",
+          "emoji": "✏️"
+        },
+        {
+          "word": "かさ",
+          "meaning": "Umbrella",
+          "emoji": "☂️"
+        },
+        {
+          "word": "とけい",
+          "meaning": "Watch / Clock",
+          "emoji": "⌚"
+        },
+        {
+          "word": "かばん",
+          "meaning": "Bag",
+          "emoji": "👜"
+        },
+        {
+          "word": "くるま",
+          "meaning": "Car",
+          "emoji": "🚗"
+        },
+        {
+          "word": "いす",
+          "meaning": "Chair",
+          "emoji": "🪑"
+        },
+        {
+          "word": "つくえ",
+          "meaning": "Desk",
+          "emoji": "🪵"
+        },
+        {
+          "word": "なん／なに",
+          "meaning": "What",
+          "emoji": "❓"
+        },
+        {
+          "word": "だれ",
+          "meaning": "Who",
+          "emoji": "🤔"
+        },
+        {
+          "word": "～の",
+          "meaning": "Possessive particle",
+          "emoji": "🔗"
+        },
+        {
+          "word": "そうです",
+          "meaning": "That's right",
+          "emoji": "✅"
+        },
+        {
+          "word": "そうじゃ ありません",
+          "meaning": "That's not right",
+          "emoji": "❌"
+        },
+        {
+          "word": "ちがいます",
+          "meaning": "That's wrong / different",
+          "emoji": "🚫"
+        },
+        {
+          "word": "これ ✨",
+          "meaning": "This (near speaker)",
+          "emoji": "👇"
+        },
+        {
+          "word": "それ ✨",
+          "meaning": "That (near listener)",
+          "emoji": "👉"
+        },
+        {
+          "word": "あれ ✨",
+          "meaning": "That over there (far)",
+          "emoji": "☝️"
+        },
+        {
+          "word": "この ✨",
+          "meaning": "This ~ (noun modifier)",
+          "emoji": "📌"
+        },
+        {
+          "word": "その ✨",
+          "meaning": "That ~ (noun modifier)",
+          "emoji": "🔖"
+        },
+        {
+          "word": "あの ✨",
+          "meaning": "That ~ over there (modifier)",
+          "emoji": "🏷️"
+        },
+        {
+          "word": "ほん ✨",
+          "meaning": "Book",
+          "emoji": "📖"
+        },
+        {
+          "word": "えんぴつ ✨",
+          "meaning": "Pencil",
+          "emoji": "✏️"
+        },
+        {
+          "word": "かさ ✨",
+          "meaning": "Umbrella",
+          "emoji": "☂️"
+        },
+        {
+          "word": "とけい ✨",
+          "meaning": "Watch / Clock",
+          "emoji": "⌚"
+        },
+        {
+          "word": "かばん ✨",
+          "meaning": "Bag",
+          "emoji": "👜"
+        },
+        {
+          "word": "くるま ✨",
+          "meaning": "Car",
+          "emoji": "🚗"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "これ／それ／あれ は ～ です",
+          "explanation": "Japanese demonstrative pronouns based on physical distance. これ (kore) = this thing near ME. それ (sore) = that thing near YOU. あれ (are) = that thing far from BOTH of us. These stand alone as pronouns (unlike この/その/あの which must precede a noun).",
+          "examples": [
+            "これは ほんです。— This is a book.",
+            "それは えんぴつですか。— Is that a pencil?",
+            "あれは わたしの くるまです。— That over there is my car.",
+            "これは なんですか。— What is this?",
+            "それは わたしの かばんじゃ ありません。— That is not my bag.",
+            "あれは だれの とけいですか。— Whose watch is that over there?",
+            "これは わたしの いすです。— This is my chair.",
+            "それは かさですか。— Is that an umbrella?",
+            "あれは ミラーさんの くるまです。— That over there is Mr. Miller's car.",
+            "これは にほんごの ほんです。— This is a Japanese language book."
+          ]
+        },
+        {
+          "point": "この／その／あの ＋ Noun",
+          "explanation": "Demonstrative adjectives that MUST be followed by a noun. この (this ~), その (that ~), あの (that ~ over there). Unlike これ/それ/あれ, these cannot stand alone.",
+          "examples": [
+            "この ほんは わたしのです。— This book is mine.",
+            "その かばんは だれのですか。— Whose bag is that?",
+            "あの くるまは ミラーさんのです。— That car over there is Mr. Miller's.",
+            "この とけいは たかいです。— This watch is expensive.",
+            "その えんぴつを ください。— Please give me that pencil."
+          ]
+        },
+        {
+          "point": "N1 の N2 (Possessive)",
+          "explanation": "The particle の (no) shows possession or belonging, similar to 's in English. It connects two nouns where the first modifies or owns the second.",
+          "examples": [
+            "わたしの ほん。— My book.",
+            "やまださんの くるま。— Mr. Yamada's car.",
+            "にほんごの ほん。— A Japanese language book.",
+            "だいがくの せんせい。— A university teacher.",
+            "これは わたしの かばんです。— This is my bag."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "六",
+          "reading": "ろく",
+          "meaning": "Six",
+          "emoji": "6️⃣"
+        },
+        {
+          "kanji": "七",
+          "reading": "しち／なな",
+          "meaning": "Seven",
+          "emoji": "7️⃣"
+        },
+        {
+          "kanji": "八",
+          "reading": "はち",
+          "meaning": "Eight",
+          "emoji": "8️⃣"
+        },
+        {
+          "kanji": "九",
+          "reading": "く／きゅう",
+          "meaning": "Nine",
+          "emoji": "9️⃣"
+        },
+        {
+          "kanji": "十",
+          "reading": "じゅう",
+          "meaning": "Ten",
+          "emoji": "🔟"
+        }
+      ],
+      "listening": [
+        "これは なんですか。",
+        "それは わたしの かばんです。",
+        "あれは だれの くるまですか。",
+        "この ほんは にほんごで かいてあります。",
+        "その とけいは たかいですか。",
+        "これは なんですか。 (More audio)",
+        "それは わたしの かばんです。 (More audio)",
+        "あれは だれの くるまですか。 (More audio)",
+        "この ほんは にほんごで かいてあります。 (More audio)",
+        "その とけいは たかいですか。 (More audio)",
+        "これは なんですか。 (More audio)",
+        "それは わたしの かばんです。 (More audio)",
+        "あれは だれの くるまですか。 (More audio)",
+        "この ほんは にほんごで かいてあります。 (More audio)",
+        "その とけいは たかいですか。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "Which word means 'that over there'?",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'とけい' mean?",
+          "options": [
+            "Bag",
+            "Pencil",
+            "Watch",
+            "Umbrella"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'この' must always be followed by:",
+          "options": [
+            "A verb",
+            "A noun",
+            "A particle",
+            "A number"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'これは なんですか' means:",
+          "options": [
+            "This is a book",
+            "Is this a book?",
+            "What is this?",
+            "Where is this?"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Which is used for something near the LISTENER?",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which word means 'that over there'? (Extra 6)",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'とけい' mean? (Extra 7)",
+          "options": [
+            "Bag",
+            "Pencil",
+            "Watch",
+            "Umbrella"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'この' must always be followed by: (Extra 8)",
+          "options": [
+            "A verb",
+            "A noun",
+            "A particle",
+            "A number"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'これは なんですか' means: (Extra 9)",
+          "options": [
+            "This is a book",
+            "Is this a book?",
+            "What is this?",
+            "Where is this?"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Which is used for something near the LISTENER? (Extra 10)",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which word means 'that over there'? (Extra 11)",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'とけい' mean? (Extra 12)",
+          "options": [
+            "Bag",
+            "Pencil",
+            "Watch",
+            "Umbrella"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'この' must always be followed by: (Extra 13)",
+          "options": [
+            "A verb",
+            "A noun",
+            "A particle",
+            "A number"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'これは なんですか' means: (Extra 14)",
+          "options": [
+            "This is a book",
+            "Is this a book?",
+            "What is this?",
+            "Where is this?"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Which is used for something near the LISTENER? (Extra 15)",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "どれ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 — ここ、そこ、あそこ",
+      "topic": "Locations",
+      "vocabulary": [
+        {
+          "word": "ここ",
+          "meaning": "Here (near speaker)",
+          "emoji": "📍"
+        },
+        {
+          "word": "そこ",
+          "meaning": "There (near listener)",
+          "emoji": "🗺️"
+        },
+        {
+          "word": "あそこ",
+          "meaning": "Over there (far)",
+          "emoji": "🔭"
+        },
+        {
+          "word": "どこ",
+          "meaning": "Where?",
+          "emoji": "❓"
+        },
+        {
+          "word": "こうばん",
+          "meaning": "Police box",
+          "emoji": "🚔"
+        },
+        {
+          "word": "ちかてつ",
+          "meaning": "Subway",
+          "emoji": "🚇"
+        },
+        {
+          "word": "でぐち",
+          "meaning": "Exit",
+          "emoji": "🚪"
+        },
+        {
+          "word": "いりぐち",
+          "meaning": "Entrance",
+          "emoji": "🏠"
+        },
+        {
+          "word": "エレベーター",
+          "meaning": "Elevator",
+          "emoji": "🛗"
+        },
+        {
+          "word": "トイレ",
+          "meaning": "Toilet / Restroom",
+          "emoji": "🚻"
+        },
+        {
+          "word": "しょくどう",
+          "meaning": "Cafeteria / Dining hall",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "じむしょ",
+          "meaning": "Office",
+          "emoji": "🏢"
+        },
+        {
+          "word": "うけつけ",
+          "meaning": "Reception",
+          "emoji": "🎫"
+        },
+        {
+          "word": "かいだん",
+          "meaning": "Stairs",
+          "emoji": "🪜"
+        },
+        {
+          "word": "～かい／がい",
+          "meaning": "Floor number (e.g. 1かい)",
+          "emoji": "🏢"
+        },
+        {
+          "word": "うえ",
+          "meaning": "Above / On top",
+          "emoji": "⬆️"
+        },
+        {
+          "word": "した",
+          "meaning": "Below / Under",
+          "emoji": "⬇️"
+        },
+        {
+          "word": "みぎ",
+          "meaning": "Right",
+          "emoji": "➡️"
+        },
+        {
+          "word": "ひだり",
+          "meaning": "Left",
+          "emoji": "⬅️"
+        },
+        {
+          "word": "まえ",
+          "meaning": "In front",
+          "emoji": "🔜"
+        },
+        {
+          "word": "ここ ✨",
+          "meaning": "Here (near speaker)",
+          "emoji": "📍"
+        },
+        {
+          "word": "そこ ✨",
+          "meaning": "There (near listener)",
+          "emoji": "🗺️"
+        },
+        {
+          "word": "あそこ ✨",
+          "meaning": "Over there (far)",
+          "emoji": "🔭"
+        },
+        {
+          "word": "どこ ✨",
+          "meaning": "Where?",
+          "emoji": "❓"
+        },
+        {
+          "word": "こうばん ✨",
+          "meaning": "Police box",
+          "emoji": "🚔"
+        },
+        {
+          "word": "ちかてつ ✨",
+          "meaning": "Subway",
+          "emoji": "🚇"
+        },
+        {
+          "word": "でぐち ✨",
+          "meaning": "Exit",
+          "emoji": "🚪"
+        },
+        {
+          "word": "いりぐち ✨",
+          "meaning": "Entrance",
+          "emoji": "🏠"
+        },
+        {
+          "word": "エレベーター ✨",
+          "meaning": "Elevator",
+          "emoji": "🛗"
+        },
+        {
+          "word": "トイレ ✨",
+          "meaning": "Toilet / Restroom",
+          "emoji": "🚻"
+        },
+        {
+          "word": "しょくどう ✨",
+          "meaning": "Cafeteria / Dining hall",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "じむしょ ✨",
+          "meaning": "Office",
+          "emoji": "🏢"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "ここ／そこ／あそこ は ～ です",
+          "explanation": "Location demonstratives. ここ (here, near speaker), そこ (there, near listener), あそこ (over there, far from both). Used to describe WHERE something is located.",
+          "examples": [
+            "ここは しょくどうです。— This place is the cafeteria.",
+            "そこは トイレですか。— Is that place the restroom?",
+            "あそこは えきです。— Over there is the station.",
+            "ここは わたしの へやです。— This is my room.",
+            "そこは うけつけです。— That place is the reception.",
+            "あそこは こうばんです。— Over there is the police box.",
+            "ここは じむしょじゃ ありません。— This is not the office.",
+            "トイレは あそこです。— The restroom is over there.",
+            "エレベーターは そこです。— The elevator is there.",
+            "でぐちは どこですか。— Where is the exit?"
+          ]
+        },
+        {
+          "point": "～は どこですか (Where is ~?)",
+          "explanation": "Use どこ (doko) to ask about location. The pattern [place/thing] は どこですか asks 'Where is [place/thing]?'. This is one of the most practical question patterns for daily life.",
+          "examples": [
+            "トイレは どこですか。— Where is the restroom?",
+            "えきは どこですか。— Where is the station?",
+            "じむしょは どこですか。— Where is the office?",
+            "ミラーさんは どこですか。— Where is Mr. Miller?",
+            "でぐちは どこですか。— Where is the exit?"
+          ]
+        },
+        {
+          "point": "～は ～かい です (Floor numbers)",
+          "explanation": "Japanese floor numbers use the counter かい (kai) or がい (gai). 1F=いっかい, 2F=にかい, 3F=さんがい, 4F=よんかい, etc. This pattern is very useful in shops and buildings.",
+          "examples": [
+            "しょくどうは さんがいです。— The cafeteria is on the 3rd floor.",
+            "じむしょは にかいです。— The office is on the 2nd floor.",
+            "トイレは いっかいです。— The restroom is on the 1st floor.",
+            "エレベーターは よんかいまで あります。— The elevator goes up to the 4th floor.",
+            "うけつけは いっかいです。— The reception is on the 1st floor."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "百",
+          "reading": "ひゃく",
+          "meaning": "Hundred",
+          "emoji": "💯"
+        },
+        {
+          "kanji": "千",
+          "reading": "せん",
+          "meaning": "Thousand",
+          "emoji": "🔢"
+        },
+        {
+          "kanji": "万",
+          "reading": "まん",
+          "meaning": "Ten thousand",
+          "emoji": "💰"
+        },
+        {
+          "kanji": "円",
+          "reading": "えん",
+          "meaning": "Yen (currency)",
+          "emoji": "💴"
+        },
+        {
+          "kanji": "年",
+          "reading": "ねん",
+          "meaning": "Year",
+          "emoji": "📅"
+        }
+      ],
+      "listening": [
+        "すみません、トイレは どこですか。",
+        "あそこです。エレベーターの みぎです。",
+        "しょくどうは なんがいですか。",
+        "さんがいです。",
+        "ここは じむしょじゃ ありません。うけつけは あそこです。",
+        "すみません、トイレは どこですか。 (More audio)",
+        "あそこです。エレベーターの みぎです。 (More audio)",
+        "しょくどうは なんがいですか。 (More audio)",
+        "さんがいです。 (More audio)",
+        "ここは じむしょじゃ ありません。うけつけは あそこです。 (More audio)",
+        "すみません、トイレは どこですか。 (More audio)",
+        "あそこです。エレベーターの みぎです。 (More audio)",
+        "しょくどうは なんがいですか。 (More audio)",
+        "さんがいです。 (More audio)",
+        "ここは じむしょじゃ ありません。うけつけは あそこです。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What does 'でぐち' mean?",
+          "options": [
+            "Entrance",
+            "Exit",
+            "Stairs",
+            "Elevator"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you ask 'Where is the restroom?'",
+          "options": [
+            "トイレは なんですか",
+            "トイレは どこですか",
+            "トイレは だれですか",
+            "トイレは いくらですか"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あそこ' refers to a place that is:",
+          "options": [
+            "Near the speaker",
+            "Near the listener",
+            "Far from both speaker and listener",
+            "Unknown"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'ひだり' mean?",
+          "options": [
+            "Right",
+            "Left",
+            "Front",
+            "Back"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "The cafeteria is on the 3rd floor. How do you say this?",
+          "options": [
+            "しょくどうは さんがいです",
+            "しょくどうは みっつです",
+            "しょくどうは さんにんです",
+            "しょくどうは さんぽんです"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'でぐち' mean? (Extra 6)",
+          "options": [
+            "Entrance",
+            "Exit",
+            "Stairs",
+            "Elevator"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you ask 'Where is the restroom?' (Extra 7)",
+          "options": [
+            "トイレは なんですか",
+            "トイレは どこですか",
+            "トイレは だれですか",
+            "トイレは いくらですか"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あそこ' refers to a place that is: (Extra 8)",
+          "options": [
+            "Near the speaker",
+            "Near the listener",
+            "Far from both speaker and listener",
+            "Unknown"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'ひだり' mean? (Extra 9)",
+          "options": [
+            "Right",
+            "Left",
+            "Front",
+            "Back"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "The cafeteria is on the 3rd floor. How do you say this? (Extra 10)",
+          "options": [
+            "しょくどうは さんがいです",
+            "しょくどうは みっつです",
+            "しょくどうは さんにんです",
+            "しょくどうは さんぽんです"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'でぐち' mean? (Extra 11)",
+          "options": [
+            "Entrance",
+            "Exit",
+            "Stairs",
+            "Elevator"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you ask 'Where is the restroom?' (Extra 12)",
+          "options": [
+            "トイレは なんですか",
+            "トイレは どこですか",
+            "トイレは だれですか",
+            "トイレは いくらですか"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あそこ' refers to a place that is: (Extra 13)",
+          "options": [
+            "Near the speaker",
+            "Near the listener",
+            "Far from both speaker and listener",
+            "Unknown"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'ひだり' mean? (Extra 14)",
+          "options": [
+            "Right",
+            "Left",
+            "Front",
+            "Back"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "The cafeteria is on the 3rd floor. How do you say this? (Extra 15)",
+          "options": [
+            "しょくどうは さんがいです",
+            "しょくどうは みっつです",
+            "しょくどうは さんにんです",
+            "しょくどうは さんぽんです"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4 — いま なんじですか",
+      "topic": "Time and Schedule",
+      "vocabulary": [
+        {
+          "word": "いま",
+          "meaning": "Now",
+          "emoji": "⏰"
+        },
+        {
+          "word": "～じ",
+          "meaning": "~ o'clock",
+          "emoji": "🕐"
+        },
+        {
+          "word": "～ふん／ぷん",
+          "meaning": "~ minutes",
+          "emoji": "⏱️"
+        },
+        {
+          "word": "はん",
+          "meaning": "Half (30 minutes)",
+          "emoji": "🕧"
+        },
+        {
+          "word": "なんじ",
+          "meaning": "What time?",
+          "emoji": "❓"
+        },
+        {
+          "word": "なんぷん",
+          "meaning": "How many minutes?",
+          "emoji": "⏳"
+        },
+        {
+          "word": "ごぜん",
+          "meaning": "AM / Morning",
+          "emoji": "🌅"
+        },
+        {
+          "word": "ごご",
+          "meaning": "PM / Afternoon",
+          "emoji": "🌇"
+        },
+        {
+          "word": "あさ",
+          "meaning": "Morning",
+          "emoji": "🌄"
+        },
+        {
+          "word": "ひる",
+          "meaning": "Noon / Daytime",
+          "emoji": "☀️"
+        },
+        {
+          "word": "よる",
+          "meaning": "Night / Evening",
+          "emoji": "🌙"
+        },
+        {
+          "word": "やすみ",
+          "meaning": "Rest / Holiday / Break",
+          "emoji": "😴"
+        },
+        {
+          "word": "ひるやすみ",
+          "meaning": "Lunch break",
+          "emoji": "🍱"
+        },
+        {
+          "word": "しごと",
+          "meaning": "Work / Job",
+          "emoji": "💼"
+        },
+        {
+          "word": "はじまります",
+          "meaning": "Begins / Starts",
+          "emoji": "▶️"
+        },
+        {
+          "word": "おわります",
+          "meaning": "Ends / Finishes",
+          "emoji": "⏹️"
+        },
+        {
+          "word": "ねます",
+          "meaning": "Sleep / Go to bed",
+          "emoji": "😴"
+        },
+        {
+          "word": "おきます",
+          "meaning": "Wake up / Get up",
+          "emoji": "⏰"
+        },
+        {
+          "word": "まいにち",
+          "meaning": "Every day",
+          "emoji": "📆"
+        },
+        {
+          "word": "なんようび",
+          "meaning": "What day of the week?",
+          "emoji": "📅"
+        },
+        {
+          "word": "いま ✨",
+          "meaning": "Now",
+          "emoji": "⏰"
+        },
+        {
+          "word": "～じ ✨",
+          "meaning": "~ o'clock",
+          "emoji": "🕐"
+        },
+        {
+          "word": "～ふん／ぷん ✨",
+          "meaning": "~ minutes",
+          "emoji": "⏱️"
+        },
+        {
+          "word": "はん ✨",
+          "meaning": "Half (30 minutes)",
+          "emoji": "🕧"
+        },
+        {
+          "word": "なんじ ✨",
+          "meaning": "What time?",
+          "emoji": "❓"
+        },
+        {
+          "word": "なんぷん ✨",
+          "meaning": "How many minutes?",
+          "emoji": "⏳"
+        },
+        {
+          "word": "ごぜん ✨",
+          "meaning": "AM / Morning",
+          "emoji": "🌅"
+        },
+        {
+          "word": "ごご ✨",
+          "meaning": "PM / Afternoon",
+          "emoji": "🌇"
+        },
+        {
+          "word": "あさ ✨",
+          "meaning": "Morning",
+          "emoji": "🌄"
+        },
+        {
+          "word": "ひる ✨",
+          "meaning": "Noon / Daytime",
+          "emoji": "☀️"
+        },
+        {
+          "word": "よる ✨",
+          "meaning": "Night / Evening",
+          "emoji": "🌙"
+        },
+        {
+          "word": "やすみ ✨",
+          "meaning": "Rest / Holiday / Break",
+          "emoji": "😴"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "いま なんじですか — Telling time",
+          "explanation": "To tell time in Japanese: number + じ (ji) for hours, number + ふん/ぷん (fun/pun) for minutes. Special readings: 4o'clock=よじ, 7o'clock=しちじ, 9o'clock=くじ. Minutes: 1min=いっぷん, 3min=さんぷん, 6min=ろっぷん, 8min=はっぷん, 10min=じっぷん.",
+          "examples": [
+            "いま くじです。— It is now 9 o'clock.",
+            "じゅういちじ はんです。— It is 11:30.",
+            "ごぜん しちじです。— It is 7 AM.",
+            "ごご さんじ じゅうごふんです。— It is 3:15 PM.",
+            "じゅうにじ ちょうどです。— It is exactly 12 o'clock.",
+            "にじ さんじゅっぷんです。— It is 2:30.",
+            "はちじ よんじゅうごふんです。— It is 8:45.",
+            "いま なんじですか。— What time is it now?",
+            "ごぜん ろくじに おきます。— I wake up at 6 AM.",
+            "じゅうにじに ひるやすみです。— Lunch break is at 12 o'clock."
+          ]
+        },
+        {
+          "point": "～から ～まで (From ~ to ~)",
+          "explanation": "から (kara) means 'from' and まで (made) means 'until/to'. Used to express time ranges or durations. Can be used for time, places, or sequences.",
+          "examples": [
+            "くじから ごじまで しごとです。— Work is from 9 to 5.",
+            "げつようびから きんようびまで べんきょうします。— I study from Monday to Friday.",
+            "ひるやすみは じゅうにじから いちじまでです。— Lunch break is from 12 to 1.",
+            "ここから えきまで とおいですか。— Is it far from here to the station?",
+            "あさ ろくじから よるじゅうじまで はたらきます。— I work from 6 AM to 10 PM."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "時",
+          "reading": "じ",
+          "meaning": "Time / Hour",
+          "emoji": "🕐"
+        },
+        {
+          "kanji": "分",
+          "reading": "ふん／ぷん",
+          "meaning": "Minute / Part",
+          "emoji": "⏱️"
+        },
+        {
+          "kanji": "半",
+          "reading": "はん",
+          "meaning": "Half",
+          "emoji": "🕧"
+        },
+        {
+          "kanji": "日",
+          "reading": "にち／ひ",
+          "meaning": "Day / Sun",
+          "emoji": "☀️"
+        },
+        {
+          "kanji": "月",
+          "reading": "つき／げつ",
+          "meaning": "Moon / Month",
+          "emoji": "🌙"
+        }
+      ],
+      "listening": [
+        "いま なんじですか。",
+        "ごぜん くじです。",
+        "しごとは なんじから なんじまでですか。",
+        "くじから ごじまでです。",
+        "ひるやすみは じゅうにじから いちじまでです。",
+        "いま なんじですか。 (More audio)",
+        "ごぜん くじです。 (More audio)",
+        "しごとは なんじから なんじまでですか。 (More audio)",
+        "くじから ごじまでです。 (More audio)",
+        "ひるやすみは じゅうにじから いちじまでです。 (More audio)",
+        "いま なんじですか。 (More audio)",
+        "ごぜん くじです。 (More audio)",
+        "しごとは なんじから なんじまでですか。 (More audio)",
+        "くじから ごじまでです。 (More audio)",
+        "ひるやすみは じゅうにじから いちじまでです。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "How do you say '9 o'clock'?",
+          "options": [
+            "きゅうじ",
+            "くじ",
+            "ここのじ",
+            "ここじ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'から' mean?",
+          "options": [
+            "Until",
+            "From",
+            "At",
+            "Around"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say '30 minutes' or 'half past'?",
+          "options": [
+            "じゅっぷん",
+            "はん",
+            "さんじゅう",
+            "ひる"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'おきます' mean?",
+          "options": [
+            "Sleep",
+            "Work",
+            "Wake up",
+            "Eat"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ごご' means:",
+          "options": [
+            "Good morning",
+            "AM",
+            "PM",
+            "Evening"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say '9 o'clock'? (Extra 6)",
+          "options": [
+            "きゅうじ",
+            "くじ",
+            "ここのじ",
+            "ここじ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'から' mean? (Extra 7)",
+          "options": [
+            "Until",
+            "From",
+            "At",
+            "Around"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say '30 minutes' or 'half past'? (Extra 8)",
+          "options": [
+            "じゅっぷん",
+            "はん",
+            "さんじゅう",
+            "ひる"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'おきます' mean? (Extra 9)",
+          "options": [
+            "Sleep",
+            "Work",
+            "Wake up",
+            "Eat"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ごご' means: (Extra 10)",
+          "options": [
+            "Good morning",
+            "AM",
+            "PM",
+            "Evening"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say '9 o'clock'? (Extra 11)",
+          "options": [
+            "きゅうじ",
+            "くじ",
+            "ここのじ",
+            "ここじ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'から' mean? (Extra 12)",
+          "options": [
+            "Until",
+            "From",
+            "At",
+            "Around"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say '30 minutes' or 'half past'? (Extra 13)",
+          "options": [
+            "じゅっぷん",
+            "はん",
+            "さんじゅう",
+            "ひる"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'おきます' mean? (Extra 14)",
+          "options": [
+            "Sleep",
+            "Work",
+            "Wake up",
+            "Eat"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ごご' means: (Extra 15)",
+          "options": [
+            "Good morning",
+            "AM",
+            "PM",
+            "Evening"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Lesson 5 — いくらですか",
+      "topic": "Shopping",
+      "vocabulary": [
+        {
+          "word": "いくら",
+          "meaning": "How much?",
+          "emoji": "💰"
+        },
+        {
+          "word": "ください",
+          "meaning": "Please give me",
+          "emoji": "🙏"
+        },
+        {
+          "word": "みせ",
+          "meaning": "Shop / Store",
+          "emoji": "🏪"
+        },
+        {
+          "word": "りんご",
+          "meaning": "Apple",
+          "emoji": "🍎"
+        },
+        {
+          "word": "みかん",
+          "meaning": "Mandarin orange",
+          "emoji": "🍊"
+        },
+        {
+          "word": "にく",
+          "meaning": "Meat",
+          "emoji": "🥩"
+        },
+        {
+          "word": "さかな",
+          "meaning": "Fish",
+          "emoji": "🐟"
+        },
+        {
+          "word": "やさい",
+          "meaning": "Vegetables",
+          "emoji": "🥦"
+        },
+        {
+          "word": "たまご",
+          "meaning": "Egg",
+          "emoji": "🥚"
+        },
+        {
+          "word": "パン",
+          "meaning": "Bread",
+          "emoji": "🍞"
+        },
+        {
+          "word": "おかし",
+          "meaning": "Sweets / Snacks",
+          "emoji": "🍬"
+        },
+        {
+          "word": "ジュース",
+          "meaning": "Juice",
+          "emoji": "🧃"
+        },
+        {
+          "word": "ぎゅうにゅう",
+          "meaning": "Milk",
+          "emoji": "🥛"
+        },
+        {
+          "word": "みず",
+          "meaning": "Water",
+          "emoji": "💧"
+        },
+        {
+          "word": "いち～、に～",
+          "meaning": "One ~, Two ~ (counters)",
+          "emoji": "🔢"
+        },
+        {
+          "word": "ひとつ",
+          "meaning": "One (general counter)",
+          "emoji": "1️⃣"
+        },
+        {
+          "word": "ふたつ",
+          "meaning": "Two (general counter)",
+          "emoji": "2️⃣"
+        },
+        {
+          "word": "みっつ",
+          "meaning": "Three (general counter)",
+          "emoji": "3️⃣"
+        },
+        {
+          "word": "たかい",
+          "meaning": "Expensive / Tall",
+          "emoji": "💸"
+        },
+        {
+          "word": "やすい",
+          "meaning": "Cheap / Inexpensive",
+          "emoji": "🏷️"
+        },
+        {
+          "word": "いくら ✨",
+          "meaning": "How much?",
+          "emoji": "💰"
+        },
+        {
+          "word": "ください ✨",
+          "meaning": "Please give me",
+          "emoji": "🙏"
+        },
+        {
+          "word": "みせ ✨",
+          "meaning": "Shop / Store",
+          "emoji": "🏪"
+        },
+        {
+          "word": "りんご ✨",
+          "meaning": "Apple",
+          "emoji": "🍎"
+        },
+        {
+          "word": "みかん ✨",
+          "meaning": "Mandarin orange",
+          "emoji": "🍊"
+        },
+        {
+          "word": "にく ✨",
+          "meaning": "Meat",
+          "emoji": "🥩"
+        },
+        {
+          "word": "さかな ✨",
+          "meaning": "Fish",
+          "emoji": "🐟"
+        },
+        {
+          "word": "やさい ✨",
+          "meaning": "Vegetables",
+          "emoji": "🥦"
+        },
+        {
+          "word": "たまご ✨",
+          "meaning": "Egg",
+          "emoji": "🥚"
+        },
+        {
+          "word": "パン ✨",
+          "meaning": "Bread",
+          "emoji": "🍞"
+        },
+        {
+          "word": "おかし ✨",
+          "meaning": "Sweets / Snacks",
+          "emoji": "🍬"
+        },
+        {
+          "word": "ジュース ✨",
+          "meaning": "Juice",
+          "emoji": "🧃"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "いくらですか — Asking prices",
+          "explanation": "いくら (ikura) means 'how much?' and is used to ask about prices. Japanese currency is 円 (えん, yen). Numbers + 円 gives the price. Common counters: ひとつ、ふたつ、みっつ... are general counters for items.",
+          "examples": [
+            "これは いくらですか。— How much is this?",
+            "ひゃくえんです。— It is 100 yen.",
+            "そのりんごは いくらですか。— How much are those apples?",
+            "さんびゃくえんです。— They are 300 yen.",
+            "このかばんは いくらですか。— How much is this bag?",
+            "せんごひゃくえんです。— It is 1,500 yen.",
+            "たまごは ひとつ いくらですか。— How much is one egg?",
+            "ごじゅうえんです。— It is 50 yen.",
+            "このパンは やすいです。— This bread is cheap.",
+            "あのとけいは たかいです。— That watch is expensive."
+          ]
+        },
+        {
+          "point": "～を ください (Please give me ~)",
+          "explanation": "を (wo/o) is the object marker particle. ください (kudasai) means 'please give me'. Together を ください is the standard shopping phrase for ordering or buying something.",
+          "examples": [
+            "これを ください。— I'll take this / Please give me this.",
+            "りんごを みっつ ください。— Please give me three apples.",
+            "そのかばんを ください。— Please give me that bag.",
+            "ジュースを ふたつ ください。— Please give me two juices.",
+            "このパンと ぎゅうにゅうを ください。— Please give me this bread and milk."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "火",
+          "reading": "か／ひ",
+          "meaning": "Fire / Tuesday",
+          "emoji": "🔥"
+        },
+        {
+          "kanji": "水",
+          "reading": "すい／みず",
+          "meaning": "Water / Wednesday",
+          "emoji": "💧"
+        },
+        {
+          "kanji": "木",
+          "reading": "もく／き",
+          "meaning": "Tree / Thursday",
+          "emoji": "🌳"
+        },
+        {
+          "kanji": "金",
+          "reading": "きん／かね",
+          "meaning": "Gold / Friday / Money",
+          "emoji": "💰"
+        },
+        {
+          "kanji": "土",
+          "reading": "ど／つち",
+          "meaning": "Earth / Saturday",
+          "emoji": "🌍"
+        }
+      ],
+      "listening": [
+        "すみません、このりんごは いくらですか。",
+        "ひとつ ひゃくえんです。",
+        "じゃあ、みっつ ください。",
+        "さんびゃくえんに なります。",
+        "このパンと ジュースを ください。",
+        "すみません、このりんごは いくらですか。 (More audio)",
+        "ひとつ ひゃくえんです。 (More audio)",
+        "じゃあ、みっつ ください。 (More audio)",
+        "さんびゃくえんに なります。 (More audio)",
+        "このパンと ジュースを ください。 (More audio)",
+        "すみません、このりんごは いくらですか。 (More audio)",
+        "ひとつ ひゃくえんです。 (More audio)",
+        "じゃあ、みっつ ください。 (More audio)",
+        "さんびゃくえんに なります。 (More audio)",
+        "このパンと ジュースを ください。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What does 'いくら' mean?",
+          "options": [
+            "Here you go",
+            "How many?",
+            "How much?",
+            "Please"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Please give me three'?",
+          "options": [
+            "みっつ ください",
+            "みっつ ありがとう",
+            "みっつ です",
+            "みっつ すみません"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'やすい' mean?",
+          "options": [
+            "Expensive",
+            "Cheap",
+            "Big",
+            "Small"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks the object of 'ください'?",
+          "options": [
+            "は",
+            "が",
+            "を",
+            "に"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Two' using the general counter?",
+          "options": [
+            "にほん",
+            "ふたつ",
+            "にまい",
+            "にこ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'いくら' mean? (Extra 6)",
+          "options": [
+            "Here you go",
+            "How many?",
+            "How much?",
+            "Please"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Please give me three'? (Extra 7)",
+          "options": [
+            "みっつ ください",
+            "みっつ ありがとう",
+            "みっつ です",
+            "みっつ すみません"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'やすい' mean? (Extra 8)",
+          "options": [
+            "Expensive",
+            "Cheap",
+            "Big",
+            "Small"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks the object of 'ください'? (Extra 9)",
+          "options": [
+            "は",
+            "が",
+            "を",
+            "に"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Two' using the general counter? (Extra 10)",
+          "options": [
+            "にほん",
+            "ふたつ",
+            "にまい",
+            "にこ"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'いくら' mean? (Extra 11)",
+          "options": [
+            "Here you go",
+            "How many?",
+            "How much?",
+            "Please"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Please give me three'? (Extra 12)",
+          "options": [
+            "みっつ ください",
+            "みっつ ありがとう",
+            "みっつ です",
+            "みっつ すみません"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'やすい' mean? (Extra 13)",
+          "options": [
+            "Expensive",
+            "Cheap",
+            "Big",
+            "Small"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks the object of 'ください'? (Extra 14)",
+          "options": [
+            "は",
+            "が",
+            "を",
+            "に"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'Two' using the general counter? (Extra 15)",
+          "options": [
+            "にほん",
+            "ふたつ",
+            "にまい",
+            "にこ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Lesson 6 — まいにち なんじに おきますか",
+      "topic": "Daily Routine & Verbs",
+      "vocabulary": [
+        {
+          "word": "おきます",
+          "meaning": "Wake up",
+          "emoji": "⏰"
+        },
+        {
+          "word": "ねます",
+          "meaning": "Sleep / Go to bed",
+          "emoji": "😴"
+        },
+        {
+          "word": "たべます",
+          "meaning": "Eat",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "のみます",
+          "meaning": "Drink",
+          "emoji": "🥤"
+        },
+        {
+          "word": "みます",
+          "meaning": "See / Watch / Look",
+          "emoji": "👀"
+        },
+        {
+          "word": "ききます",
+          "meaning": "Listen / Hear / Ask",
+          "emoji": "👂"
+        },
+        {
+          "word": "よみます",
+          "meaning": "Read",
+          "emoji": "📖"
+        },
+        {
+          "word": "かきます",
+          "meaning": "Write",
+          "emoji": "✍️"
+        },
+        {
+          "word": "かいます",
+          "meaning": "Buy",
+          "emoji": "🛍️"
+        },
+        {
+          "word": "とります",
+          "meaning": "Take (a photo)",
+          "emoji": "📷"
+        },
+        {
+          "word": "します",
+          "meaning": "Do",
+          "emoji": "🔧"
+        },
+        {
+          "word": "あいます",
+          "meaning": "Meet",
+          "emoji": "🤝"
+        },
+        {
+          "word": "あさごはん",
+          "meaning": "Breakfast",
+          "emoji": "🍳"
+        },
+        {
+          "word": "ひるごはん",
+          "meaning": "Lunch",
+          "emoji": "🍱"
+        },
+        {
+          "word": "ばんごはん",
+          "meaning": "Dinner",
+          "emoji": "🍜"
+        },
+        {
+          "word": "テレビ",
+          "meaning": "Television",
+          "emoji": "📺"
+        },
+        {
+          "word": "ラジオ",
+          "meaning": "Radio",
+          "emoji": "📻"
+        },
+        {
+          "word": "しんぶん",
+          "meaning": "Newspaper",
+          "emoji": "📰"
+        },
+        {
+          "word": "ざっし",
+          "meaning": "Magazine",
+          "emoji": "📓"
+        },
+        {
+          "word": "まいあさ",
+          "meaning": "Every morning",
+          "emoji": "🌅"
+        },
+        {
+          "word": "おきます ✨",
+          "meaning": "Wake up",
+          "emoji": "⏰"
+        },
+        {
+          "word": "ねます ✨",
+          "meaning": "Sleep / Go to bed",
+          "emoji": "😴"
+        },
+        {
+          "word": "たべます ✨",
+          "meaning": "Eat",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "のみます ✨",
+          "meaning": "Drink",
+          "emoji": "🥤"
+        },
+        {
+          "word": "みます ✨",
+          "meaning": "See / Watch / Look",
+          "emoji": "👀"
+        },
+        {
+          "word": "ききます ✨",
+          "meaning": "Listen / Hear / Ask",
+          "emoji": "👂"
+        },
+        {
+          "word": "よみます ✨",
+          "meaning": "Read",
+          "emoji": "📖"
+        },
+        {
+          "word": "かきます ✨",
+          "meaning": "Write",
+          "emoji": "✍️"
+        },
+        {
+          "word": "かいます ✨",
+          "meaning": "Buy",
+          "emoji": "🛍️"
+        },
+        {
+          "word": "とります ✨",
+          "meaning": "Take (a photo)",
+          "emoji": "📷"
+        },
+        {
+          "word": "します ✨",
+          "meaning": "Do",
+          "emoji": "🔧"
+        },
+        {
+          "word": "あいます ✨",
+          "meaning": "Meet",
+          "emoji": "🤝"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "Verb ます form (polite present/future)",
+          "explanation": "Japanese verbs in polite speech end in ます (masu) for affirmative, ません (masen) for negative, ました (mashita) for past affirmative, and ませんでした (masen deshita) for past negative. The ます form is the standard polite form used in everyday conversation.",
+          "examples": [
+            "まいにち テレビを みます。— I watch TV every day.",
+            "あさ しちじに おきます。— I wake up at 7 AM.",
+            "ばんごはんを たべません。— I don't eat dinner.",
+            "きのう しんぶんを よみました。— I read the newspaper yesterday.",
+            "ジュースを のみます。— I drink juice.",
+            "てがみを かきます。— I write a letter.",
+            "ほんを かいます。— I buy a book.",
+            "おんがくを ききます。— I listen to music.",
+            "ともだちに あいます。— I meet my friend.",
+            "しごとを します。— I do work."
+          ]
+        },
+        {
+          "point": "～に いきます／きます／かえります (Movement verbs)",
+          "explanation": "に (ni) marks the destination for movement verbs. いきます (go), きます (come), かえります (return/go home) are the three core movement verbs. The place + に + movement verb structure is fundamental.",
+          "examples": [
+            "がっこうに いきます。— I go to school.",
+            "うちに かえります。— I return home.",
+            "にほんに きます。— I come to Japan.",
+            "えきに いきます。— I go to the station.",
+            "びょういんに きます。— I come to the hospital."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "食",
+          "reading": "た（べる）",
+          "meaning": "Eat / Food",
+          "emoji": "🍽️"
+        },
+        {
+          "kanji": "飲",
+          "reading": "の（む）",
+          "meaning": "Drink",
+          "emoji": "🥤"
+        },
+        {
+          "kanji": "見",
+          "reading": "み（る）",
+          "meaning": "See / Look",
+          "emoji": "👀"
+        },
+        {
+          "kanji": "聞",
+          "reading": "き（く）",
+          "meaning": "Listen / Ask",
+          "emoji": "👂"
+        },
+        {
+          "kanji": "読",
+          "reading": "よ（む）",
+          "meaning": "Read",
+          "emoji": "📖"
+        }
+      ],
+      "listening": [
+        "まいにち なんじに おきますか。",
+        "ろくじに おきます。",
+        "あさごはんを たべますか。",
+        "はい、たべます。パンを たべます。",
+        "よる なにを しますか。テレビを みます。",
+        "まいにち なんじに おきますか。 (More audio)",
+        "ろくじに おきます。 (More audio)",
+        "あさごはんを たべますか。 (More audio)",
+        "はい、たべます。パンを たべます。 (More audio)",
+        "よる なにを しますか。テレビを みます。 (More audio)",
+        "まいにち なんじに おきますか。 (More audio)",
+        "ろくじに おきます。 (More audio)",
+        "あさごはんを たべますか。 (More audio)",
+        "はい、たべます。パンを たべます。 (More audio)",
+        "よる なにを しますか。テレビを みます。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What does 'たべます' mean?",
+          "options": [
+            "Drink",
+            "Sleep",
+            "Eat",
+            "Read"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I don't drink'?",
+          "options": [
+            "のみます",
+            "のみません",
+            "のみました",
+            "のみませんでした"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks destination with movement verbs?",
+          "options": [
+            "は",
+            "を",
+            "の",
+            "に"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What does 'かえります' mean?",
+          "options": [
+            "Go",
+            "Come",
+            "Return home",
+            "Run"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ばんごはん' means:",
+          "options": [
+            "Breakfast",
+            "Lunch",
+            "Dinner",
+            "Snack"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'たべます' mean? (Extra 6)",
+          "options": [
+            "Drink",
+            "Sleep",
+            "Eat",
+            "Read"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I don't drink'? (Extra 7)",
+          "options": [
+            "のみます",
+            "のみません",
+            "のみました",
+            "のみませんでした"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks destination with movement verbs? (Extra 8)",
+          "options": [
+            "は",
+            "を",
+            "の",
+            "に"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What does 'かえります' mean? (Extra 9)",
+          "options": [
+            "Go",
+            "Come",
+            "Return home",
+            "Run"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ばんごはん' means: (Extra 10)",
+          "options": [
+            "Breakfast",
+            "Lunch",
+            "Dinner",
+            "Snack"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'たべます' mean? (Extra 11)",
+          "options": [
+            "Drink",
+            "Sleep",
+            "Eat",
+            "Read"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I don't drink'? (Extra 12)",
+          "options": [
+            "のみます",
+            "のみません",
+            "のみました",
+            "のみませんでした"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which particle marks destination with movement verbs? (Extra 13)",
+          "options": [
+            "は",
+            "を",
+            "の",
+            "に"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "What does 'かえります' mean? (Extra 14)",
+          "options": [
+            "Go",
+            "Come",
+            "Return home",
+            "Run"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'ばんごはん' means: (Extra 15)",
+          "options": [
+            "Breakfast",
+            "Lunch",
+            "Dinner",
+            "Snack"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Lesson 7 — なにを しますか",
+      "topic": "Weekend Activities",
+      "vocabulary": [
+        {
+          "word": "きります",
+          "meaning": "Cut",
+          "emoji": "✂️"
+        },
+        {
+          "word": "おくります",
+          "meaning": "Send",
+          "emoji": "📤"
+        },
+        {
+          "word": "あげます",
+          "meaning": "Give (to someone)",
+          "emoji": "🎁"
+        },
+        {
+          "word": "もらいます",
+          "meaning": "Receive",
+          "emoji": "🎀"
+        },
+        {
+          "word": "かします",
+          "meaning": "Lend",
+          "emoji": "🤝"
+        },
+        {
+          "word": "かります",
+          "meaning": "Borrow",
+          "emoji": "🙏"
+        },
+        {
+          "word": "でんわします",
+          "meaning": "Telephone / Call",
+          "emoji": "📞"
+        },
+        {
+          "word": "さんぽします",
+          "meaning": "Take a walk",
+          "emoji": "🚶"
+        },
+        {
+          "word": "りょこうします",
+          "meaning": "Travel",
+          "emoji": "✈️"
+        },
+        {
+          "word": "かいものします",
+          "meaning": "Go shopping",
+          "emoji": "🛍️"
+        },
+        {
+          "word": "しゅくだい",
+          "meaning": "Homework",
+          "emoji": "📝"
+        },
+        {
+          "word": "てがみ",
+          "meaning": "Letter",
+          "emoji": "✉️"
+        },
+        {
+          "word": "にわ",
+          "meaning": "Garden",
+          "emoji": "🌻"
+        },
+        {
+          "word": "ともだち",
+          "meaning": "Friend",
+          "emoji": "👫"
+        },
+        {
+          "word": "かぞく",
+          "meaning": "Family",
+          "emoji": "👨‍👩‍👧‍👦"
+        },
+        {
+          "word": "いっしょに",
+          "meaning": "Together",
+          "emoji": "🤝"
+        },
+        {
+          "word": "すこし",
+          "meaning": "A little",
+          "emoji": "🤏"
+        },
+        {
+          "word": "たくさん",
+          "meaning": "A lot / Many",
+          "emoji": "📦"
+        },
+        {
+          "word": "もう",
+          "meaning": "Already / More",
+          "emoji": "✅"
+        },
+        {
+          "word": "まだ",
+          "meaning": "Still / Not yet",
+          "emoji": "⏳"
+        },
+        {
+          "word": "きります ✨",
+          "meaning": "Cut",
+          "emoji": "✂️"
+        },
+        {
+          "word": "おくります ✨",
+          "meaning": "Send",
+          "emoji": "📤"
+        },
+        {
+          "word": "あげます ✨",
+          "meaning": "Give (to someone)",
+          "emoji": "🎁"
+        },
+        {
+          "word": "もらいます ✨",
+          "meaning": "Receive",
+          "emoji": "🎀"
+        },
+        {
+          "word": "かします ✨",
+          "meaning": "Lend",
+          "emoji": "🤝"
+        },
+        {
+          "word": "かります ✨",
+          "meaning": "Borrow",
+          "emoji": "🙏"
+        },
+        {
+          "word": "でんわします ✨",
+          "meaning": "Telephone / Call",
+          "emoji": "📞"
+        },
+        {
+          "word": "さんぽします ✨",
+          "meaning": "Take a walk",
+          "emoji": "🚶"
+        },
+        {
+          "word": "りょこうします ✨",
+          "meaning": "Travel",
+          "emoji": "✈️"
+        },
+        {
+          "word": "かいものします ✨",
+          "meaning": "Go shopping",
+          "emoji": "🛍️"
+        },
+        {
+          "word": "しゅくだい ✨",
+          "meaning": "Homework",
+          "emoji": "📝"
+        },
+        {
+          "word": "てがみ ✨",
+          "meaning": "Letter",
+          "emoji": "✉️"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～を します (Doing activities)",
+          "explanation": "を (wo) marks the direct object — the thing being acted upon. Combined with します (to do), this forms activity expressions. Many nouns become verbs by adding します.",
+          "examples": [
+            "テニスを します。— I play tennis.",
+            "しゅくだいを します。— I do homework.",
+            "かいものを します。— I go shopping.",
+            "さんぽを します。— I take a walk.",
+            "でんわを します。— I make a phone call.",
+            "りょこうを します。— I travel.",
+            "てがみを かきます。— I write a letter.",
+            "しゃしんを とります。— I take a photo.",
+            "おんがくを ききます。— I listen to music.",
+            "えいごを べんきょうします。— I study English."
+          ]
+        },
+        {
+          "point": "～と いっしょに (Together with ~)",
+          "explanation": "と (to) connects people 'with/and', and いっしょに (issho ni) means 'together'. Combined: 'together with [person]'. This is used to say you're doing something with someone.",
+          "examples": [
+            "ともだちと いっしょに えいがを みます。— I watch movies together with my friend.",
+            "かぞくと いっしょに りょこうします。— I travel together with my family.",
+            "ミラーさんと いっしょに しょくじします。— I eat together with Mr. Miller.",
+            "せんせいと いっしょに べんきょうします。— I study together with the teacher.",
+            "ひとりで さんぽします。— I take a walk alone."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "書",
+          "reading": "か（く）",
+          "meaning": "Write",
+          "emoji": "✍️"
+        },
+        {
+          "kanji": "買",
+          "reading": "か（う）",
+          "meaning": "Buy",
+          "emoji": "🛍️"
+        },
+        {
+          "kanji": "来",
+          "reading": "く（る）",
+          "meaning": "Come",
+          "emoji": "🔜"
+        },
+        {
+          "kanji": "行",
+          "reading": "い（く）",
+          "meaning": "Go",
+          "emoji": "🔛"
+        },
+        {
+          "kanji": "人",
+          "reading": "ひと／じん",
+          "meaning": "Person",
+          "emoji": "🧑"
+        }
+      ],
+      "listening": [
+        "しゅうまつ なにを しましたか。",
+        "ともだちと いっしょに えいがを みました。",
+        "どんな えいがですか。",
+        "にほんの えいがです。おもしろかったです。",
+        "わたしは かぞくと りょこうしました。",
+        "しゅうまつ なにを しましたか。 (More audio)",
+        "ともだちと いっしょに えいがを みました。 (More audio)",
+        "どんな えいがですか。 (More audio)",
+        "にほんの えいがです。おもしろかったです。 (More audio)",
+        "わたしは かぞくと りょこうしました。 (More audio)",
+        "しゅうまつ なにを しましたか。 (More audio)",
+        "ともだちと いっしょに えいがを みました。 (More audio)",
+        "どんな えいがですか。 (More audio)",
+        "にほんの えいがです。おもしろかったです。 (More audio)",
+        "わたしは かぞくと りょこうしました。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What does 'かぞく' mean?",
+          "options": [
+            "Friend",
+            "Teacher",
+            "Family",
+            "Neighbor"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I take a walk'?",
+          "options": [
+            "さんぽを します",
+            "りょこうを します",
+            "かいものを します",
+            "しゅくだいを します"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'いっしょに' mean?",
+          "options": [
+            "Alone",
+            "Together",
+            "Separately",
+            "Sometimes"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'もらいます' mean?",
+          "options": [
+            "Give",
+            "Lend",
+            "Borrow",
+            "Receive"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "'たくさん' means:",
+          "options": [
+            "A little",
+            "A lot",
+            "Sometimes",
+            "Always"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'かぞく' mean? (Extra 6)",
+          "options": [
+            "Friend",
+            "Teacher",
+            "Family",
+            "Neighbor"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I take a walk'? (Extra 7)",
+          "options": [
+            "さんぽを します",
+            "りょこうを します",
+            "かいものを します",
+            "しゅくだいを します"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'いっしょに' mean? (Extra 8)",
+          "options": [
+            "Alone",
+            "Together",
+            "Separately",
+            "Sometimes"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'もらいます' mean? (Extra 9)",
+          "options": [
+            "Give",
+            "Lend",
+            "Borrow",
+            "Receive"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "'たくさん' means: (Extra 10)",
+          "options": [
+            "A little",
+            "A lot",
+            "Sometimes",
+            "Always"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'かぞく' mean? (Extra 11)",
+          "options": [
+            "Friend",
+            "Teacher",
+            "Family",
+            "Neighbor"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I take a walk'? (Extra 12)",
+          "options": [
+            "さんぽを します",
+            "りょこうを します",
+            "かいものを します",
+            "しゅくだいを します"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "What does 'いっしょに' mean? (Extra 13)",
+          "options": [
+            "Alone",
+            "Together",
+            "Separately",
+            "Sometimes"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'もらいます' mean? (Extra 14)",
+          "options": [
+            "Give",
+            "Lend",
+            "Borrow",
+            "Receive"
+          ],
+          "answer": 3
+        },
+        {
+          "question": "'たくさん' means: (Extra 15)",
+          "options": [
+            "A little",
+            "A lot",
+            "Sometimes",
+            "Always"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Lesson 8 — パワー電気は どこに ありますか",
+      "topic": "Existence & Location",
+      "vocabulary": [
+        {
+          "word": "あります",
+          "meaning": "There is/are (non-living)",
+          "emoji": "📦"
+        },
+        {
+          "word": "います",
+          "meaning": "There is/are (living)",
+          "emoji": "🧑"
+        },
+        {
+          "word": "うえ",
+          "meaning": "Above / On top",
+          "emoji": "⬆️"
+        },
+        {
+          "word": "した",
+          "meaning": "Below / Under",
+          "emoji": "⬇️"
+        },
+        {
+          "word": "まえ",
+          "meaning": "In front",
+          "emoji": "🔜"
+        },
+        {
+          "word": "うしろ",
+          "meaning": "Behind",
+          "emoji": "🔙"
+        },
+        {
+          "word": "みぎ",
+          "meaning": "Right side",
+          "emoji": "➡️"
+        },
+        {
+          "word": "ひだり",
+          "meaning": "Left side",
+          "emoji": "⬅️"
+        },
+        {
+          "word": "なか",
+          "meaning": "Inside",
+          "emoji": "📥"
+        },
+        {
+          "word": "そと",
+          "meaning": "Outside",
+          "emoji": "🌿"
+        },
+        {
+          "word": "となり",
+          "meaning": "Next to / Beside",
+          "emoji": "↔️"
+        },
+        {
+          "word": "ちかく",
+          "meaning": "Near / Close by",
+          "emoji": "📍"
+        },
+        {
+          "word": "あいだ",
+          "meaning": "Between",
+          "emoji": "↔️"
+        },
+        {
+          "word": "ねこ",
+          "meaning": "Cat",
+          "emoji": "🐱"
+        },
+        {
+          "word": "いぬ",
+          "meaning": "Dog",
+          "emoji": "🐕"
+        },
+        {
+          "word": "き",
+          "meaning": "Tree",
+          "emoji": "🌳"
+        },
+        {
+          "word": "はこ",
+          "meaning": "Box",
+          "emoji": "📦"
+        },
+        {
+          "word": "こうえん",
+          "meaning": "Park",
+          "emoji": "🌳"
+        },
+        {
+          "word": "スーパー",
+          "meaning": "Supermarket",
+          "emoji": "🏪"
+        },
+        {
+          "word": "ぎんこう",
+          "meaning": "Bank",
+          "emoji": "🏦"
+        },
+        {
+          "word": "あります ✨",
+          "meaning": "There is/are (non-living)",
+          "emoji": "📦"
+        },
+        {
+          "word": "います ✨",
+          "meaning": "There is/are (living)",
+          "emoji": "🧑"
+        },
+        {
+          "word": "うえ ✨",
+          "meaning": "Above / On top",
+          "emoji": "⬆️"
+        },
+        {
+          "word": "した ✨",
+          "meaning": "Below / Under",
+          "emoji": "⬇️"
+        },
+        {
+          "word": "まえ ✨",
+          "meaning": "In front",
+          "emoji": "🔜"
+        },
+        {
+          "word": "うしろ ✨",
+          "meaning": "Behind",
+          "emoji": "🔙"
+        },
+        {
+          "word": "みぎ ✨",
+          "meaning": "Right side",
+          "emoji": "➡️"
+        },
+        {
+          "word": "ひだり ✨",
+          "meaning": "Left side",
+          "emoji": "⬅️"
+        },
+        {
+          "word": "なか ✨",
+          "meaning": "Inside",
+          "emoji": "📥"
+        },
+        {
+          "word": "そと ✨",
+          "meaning": "Outside",
+          "emoji": "🌿"
+        },
+        {
+          "word": "となり ✨",
+          "meaning": "Next to / Beside",
+          "emoji": "↔️"
+        },
+        {
+          "word": "ちかく ✨",
+          "meaning": "Near / Close by",
+          "emoji": "📍"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～に あります／います (Existence)",
+          "explanation": "あります (arimasu) = exists/there is, for NON-LIVING things (objects, plants, buildings). います (imasu) = exists/there is, for LIVING things (people, animals). Location + に + あります/います. This distinction is crucial in Japanese!",
+          "examples": [
+            "つくえの うえに ほんが あります。— There is a book on the desk.",
+            "こうえんに こどもが います。— There are children in the park.",
+            "はこの なかに ねこが います。— There is a cat inside the box.",
+            "えきの まえに ぎんこうが あります。— There is a bank in front of the station.",
+            "スーパーの となりに ゆうびんきょくが あります。— There is a post office next to the supermarket.",
+            "いすの したに いぬが います。— There is a dog under the chair.",
+            "にわに きが あります。— There are trees in the garden.",
+            "じむしょに せんせいが います。— There is a teacher in the office.",
+            "テーブルの うえに りんごが みっつ あります。— There are three apples on the table.",
+            "えきの ちかくに ほんや が あります。— There is a bookstore near the station."
+          ]
+        },
+        {
+          "point": "～は ～に あります／います (Where something is)",
+          "explanation": "To say WHERE something IS located: [subject] は [place] に あります/います. This is the reverse of asking where something is — you're stating its location.",
+          "examples": [
+            "ほんは つくえの うえに あります。— The book is on the desk.",
+            "ねこは はこの なかに います。— The cat is inside the box.",
+            "ぎんこうは えきの まえに あります。— The bank is in front of the station.",
+            "やまださんは じむしょに います。— Mr. Yamada is in the office.",
+            "こどもは こうえんに います。— The children are in the park."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "山",
+          "reading": "やま",
+          "meaning": "Mountain",
+          "emoji": "⛰️"
+        },
+        {
+          "kanji": "川",
+          "reading": "かわ",
+          "meaning": "River",
+          "emoji": "🏞️"
+        },
+        {
+          "kanji": "本",
+          "reading": "ほん",
+          "meaning": "Book / Origin",
+          "emoji": "📚"
+        },
+        {
+          "kanji": "上",
+          "reading": "うえ",
+          "meaning": "Above / Up",
+          "emoji": "⬆️"
+        },
+        {
+          "kanji": "下",
+          "reading": "した",
+          "meaning": "Below / Down",
+          "emoji": "⬇️"
+        }
+      ],
+      "listening": [
+        "すみません、ゆうびんきょくは どこに ありますか。",
+        "えきの まえに あります。",
+        "ねこは どこに いますか。",
+        "はこの なかに います。",
+        "つくえの うえに なにが ありますか。ほんと えんぴつが あります。",
+        "すみません、ゆうびんきょくは どこに ありますか。 (More audio)",
+        "えきの まえに あります。 (More audio)",
+        "ねこは どこに いますか。 (More audio)",
+        "はこの なかに います。 (More audio)",
+        "つくえの うえに なにが ありますか。ほんと えんぴつが あります。 (More audio)",
+        "すみません、ゆうびんきょくは どこに ありますか。 (More audio)",
+        "えきの まえに あります。 (More audio)",
+        "ねこは どこに いますか。 (More audio)",
+        "はこの なかに います。 (More audio)",
+        "つくえの うえに なにが ありますか。ほんと えんぴつが あります。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "Which verb is used for the existence of NON-LIVING things?",
+          "options": [
+            "います",
+            "あります",
+            "します",
+            "なります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "A cat is living. Which verb describes its existence?",
+          "options": [
+            "あります",
+            "います",
+            "します",
+            "おきます"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'となり' mean?",
+          "options": [
+            "Behind",
+            "In front",
+            "Next to",
+            "Above"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'There is a bank in front of the station'?",
+          "options": [
+            "えきの まえに ぎんこうが います",
+            "えきの まえに ぎんこうが あります",
+            "えきの うしろに ぎんこうが あります",
+            "ぎんこうは えきが あります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'なか' mean?",
+          "options": [
+            "Outside",
+            "Between",
+            "Inside",
+            "Near"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Which verb is used for the existence of NON-LIVING things? (Extra 6)",
+          "options": [
+            "います",
+            "あります",
+            "します",
+            "なります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "A cat is living. Which verb describes its existence? (Extra 7)",
+          "options": [
+            "あります",
+            "います",
+            "します",
+            "おきます"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'となり' mean? (Extra 8)",
+          "options": [
+            "Behind",
+            "In front",
+            "Next to",
+            "Above"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'There is a bank in front of the station'? (Extra 9)",
+          "options": [
+            "えきの まえに ぎんこうが います",
+            "えきの まえに ぎんこうが あります",
+            "えきの うしろに ぎんこうが あります",
+            "ぎんこうは えきが あります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'なか' mean? (Extra 10)",
+          "options": [
+            "Outside",
+            "Between",
+            "Inside",
+            "Near"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Which verb is used for the existence of NON-LIVING things? (Extra 11)",
+          "options": [
+            "います",
+            "あります",
+            "します",
+            "なります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "A cat is living. Which verb describes its existence? (Extra 12)",
+          "options": [
+            "あります",
+            "います",
+            "します",
+            "おきます"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'となり' mean? (Extra 13)",
+          "options": [
+            "Behind",
+            "In front",
+            "Next to",
+            "Above"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'There is a bank in front of the station'? (Extra 14)",
+          "options": [
+            "えきの まえに ぎんこうが います",
+            "えきの まえに ぎんこうが あります",
+            "えきの うしろに ぎんこうが あります",
+            "ぎんこうは えきが あります"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'なか' mean? (Extra 15)",
+          "options": [
+            "Outside",
+            "Between",
+            "Inside",
+            "Near"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Lesson 9 — いっしょに いきませんか",
+      "topic": "Invitations & て-form",
+      "vocabulary": [
+        {
+          "word": "のります",
+          "meaning": "Ride / Board (transport)",
+          "emoji": "🚌"
+        },
+        {
+          "word": "おります",
+          "meaning": "Get off (transport)",
+          "emoji": "🚏"
+        },
+        {
+          "word": "のりかえます",
+          "meaning": "Transfer (transport)",
+          "emoji": "🔄"
+        },
+        {
+          "word": "あびます",
+          "meaning": "Take (a shower)",
+          "emoji": "🚿"
+        },
+        {
+          "word": "はいります",
+          "meaning": "Enter / Take (a bath)",
+          "emoji": "🛁"
+        },
+        {
+          "word": "でます",
+          "meaning": "Leave / Go out",
+          "emoji": "🚪"
+        },
+        {
+          "word": "けっこんします",
+          "meaning": "Get married",
+          "emoji": "💍"
+        },
+        {
+          "word": "えいが",
+          "meaning": "Movie",
+          "emoji": "🎬"
+        },
+        {
+          "word": "えいがかん",
+          "meaning": "Cinema / Movie theater",
+          "emoji": "🎭"
+        },
+        {
+          "word": "おんがく",
+          "meaning": "Music",
+          "emoji": "🎵"
+        },
+        {
+          "word": "コンサート",
+          "meaning": "Concert",
+          "emoji": "🎤"
+        },
+        {
+          "word": "どようび",
+          "meaning": "Saturday",
+          "emoji": "📅"
+        },
+        {
+          "word": "にちようび",
+          "meaning": "Sunday",
+          "emoji": "🌞"
+        },
+        {
+          "word": "いつ",
+          "meaning": "When?",
+          "emoji": "📅"
+        },
+        {
+          "word": "どうですか",
+          "meaning": "How about it? / How is it?",
+          "emoji": "🤔"
+        },
+        {
+          "word": "ぜひ",
+          "meaning": "By all means / Definitely",
+          "emoji": "✨"
+        },
+        {
+          "word": "ちょっと",
+          "meaning": "A little / (declining politely)",
+          "emoji": "😅"
+        },
+        {
+          "word": "また",
+          "meaning": "Again",
+          "emoji": "🔁"
+        },
+        {
+          "word": "いつか",
+          "meaning": "Someday",
+          "emoji": "🌈"
+        },
+        {
+          "word": "ほんとうに",
+          "meaning": "Really / Truly",
+          "emoji": "💯"
+        },
+        {
+          "word": "のります ✨",
+          "meaning": "Ride / Board (transport)",
+          "emoji": "🚌"
+        },
+        {
+          "word": "おります ✨",
+          "meaning": "Get off (transport)",
+          "emoji": "🚏"
+        },
+        {
+          "word": "のりかえます ✨",
+          "meaning": "Transfer (transport)",
+          "emoji": "🔄"
+        },
+        {
+          "word": "あびます ✨",
+          "meaning": "Take (a shower)",
+          "emoji": "🚿"
+        },
+        {
+          "word": "はいります ✨",
+          "meaning": "Enter / Take (a bath)",
+          "emoji": "🛁"
+        },
+        {
+          "word": "でます ✨",
+          "meaning": "Leave / Go out",
+          "emoji": "🚪"
+        },
+        {
+          "word": "けっこんします ✨",
+          "meaning": "Get married",
+          "emoji": "💍"
+        },
+        {
+          "word": "えいが ✨",
+          "meaning": "Movie",
+          "emoji": "🎬"
+        },
+        {
+          "word": "えいがかん ✨",
+          "meaning": "Cinema / Movie theater",
+          "emoji": "🎭"
+        },
+        {
+          "word": "おんがく ✨",
+          "meaning": "Music",
+          "emoji": "🎵"
+        },
+        {
+          "word": "コンサート ✨",
+          "meaning": "Concert",
+          "emoji": "🎤"
+        },
+        {
+          "word": "どようび ✨",
+          "meaning": "Saturday",
+          "emoji": "📅"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～ませんか (Invitation — Won't you ~?)",
+          "explanation": "Adding か to the negative polite form ません creates an invitation: 'Won't you ~ (with me)?' It's a softer, more polite invitation than ましょう. Use it to invite someone to do something together.",
+          "examples": [
+            "いっしょに えいがを みませんか。— Won't you watch a movie with me?",
+            "コンサートに いきませんか。— Won't you go to the concert?",
+            "いっしょに ひるごはんを たべませんか。— Won't you eat lunch with me?",
+            "テニスを しませんか。— Won't you play tennis?",
+            "こうえんを さんぽしませんか。— Won't you take a walk in the park?"
+          ]
+        },
+        {
+          "point": "～ましょう (Suggestion — Let's ~)",
+          "explanation": "ましょう (mashou) attached to a verb stem means 'Let's ~'. It's used to make a suggestion or accept an invitation enthusiastically. More direct and decisive than ませんか.",
+          "examples": [
+            "いっしょに いきましょう。— Let's go together.",
+            "ひるごはんを たべましょう。— Let's eat lunch.",
+            "にほんごを べんきょうしましょう。— Let's study Japanese.",
+            "さんぽしましょう。— Let's take a walk.",
+            "はじめましょう。— Let's begin."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "右",
+          "reading": "みぎ",
+          "meaning": "Right",
+          "emoji": "➡️"
+        },
+        {
+          "kanji": "左",
+          "reading": "ひだり",
+          "meaning": "Left",
+          "emoji": "⬅️"
+        },
+        {
+          "kanji": "前",
+          "reading": "まえ",
+          "meaning": "Front / Before",
+          "emoji": "🔜"
+        },
+        {
+          "kanji": "後",
+          "reading": "うしろ／あと",
+          "meaning": "Behind / After",
+          "emoji": "🔙"
+        },
+        {
+          "kanji": "中",
+          "reading": "なか",
+          "meaning": "Inside / Middle",
+          "emoji": "📥"
+        }
+      ],
+      "listening": [
+        "どようびに いっしょに えいがを みませんか。",
+        "いいですね。ぜひ いきましょう。",
+        "なんじに しますか。",
+        "ごごさんじは どうですか。",
+        "いいですよ。えいがかんの まえで あいましょう。",
+        "どようびに いっしょに えいがを みませんか。 (More audio)",
+        "いいですね。ぜひ いきましょう。 (More audio)",
+        "なんじに しますか。 (More audio)",
+        "ごごさんじは どうですか。 (More audio)",
+        "いいですよ。えいがかんの まえで あいましょう。 (More audio)",
+        "どようびに いっしょに えいがを みませんか。 (More audio)",
+        "いいですね。ぜひ いきましょう。 (More audio)",
+        "なんじに しますか。 (More audio)",
+        "ごごさんじは どうですか。 (More audio)",
+        "いいですよ。えいがかんの まえで あいましょう。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What does '～ませんか' express?",
+          "options": [
+            "A command",
+            "An invitation",
+            "A question about ability",
+            "A past action"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say 'Let's go'?",
+          "options": [
+            "いきませんか",
+            "いきましょう",
+            "いきます",
+            "いきました"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ぜひ' mean?",
+          "options": [
+            "Maybe",
+            "Probably",
+            "By all means",
+            "Sometimes"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "When declining politely, Japanese often use:",
+          "options": [
+            "ぜひ",
+            "ちょっと",
+            "いっしょに",
+            "もちろん"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'コンサート' means:",
+          "options": [
+            "Contest",
+            "Concert",
+            "Convenience store",
+            "Community"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does '～ませんか' express? (Extra 6)",
+          "options": [
+            "A command",
+            "An invitation",
+            "A question about ability",
+            "A past action"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say 'Let's go'? (Extra 7)",
+          "options": [
+            "いきませんか",
+            "いきましょう",
+            "いきます",
+            "いきました"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ぜひ' mean? (Extra 8)",
+          "options": [
+            "Maybe",
+            "Probably",
+            "By all means",
+            "Sometimes"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "When declining politely, Japanese often use: (Extra 9)",
+          "options": [
+            "ぜひ",
+            "ちょっと",
+            "いっしょに",
+            "もちろん"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'コンサート' means: (Extra 10)",
+          "options": [
+            "Contest",
+            "Concert",
+            "Convenience store",
+            "Community"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does '～ませんか' express? (Extra 11)",
+          "options": [
+            "A command",
+            "An invitation",
+            "A question about ability",
+            "A past action"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say 'Let's go'? (Extra 12)",
+          "options": [
+            "いきませんか",
+            "いきましょう",
+            "いきます",
+            "いきました"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ぜひ' mean? (Extra 13)",
+          "options": [
+            "Maybe",
+            "Probably",
+            "By all means",
+            "Sometimes"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "When declining politely, Japanese often use: (Extra 14)",
+          "options": [
+            "ぜひ",
+            "ちょっと",
+            "いっしょに",
+            "もちろん"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'コンサート' means: (Extra 15)",
+          "options": [
+            "Contest",
+            "Concert",
+            "Convenience store",
+            "Community"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Lesson 10 — グラントさんは どんな ひとですか",
+      "topic": "Adjectives & Descriptions",
+      "vocabulary": [
+        {
+          "word": "おおきい",
+          "meaning": "Big / Large",
+          "emoji": "🐘"
+        },
+        {
+          "word": "ちいさい",
+          "meaning": "Small / Little",
+          "emoji": "🐭"
+        },
+        {
+          "word": "あたらしい",
+          "meaning": "New",
+          "emoji": "✨"
+        },
+        {
+          "word": "ふるい",
+          "meaning": "Old (not for people)",
+          "emoji": "📜"
+        },
+        {
+          "word": "いい／よい",
+          "meaning": "Good",
+          "emoji": "👍"
+        },
+        {
+          "word": "わるい",
+          "meaning": "Bad",
+          "emoji": "👎"
+        },
+        {
+          "word": "あつい",
+          "meaning": "Hot / Thick",
+          "emoji": "🔥"
+        },
+        {
+          "word": "さむい",
+          "meaning": "Cold (weather)",
+          "emoji": "❄️"
+        },
+        {
+          "word": "つめたい",
+          "meaning": "Cold (to touch/drink)",
+          "emoji": "🧊"
+        },
+        {
+          "word": "むずかしい",
+          "meaning": "Difficult",
+          "emoji": "🤯"
+        },
+        {
+          "word": "やさしい",
+          "meaning": "Easy / Kind",
+          "emoji": "😊"
+        },
+        {
+          "word": "たのしい",
+          "meaning": "Fun / Enjoyable",
+          "emoji": "🎉"
+        },
+        {
+          "word": "おもしろい",
+          "meaning": "Interesting / Funny",
+          "emoji": "😄"
+        },
+        {
+          "word": "つまらない",
+          "meaning": "Boring",
+          "emoji": "😑"
+        },
+        {
+          "word": "きれいな",
+          "meaning": "Beautiful / Clean (な-adj)",
+          "emoji": "🌸"
+        },
+        {
+          "word": "にぎやかな",
+          "meaning": "Lively / Bustling (な-adj)",
+          "emoji": "🎊"
+        },
+        {
+          "word": "しずかな",
+          "meaning": "Quiet (な-adj)",
+          "emoji": "🤫"
+        },
+        {
+          "word": "ゆうめいな",
+          "meaning": "Famous (な-adj)",
+          "emoji": "⭐"
+        },
+        {
+          "word": "すきな",
+          "meaning": "Liked / Favourite (な-adj)",
+          "emoji": "❤️"
+        },
+        {
+          "word": "きらいな",
+          "meaning": "Disliked (な-adj)",
+          "emoji": "💔"
+        },
+        {
+          "word": "おおきい ✨",
+          "meaning": "Big / Large",
+          "emoji": "🐘"
+        },
+        {
+          "word": "ちいさい ✨",
+          "meaning": "Small / Little",
+          "emoji": "🐭"
+        },
+        {
+          "word": "あたらしい ✨",
+          "meaning": "New",
+          "emoji": "✨"
+        },
+        {
+          "word": "ふるい ✨",
+          "meaning": "Old (not for people)",
+          "emoji": "📜"
+        },
+        {
+          "word": "いい／よい ✨",
+          "meaning": "Good",
+          "emoji": "👍"
+        },
+        {
+          "word": "わるい ✨",
+          "meaning": "Bad",
+          "emoji": "👎"
+        },
+        {
+          "word": "あつい ✨",
+          "meaning": "Hot / Thick",
+          "emoji": "🔥"
+        },
+        {
+          "word": "さむい ✨",
+          "meaning": "Cold (weather)",
+          "emoji": "❄️"
+        },
+        {
+          "word": "つめたい ✨",
+          "meaning": "Cold (to touch/drink)",
+          "emoji": "🧊"
+        },
+        {
+          "word": "むずかしい ✨",
+          "meaning": "Difficult",
+          "emoji": "🤯"
+        },
+        {
+          "word": "やさしい ✨",
+          "meaning": "Easy / Kind",
+          "emoji": "😊"
+        },
+        {
+          "word": "たのしい ✨",
+          "meaning": "Fun / Enjoyable",
+          "emoji": "🎉"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "い-adjectives (い形容詞)",
+          "explanation": "い-adjectives end in い and conjugate directly. Present affirmative: adj+い+です. Present negative: adj stem + くない+です. These adjectives can directly modify nouns (drop です) or form predicates.",
+          "examples": [
+            "このほんは おもしろいです。— This book is interesting.",
+            "きょうは あついです。— Today is hot.",
+            "にほんごは むずかしくないです。— Japanese is not difficult.",
+            "あのレストランは あたらしくないです。— That restaurant is not new.",
+            "このかばんは おおきいです。— This bag is big.",
+            "ちいさい ねこです。— It is a small cat.",
+            "いい てんきですね。— Nice weather, isn't it.",
+            "たのしい えいがでした。— It was a fun movie.",
+            "やさしい せんせいです。— He/she is a kind teacher.",
+            "ふるい くるまです。— It is an old car."
+          ]
+        },
+        {
+          "point": "な-adjectives (な形容詞)",
+          "explanation": "な-adjectives behave more like nouns. When used as predicates: adj+です/じゃありません. When modifying a noun: adj+な+noun. Common な-adjectives: きれいな、しずかな、にぎやかな、ゆうめいな、すきな、きらいな、べんりな.",
+          "examples": [
+            "このまちは しずかです。— This town is quiet.",
+            "あのまちは にぎやかじゃ ありません。— That town is not lively.",
+            "さくらは きれいな はなです。— Cherry blossoms are beautiful flowers.",
+            "ここは しずかな こうえんです。— This is a quiet park.",
+            "わたしは にほんごが すきです。— I like Japanese.",
+            "やまださんは ゆうめいな かたです。— Mr. Yamada is a famous person.",
+            "べんりな ばしょです。— It is a convenient place.",
+            "きれいな まちですね。— It's a beautiful town, isn't it.",
+            "わたしは さかなが きらいです。— I dislike fish.",
+            "しずかな へやが すきです。— I like quiet rooms."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "大",
+          "reading": "おお（きい）／だい",
+          "meaning": "Big / Large",
+          "emoji": "🐘"
+        },
+        {
+          "kanji": "小",
+          "reading": "ちい（さい）／しょう",
+          "meaning": "Small / Little",
+          "emoji": "🐭"
+        },
+        {
+          "kanji": "新",
+          "reading": "あたら（しい）／しん",
+          "meaning": "New",
+          "emoji": "✨"
+        },
+        {
+          "kanji": "古",
+          "reading": "ふる（い）／こ",
+          "meaning": "Old",
+          "emoji": "📜"
+        },
+        {
+          "kanji": "高",
+          "reading": "たか（い）",
+          "meaning": "High / Expensive / Tall",
+          "emoji": "💸"
+        }
+      ],
+      "listening": [
+        "グラントさんは どんな ひとですか。",
+        "やさしくて おもしろい ひとです。",
+        "にほんごは むずかしいですか。",
+        "はい、でも たのしいです。",
+        "このまちは しずかで きれいですね。",
+        "グラントさんは どんな ひとですか。 (More audio)",
+        "やさしくて おもしろい ひとです。 (More audio)",
+        "にほんごは むずかしいですか。 (More audio)",
+        "はい、でも たのしいです。 (More audio)",
+        "このまちは しずかで きれいですね。 (More audio)",
+        "グラントさんは どんな ひとですか。 (More audio)",
+        "やさしくて おもしろい ひとです。 (More audio)",
+        "にほんごは むずかしいですか。 (More audio)",
+        "はい、でも たのしいです。 (More audio)",
+        "このまちは しずかで きれいですね。 (More audio)"
+      ],
+      "quiz": [
+        {
+          "question": "What is the negative form of 'おおきい'?",
+          "options": [
+            "おおきくない",
+            "おおきじゃない",
+            "おおきでない",
+            "おおきないです"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which is a な-adjective?",
+          "options": [
+            "おもしろい",
+            "あつい",
+            "きれいな",
+            "あたらしい"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do な-adjectives modify nouns?",
+          "options": [
+            "Directly (no change)",
+            "Add い before noun",
+            "Add な before noun",
+            "Add の before noun"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'にぎやかな' mean?",
+          "options": [
+            "Quiet",
+            "Boring",
+            "Lively",
+            "Beautiful"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'わたしは にほんごが すきです' means:",
+          "options": [
+            "I am good at Japanese",
+            "I like Japanese",
+            "I study Japanese",
+            "I speak Japanese"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the negative form of 'おおきい'? (Extra 6)",
+          "options": [
+            "おおきくない",
+            "おおきじゃない",
+            "おおきでない",
+            "おおきないです"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which is a な-adjective? (Extra 7)",
+          "options": [
+            "おもしろい",
+            "あつい",
+            "きれいな",
+            "あたらしい"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do な-adjectives modify nouns? (Extra 8)",
+          "options": [
+            "Directly (no change)",
+            "Add い before noun",
+            "Add な before noun",
+            "Add の before noun"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'にぎやかな' mean? (Extra 9)",
+          "options": [
+            "Quiet",
+            "Boring",
+            "Lively",
+            "Beautiful"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'わたしは にほんごが すきです' means: (Extra 10)",
+          "options": [
+            "I am good at Japanese",
+            "I like Japanese",
+            "I study Japanese",
+            "I speak Japanese"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the negative form of 'おおきい'? (Extra 11)",
+          "options": [
+            "おおきくない",
+            "おおきじゃない",
+            "おおきでない",
+            "おおきないです"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which is a な-adjective? (Extra 12)",
+          "options": [
+            "おもしろい",
+            "あつい",
+            "きれいな",
+            "あたらしい"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do な-adjectives modify nouns? (Extra 13)",
+          "options": [
+            "Directly (no change)",
+            "Add い before noun",
+            "Add な before noun",
+            "Add の before noun"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'にぎやかな' mean? (Extra 14)",
+          "options": [
+            "Quiet",
+            "Boring",
+            "Lively",
+            "Beautiful"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "'わたしは にほんごが すきです' means: (Extra 15)",
+          "options": [
+            "I am good at Japanese",
+            "I like Japanese",
+            "I study Japanese",
+            "I speak Japanese"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

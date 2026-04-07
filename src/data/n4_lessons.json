@@ -1,0 +1,1657 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 — て形",
+      "topic": "Te-form",
+      "vocabulary": [
+        {
+          "word": "おしえます",
+          "meaning": "Teach",
+          "emoji": "👨‍🏫"
+        },
+        {
+          "word": "ならいます",
+          "meaning": "Learn",
+          "emoji": "📖"
+        },
+        {
+          "word": "すわります",
+          "meaning": "Sit down",
+          "emoji": "🪑"
+        },
+        {
+          "word": "たちます",
+          "meaning": "Stand up",
+          "emoji": "🧍"
+        },
+        {
+          "word": "つかいます",
+          "meaning": "Use",
+          "emoji": "🔧"
+        },
+        {
+          "word": "おきます",
+          "meaning": "Put / Place",
+          "emoji": "📦"
+        },
+        {
+          "word": "つくります",
+          "meaning": "Make / Create",
+          "emoji": "🔨"
+        },
+        {
+          "word": "うります",
+          "meaning": "Sell",
+          "emoji": "💰"
+        },
+        {
+          "word": "しります",
+          "meaning": "Know",
+          "emoji": "💡"
+        },
+        {
+          "word": "すみます",
+          "meaning": "Live / Reside",
+          "emoji": "🏠"
+        },
+        {
+          "word": "けんきゅうします",
+          "meaning": "Research",
+          "emoji": "🔬"
+        },
+        {
+          "word": "しりょう",
+          "meaning": "Materials / Documents",
+          "emoji": "📄"
+        },
+        {
+          "word": "カタログ",
+          "meaning": "Catalog",
+          "emoji": "📋"
+        },
+        {
+          "word": "じこしょうかい",
+          "meaning": "Self-introduction",
+          "emoji": "🙋"
+        },
+        {
+          "word": "おさけ",
+          "meaning": "Alcohol / Sake",
+          "emoji": "🍶"
+        },
+        {
+          "word": "もんだい",
+          "meaning": "Problem / Question",
+          "emoji": "❓"
+        },
+        {
+          "word": "こたえ",
+          "meaning": "Answer",
+          "emoji": "✅"
+        },
+        {
+          "word": "まっすぐ",
+          "meaning": "Straight ahead",
+          "emoji": "⬆️"
+        },
+        {
+          "word": "ゆっくり",
+          "meaning": "Slowly",
+          "emoji": "🐢"
+        },
+        {
+          "word": "すぐ",
+          "meaning": "Immediately",
+          "emoji": "⚡"
+        },
+        {
+          "word": "おしえます ✨",
+          "meaning": "Teach",
+          "emoji": "👨‍🏫"
+        },
+        {
+          "word": "ならいます ✨",
+          "meaning": "Learn",
+          "emoji": "📖"
+        },
+        {
+          "word": "すわります ✨",
+          "meaning": "Sit down",
+          "emoji": "🪑"
+        },
+        {
+          "word": "たちます ✨",
+          "meaning": "Stand up",
+          "emoji": "🧍"
+        },
+        {
+          "word": "つかいます ✨",
+          "meaning": "Use",
+          "emoji": "🔧"
+        },
+        {
+          "word": "おきます ✨",
+          "meaning": "Put / Place",
+          "emoji": "📦"
+        },
+        {
+          "word": "つくります ✨",
+          "meaning": "Make / Create",
+          "emoji": "🔨"
+        },
+        {
+          "word": "うります ✨",
+          "meaning": "Sell",
+          "emoji": "💰"
+        },
+        {
+          "word": "しります ✨",
+          "meaning": "Know",
+          "emoji": "💡"
+        },
+        {
+          "word": "すみます ✨",
+          "meaning": "Live / Reside",
+          "emoji": "🏠"
+        },
+        {
+          "word": "けんきゅうします ✨",
+          "meaning": "Research",
+          "emoji": "🔬"
+        },
+        {
+          "word": "しりょう ✨",
+          "meaning": "Materials / Documents",
+          "emoji": "📄"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "Verb て-form (て形)",
+          "explanation": "The て-form is one of the most important verb conjugations in Japanese. It connects actions, makes requests, and forms progressive tenses. Group 1 verbs follow specific sound changes: う/つ/る→って, む/ぶ/ぬ→んで, く→いて, ぐ→いで, す→して. Group 2 verbs: drop ます, add て. Group 3: します→して, きます→きて.",
+          "examples": [
+            "たって ください。— Please stand up.",
+            "すわって ください。— Please sit down.",
+            "ここに なまえを かいて ください。— Please write your name here.",
+            "ちょっと まって ください。— Please wait a moment.",
+            "もう いちど いって ください。— Please say it one more time.",
+            "ゆっくり はなして ください。— Please speak slowly.",
+            "この ことばを おしえて ください。— Please teach me this word.",
+            "でんきを つけて ください。— Please turn on the light.",
+            "でんきを けして ください。— Please turn off the light.",
+            "すみませんが、しゃしんを とって ください。— Excuse me, please take a photo.",
+            "ここで たばこを すわないで ください。— Please don't smoke here.",
+            "しずかに して ください。— Please be quiet.",
+            "このへやを つかって ください。— Please use this room.",
+            "じしょを かして ください。— Please lend me a dictionary.",
+            "もんだいの こたえを おしえて ください。— Please tell me the answer to the problem."
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "教",
+          "reading": "おし（える）",
+          "meaning": "Teach",
+          "emoji": "👨‍🏫",
+          "onyomi": "キョウ",
+          "kunyomi": "おし（える）"
+        },
+        {
+          "kanji": "習",
+          "reading": "なら（う）",
+          "meaning": "Learn",
+          "emoji": "📖",
+          "onyomi": "シュウ",
+          "kunyomi": "なら（う）"
+        },
+        {
+          "kanji": "使",
+          "reading": "つか（う）",
+          "meaning": "Use",
+          "emoji": "🔧",
+          "onyomi": "シ",
+          "kunyomi": "つか（う）"
+        },
+        {
+          "kanji": "作",
+          "reading": "つく（る）",
+          "meaning": "Make",
+          "emoji": "🔨",
+          "onyomi": "サク",
+          "kunyomi": "つく（る）"
+        },
+        {
+          "kanji": "住",
+          "reading": "す（む）",
+          "meaning": "Live",
+          "emoji": "🏠",
+          "onyomi": "ジュウ",
+          "kunyomi": "す（む）"
+        }
+      ],
+      "listening": [
+        {
+          "sentence": "すみません、ゆっくり はなして ください。",
+          "question": "What did the speaker request?",
+          "options": [
+            "Speak loudly",
+            "Speak slowly",
+            "Speak quickly",
+            "Stop speaking"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "ここに なまえを かいて ください。",
+          "question": "What should you do here?",
+          "options": [
+            "Read your name",
+            "Say your name",
+            "Write your name",
+            "Forget your name"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "でんきを けして ください。",
+          "question": "What action is requested?",
+          "options": [
+            "Turn on the light",
+            "Turn off the light",
+            "Fix the light",
+            "Buy a light"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "しゃしんを とって ください。",
+          "question": "What is the request?",
+          "options": [
+            "Delete a photo",
+            "Look at a photo",
+            "Take a photo",
+            "Send a photo"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "この もんだいの こたえを おしえて ください。",
+          "question": "What does the speaker want?",
+          "options": [
+            "The question",
+            "The answer",
+            "The textbook",
+            "The teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "すみません、ゆっくり はなして ください。 (More audio)",
+          "question": "What did the speaker request?",
+          "options": [
+            "Speak loudly",
+            "Speak slowly",
+            "Speak quickly",
+            "Stop speaking"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "ここに なまえを かいて ください。 (More audio)",
+          "question": "What should you do here?",
+          "options": [
+            "Read your name",
+            "Say your name",
+            "Write your name",
+            "Forget your name"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "でんきを けして ください。 (More audio)",
+          "question": "What action is requested?",
+          "options": [
+            "Turn on the light",
+            "Turn off the light",
+            "Fix the light",
+            "Buy a light"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "しゃしんを とって ください。 (More audio)",
+          "question": "What is the request?",
+          "options": [
+            "Delete a photo",
+            "Look at a photo",
+            "Take a photo",
+            "Send a photo"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "この もんだいの こたえを おしえて ください。 (More audio)",
+          "question": "What does the speaker want?",
+          "options": [
+            "The question",
+            "The answer",
+            "The textbook",
+            "The teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "すみません、ゆっくり はなして ください。 (More audio)",
+          "question": "What did the speaker request?",
+          "options": [
+            "Speak loudly",
+            "Speak slowly",
+            "Speak quickly",
+            "Stop speaking"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "ここに なまえを かいて ください。 (More audio)",
+          "question": "What should you do here?",
+          "options": [
+            "Read your name",
+            "Say your name",
+            "Write your name",
+            "Forget your name"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "でんきを けして ください。 (More audio)",
+          "question": "What action is requested?",
+          "options": [
+            "Turn on the light",
+            "Turn off the light",
+            "Fix the light",
+            "Buy a light"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "しゃしんを とって ください。 (More audio)",
+          "question": "What is the request?",
+          "options": [
+            "Delete a photo",
+            "Look at a photo",
+            "Take a photo",
+            "Send a photo"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "この もんだいの こたえを おしえて ください。 (More audio)",
+          "question": "What does the speaker want?",
+          "options": [
+            "The question",
+            "The answer",
+            "The textbook",
+            "The teacher"
+          ],
+          "answer": 1
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is the て-form of 'かきます'?",
+          "options": [
+            "かいて",
+            "かきて",
+            "かって",
+            "かして"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How do you say 'Please sit down'?",
+          "options": [
+            "たって ください",
+            "すわって ください",
+            "あるいて ください",
+            "はしって ください"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ゆっくり' mean?",
+          "options": [
+            "Quickly",
+            "Loudly",
+            "Slowly",
+            "Quietly"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the て-form of 'のみます'?",
+          "options": [
+            "のみて",
+            "のって",
+            "のんで",
+            "のいで"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'もんだい' mean?",
+          "options": [
+            "Answer",
+            "Teacher",
+            "Problem",
+            "Student"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the て-form of 'かきます'? (Extra 6)",
+          "options": [
+            "かいて",
+            "かきて",
+            "かって",
+            "かして"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How do you say 'Please sit down'? (Extra 7)",
+          "options": [
+            "たって ください",
+            "すわって ください",
+            "あるいて ください",
+            "はしって ください"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ゆっくり' mean? (Extra 8)",
+          "options": [
+            "Quickly",
+            "Loudly",
+            "Slowly",
+            "Quietly"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the て-form of 'のみます'? (Extra 9)",
+          "options": [
+            "のみて",
+            "のって",
+            "のんで",
+            "のいで"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'もんだい' mean? (Extra 10)",
+          "options": [
+            "Answer",
+            "Teacher",
+            "Problem",
+            "Student"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the て-form of 'かきます'? (Extra 11)",
+          "options": [
+            "かいて",
+            "かきて",
+            "かって",
+            "かして"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How do you say 'Please sit down'? (Extra 12)",
+          "options": [
+            "たって ください",
+            "すわって ください",
+            "あるいて ください",
+            "はしって ください"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'ゆっくり' mean? (Extra 13)",
+          "options": [
+            "Quickly",
+            "Loudly",
+            "Slowly",
+            "Quietly"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What is the て-form of 'のみます'? (Extra 14)",
+          "options": [
+            "のみて",
+            "のって",
+            "のんで",
+            "のいで"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'もんだい' mean? (Extra 15)",
+          "options": [
+            "Answer",
+            "Teacher",
+            "Problem",
+            "Student"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 — ています",
+      "topic": "Progressive & States",
+      "vocabulary": [
+        {
+          "word": "すんでいます",
+          "meaning": "Living (in a place)",
+          "emoji": "🏠"
+        },
+        {
+          "word": "しっています",
+          "meaning": "Know / Knowing",
+          "emoji": "💡"
+        },
+        {
+          "word": "もっています",
+          "meaning": "Have / Carrying",
+          "emoji": "🎒"
+        },
+        {
+          "word": "けっこんしています",
+          "meaning": "Being married",
+          "emoji": "💍"
+        },
+        {
+          "word": "はたらいています",
+          "meaning": "Working",
+          "emoji": "💼"
+        },
+        {
+          "word": "あめがふっています",
+          "meaning": "It's raining",
+          "emoji": "🌧️"
+        },
+        {
+          "word": "くもっています",
+          "meaning": "It's cloudy",
+          "emoji": "☁️"
+        },
+        {
+          "word": "はれています",
+          "meaning": "It's sunny / clear",
+          "emoji": "☀️"
+        },
+        {
+          "word": "つとめています",
+          "meaning": "Employed at",
+          "emoji": "🏢"
+        },
+        {
+          "word": "やせています",
+          "meaning": "Being thin",
+          "emoji": "🧑"
+        },
+        {
+          "word": "ふとっています",
+          "meaning": "Being fat",
+          "emoji": "🐻"
+        },
+        {
+          "word": "きています",
+          "meaning": "Wearing (top)",
+          "emoji": "👔"
+        },
+        {
+          "word": "はいています",
+          "meaning": "Wearing (bottom/shoes)",
+          "emoji": "👟"
+        },
+        {
+          "word": "かぶっています",
+          "meaning": "Wearing (hat)",
+          "emoji": "🧢"
+        },
+        {
+          "word": "かけています",
+          "meaning": "Wearing (glasses)",
+          "emoji": "👓"
+        },
+        {
+          "word": "じんこう",
+          "meaning": "Population",
+          "emoji": "👥"
+        },
+        {
+          "word": "ちず",
+          "meaning": "Map",
+          "emoji": "🗺️"
+        },
+        {
+          "word": "できます",
+          "meaning": "Can do / Completed",
+          "emoji": "✅"
+        },
+        {
+          "word": "おぼえています",
+          "meaning": "Remembering",
+          "emoji": "🧠"
+        },
+        {
+          "word": "わすれています",
+          "meaning": "Forgetting / Having forgotten",
+          "emoji": "😵"
+        },
+        {
+          "word": "すんでいます ✨",
+          "meaning": "Living (in a place)",
+          "emoji": "🏠"
+        },
+        {
+          "word": "しっています ✨",
+          "meaning": "Know / Knowing",
+          "emoji": "💡"
+        },
+        {
+          "word": "もっています ✨",
+          "meaning": "Have / Carrying",
+          "emoji": "🎒"
+        },
+        {
+          "word": "けっこんしています ✨",
+          "meaning": "Being married",
+          "emoji": "💍"
+        },
+        {
+          "word": "はたらいています ✨",
+          "meaning": "Working",
+          "emoji": "💼"
+        },
+        {
+          "word": "あめがふっています ✨",
+          "meaning": "It's raining",
+          "emoji": "🌧️"
+        },
+        {
+          "word": "くもっています ✨",
+          "meaning": "It's cloudy",
+          "emoji": "☁️"
+        },
+        {
+          "word": "はれています ✨",
+          "meaning": "It's sunny / clear",
+          "emoji": "☀️"
+        },
+        {
+          "word": "つとめています ✨",
+          "meaning": "Employed at",
+          "emoji": "🏢"
+        },
+        {
+          "word": "やせています ✨",
+          "meaning": "Being thin",
+          "emoji": "🧑"
+        },
+        {
+          "word": "ふとっています ✨",
+          "meaning": "Being fat",
+          "emoji": "🐻"
+        },
+        {
+          "word": "きています ✨",
+          "meaning": "Wearing (top)",
+          "emoji": "👔"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "Verb ています (Progressive / State)",
+          "explanation": "ています has two main uses: (1) ongoing action happening NOW (like English -ing), e.g., 'eating', 'reading'. (2) A resulting STATE from a past action, e.g., 'married' (got married and still is), 'knowing' (learned and still knows). Context determines which meaning applies.",
+          "examples": [
+            "いま ごはんを たべて います。— I am eating now.",
+            "ほんを よんで います。— I am reading a book.",
+            "あめが ふって います。— It is raining.",
+            "わたしは とうきょうに すんで います。— I live in Tokyo.",
+            "やまださんは けっこん して います。— Mr. Yamada is married.",
+            "わたしは IMCに つとめて います。— I work at IMC.",
+            "かのじょは めがねを かけて います。— She is wearing glasses.",
+            "あの ひとは ぼうしを かぶって います。— That person is wearing a hat.",
+            "いいえ、しりません。— No, I don't know. (NOT しっていません)",
+            "この ことばの いみを おぼえて いますか。— Do you remember this word's meaning?",
+            "かぎを もって いますか。— Do you have a key?",
+            "きょうは はれて います。— Today is sunny.",
+            "おとうとは ふとって います。— My younger brother is fat.",
+            "あねは やせて います。— My older sister is thin.",
+            "でんわばんごうを しって いますか。— Do you know the phone number?"
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "知",
+          "reading": "し（る）",
+          "meaning": "Know",
+          "emoji": "💡",
+          "onyomi": "チ",
+          "kunyomi": "し（る）"
+        },
+        {
+          "kanji": "住",
+          "reading": "す（む）",
+          "meaning": "Live",
+          "emoji": "🏠",
+          "onyomi": "ジュウ",
+          "kunyomi": "す（む）"
+        },
+        {
+          "kanji": "持",
+          "reading": "も（つ）",
+          "meaning": "Hold / Have",
+          "emoji": "🤲",
+          "onyomi": "ジ",
+          "kunyomi": "も（つ）"
+        },
+        {
+          "kanji": "働",
+          "reading": "はたら（く）",
+          "meaning": "Work",
+          "emoji": "💼",
+          "onyomi": "ドウ",
+          "kunyomi": "はたら（く）"
+        },
+        {
+          "kanji": "雨",
+          "reading": "あめ",
+          "meaning": "Rain",
+          "emoji": "🌧️",
+          "onyomi": "ウ",
+          "kunyomi": "あめ"
+        }
+      ],
+      "listening": [
+        {
+          "sentence": "わたしは とうきょうに すんで います。",
+          "question": "Where does the speaker live?",
+          "options": [
+            "Osaka",
+            "Tokyo",
+            "Kyoto",
+            "Nagoya"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "きょうは あめが ふって います。",
+          "question": "What is the weather?",
+          "options": [
+            "Sunny",
+            "Cloudy",
+            "Rainy",
+            "Snowy"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "やまださんは けっこん して います。",
+          "question": "What is Yamada's status?",
+          "options": [
+            "Single",
+            "Married",
+            "Divorced",
+            "Working"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "あの ひとは めがねを かけて います。",
+          "question": "What is the person wearing?",
+          "options": [
+            "A hat",
+            "Glasses",
+            "A watch",
+            "A ring"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "IMCに つとめて います。",
+          "question": "What does the speaker do?",
+          "options": [
+            "Studies at IMC",
+            "Works at IMC",
+            "Lives near IMC",
+            "Visits IMC"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "わたしは とうきょうに すんで います。 (More audio)",
+          "question": "Where does the speaker live?",
+          "options": [
+            "Osaka",
+            "Tokyo",
+            "Kyoto",
+            "Nagoya"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "きょうは あめが ふって います。 (More audio)",
+          "question": "What is the weather?",
+          "options": [
+            "Sunny",
+            "Cloudy",
+            "Rainy",
+            "Snowy"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "やまださんは けっこん して います。 (More audio)",
+          "question": "What is Yamada's status?",
+          "options": [
+            "Single",
+            "Married",
+            "Divorced",
+            "Working"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "あの ひとは めがねを かけて います。 (More audio)",
+          "question": "What is the person wearing?",
+          "options": [
+            "A hat",
+            "Glasses",
+            "A watch",
+            "A ring"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "IMCに つとめて います。 (More audio)",
+          "question": "What does the speaker do?",
+          "options": [
+            "Studies at IMC",
+            "Works at IMC",
+            "Lives near IMC",
+            "Visits IMC"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "わたしは とうきょうに すんで います。 (More audio)",
+          "question": "Where does the speaker live?",
+          "options": [
+            "Osaka",
+            "Tokyo",
+            "Kyoto",
+            "Nagoya"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "きょうは あめが ふって います。 (More audio)",
+          "question": "What is the weather?",
+          "options": [
+            "Sunny",
+            "Cloudy",
+            "Rainy",
+            "Snowy"
+          ],
+          "answer": 2
+        },
+        {
+          "sentence": "やまださんは けっこん して います。 (More audio)",
+          "question": "What is Yamada's status?",
+          "options": [
+            "Single",
+            "Married",
+            "Divorced",
+            "Working"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "あの ひとは めがねを かけて います。 (More audio)",
+          "question": "What is the person wearing?",
+          "options": [
+            "A hat",
+            "Glasses",
+            "A watch",
+            "A ring"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "IMCに つとめて います。 (More audio)",
+          "question": "What does the speaker do?",
+          "options": [
+            "Studies at IMC",
+            "Works at IMC",
+            "Lives near IMC",
+            "Visits IMC"
+          ],
+          "answer": 1
+        }
+      ],
+      "quiz": [
+        {
+          "question": "How do you say 'I live in Tokyo'?",
+          "options": [
+            "とうきょうに すみます",
+            "とうきょうに すんで います",
+            "とうきょうを すんで います",
+            "とうきょうで すんで います"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the negative of 'しっています'?",
+          "options": [
+            "しっていません",
+            "しりません",
+            "しらないです",
+            "しりないです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'かぶっています' describe?",
+          "options": [
+            "Wearing glasses",
+            "Wearing a hat",
+            "Wearing shoes",
+            "Wearing a shirt"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あめが ふっています' means:",
+          "options": [
+            "It will rain",
+            "It rained",
+            "It is raining",
+            "It doesn't rain"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I am reading a book'?",
+          "options": [
+            "ほんを よみます",
+            "ほんを よんで います",
+            "ほんを よみました",
+            "ほんが よんで います"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say 'I live in Tokyo'? (Extra 6)",
+          "options": [
+            "とうきょうに すみます",
+            "とうきょうに すんで います",
+            "とうきょうを すんで います",
+            "とうきょうで すんで います"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the negative of 'しっています'? (Extra 7)",
+          "options": [
+            "しっていません",
+            "しりません",
+            "しらないです",
+            "しりないです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'かぶっています' describe? (Extra 8)",
+          "options": [
+            "Wearing glasses",
+            "Wearing a hat",
+            "Wearing shoes",
+            "Wearing a shirt"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あめが ふっています' means: (Extra 9)",
+          "options": [
+            "It will rain",
+            "It rained",
+            "It is raining",
+            "It doesn't rain"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I am reading a book'? (Extra 10)",
+          "options": [
+            "ほんを よみます",
+            "ほんを よんで います",
+            "ほんを よみました",
+            "ほんが よんで います"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you say 'I live in Tokyo'? (Extra 11)",
+          "options": [
+            "とうきょうに すみます",
+            "とうきょうに すんで います",
+            "とうきょうを すんで います",
+            "とうきょうで すんで います"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What is the negative of 'しっています'? (Extra 12)",
+          "options": [
+            "しっていません",
+            "しりません",
+            "しらないです",
+            "しりないです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'かぶっています' describe? (Extra 13)",
+          "options": [
+            "Wearing glasses",
+            "Wearing a hat",
+            "Wearing shoes",
+            "Wearing a shirt"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'あめが ふっています' means: (Extra 14)",
+          "options": [
+            "It will rain",
+            "It rained",
+            "It is raining",
+            "It doesn't rain"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "How do you say 'I am reading a book'? (Extra 15)",
+          "options": [
+            "ほんを よみます",
+            "ほんを よんで います",
+            "ほんを よみました",
+            "ほんが よんで います"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 — てもいいですか",
+      "topic": "Permission & Prohibition",
+      "vocabulary": [
+        {
+          "word": "さわります",
+          "meaning": "Touch",
+          "emoji": "👆"
+        },
+        {
+          "word": "はらいます",
+          "meaning": "Pay",
+          "emoji": "💳"
+        },
+        {
+          "word": "ぬぎます",
+          "meaning": "Take off (clothes)",
+          "emoji": "👕"
+        },
+        {
+          "word": "もっていきます",
+          "meaning": "Take (something)",
+          "emoji": "📤"
+        },
+        {
+          "word": "もってきます",
+          "meaning": "Bring (something)",
+          "emoji": "📥"
+        },
+        {
+          "word": "にゅういんします",
+          "meaning": "Be hospitalized",
+          "emoji": "🏥"
+        },
+        {
+          "word": "たいいんします",
+          "meaning": "Leave hospital",
+          "emoji": "🚶"
+        },
+        {
+          "word": "くすり",
+          "meaning": "Medicine",
+          "emoji": "💊"
+        },
+        {
+          "word": "おふろ",
+          "meaning": "Bath",
+          "emoji": "🛁"
+        },
+        {
+          "word": "うわぎ",
+          "meaning": "Jacket / Coat",
+          "emoji": "🧥"
+        },
+        {
+          "word": "したぎ",
+          "meaning": "Underwear",
+          "emoji": "👔"
+        },
+        {
+          "word": "きんえん",
+          "meaning": "No smoking",
+          "emoji": "🚭"
+        },
+        {
+          "word": "けいたい",
+          "meaning": "Mobile phone",
+          "emoji": "📱"
+        },
+        {
+          "word": "パスポート",
+          "meaning": "Passport",
+          "emoji": "🛂"
+        },
+        {
+          "word": "じゅうしょ",
+          "meaning": "Address",
+          "emoji": "🏠"
+        },
+        {
+          "word": "こまります",
+          "meaning": "Be troubled",
+          "emoji": "😟"
+        },
+        {
+          "word": "だいじょうぶ",
+          "meaning": "OK / All right",
+          "emoji": "👌"
+        },
+        {
+          "word": "あぶない",
+          "meaning": "Dangerous",
+          "emoji": "⚠️"
+        },
+        {
+          "word": "もちろん",
+          "meaning": "Of course",
+          "emoji": "✨"
+        },
+        {
+          "word": "いけません",
+          "meaning": "Must not / Not allowed",
+          "emoji": "🚫"
+        },
+        {
+          "word": "さわります ✨",
+          "meaning": "Touch",
+          "emoji": "👆"
+        },
+        {
+          "word": "はらいます ✨",
+          "meaning": "Pay",
+          "emoji": "💳"
+        },
+        {
+          "word": "ぬぎます ✨",
+          "meaning": "Take off (clothes)",
+          "emoji": "👕"
+        },
+        {
+          "word": "もっていきます ✨",
+          "meaning": "Take (something)",
+          "emoji": "📤"
+        },
+        {
+          "word": "もってきます ✨",
+          "meaning": "Bring (something)",
+          "emoji": "📥"
+        },
+        {
+          "word": "にゅういんします ✨",
+          "meaning": "Be hospitalized",
+          "emoji": "🏥"
+        },
+        {
+          "word": "たいいんします ✨",
+          "meaning": "Leave hospital",
+          "emoji": "🚶"
+        },
+        {
+          "word": "くすり ✨",
+          "meaning": "Medicine",
+          "emoji": "💊"
+        },
+        {
+          "word": "おふろ ✨",
+          "meaning": "Bath",
+          "emoji": "🛁"
+        },
+        {
+          "word": "うわぎ ✨",
+          "meaning": "Jacket / Coat",
+          "emoji": "🧥"
+        },
+        {
+          "word": "したぎ ✨",
+          "meaning": "Underwear",
+          "emoji": "👔"
+        },
+        {
+          "word": "きんえん ✨",
+          "meaning": "No smoking",
+          "emoji": "🚭"
+        }
+      ],
+      "grammar": [
+        {
+          "point": "Verb ても いいですか (May I ~?)",
+          "explanation": "To ask for permission, use the て-form + も いいですか. To give permission: いいですよ / ええ、どうぞ. To refuse: すみませんが、ちょっと... The pattern literally means 'Is it okay to (do something)?'",
+          "examples": [
+            "しゃしんを とっても いいですか。— May I take a photo?",
+            "ここに すわっても いいですか。— May I sit here?",
+            "でんわを つかっても いいですか。— May I use the phone?",
+            "まどを あけても いいですか。— May I open the window?",
+            "たばこを すっても いいですか。— May I smoke?",
+            "いいですよ。どうぞ。— Yes, please go ahead.",
+            "すみませんが、ちょっと...— I'm sorry, but...",
+            "このほんを かりても いいですか。— May I borrow this book?",
+            "ここで しゃしんを とっても いいですか。— May I take photos here?",
+            "クレジットカードで はらっても いいですか。— May I pay by credit card?",
+            "うわぎを ぬいでも いいですか。— May I take off my jacket?",
+            "くるまを ここに とめても いいですか。— May I park the car here?",
+            "せんせい、しつもんしても いいですか。— Teacher, may I ask a question?",
+            "おふろに はいっても いいですか。— May I take a bath?",
+            "もう かえっても いいですか。— May I go home now?"
+          ]
+        }
+      ],
+      "kanji": [
+        {
+          "kanji": "薬",
+          "reading": "くすり",
+          "meaning": "Medicine",
+          "emoji": "💊",
+          "onyomi": "ヤク",
+          "kunyomi": "くすり"
+        },
+        {
+          "kanji": "払",
+          "reading": "はら（う）",
+          "meaning": "Pay",
+          "emoji": "💳",
+          "onyomi": "フツ",
+          "kunyomi": "はら（う）"
+        },
+        {
+          "kanji": "開",
+          "reading": "あ（ける）",
+          "meaning": "Open",
+          "emoji": "🚪",
+          "onyomi": "カイ",
+          "kunyomi": "あ（ける）"
+        },
+        {
+          "kanji": "閉",
+          "reading": "し（める）",
+          "meaning": "Close",
+          "emoji": "🔒",
+          "onyomi": "ヘイ",
+          "kunyomi": "し（める）"
+        },
+        {
+          "kanji": "危",
+          "reading": "あぶ（ない）",
+          "meaning": "Dangerous",
+          "emoji": "⚠️",
+          "onyomi": "キ",
+          "kunyomi": "あぶ（ない）"
+        }
+      ],
+      "listening": [
+        {
+          "sentence": "しゃしんを とっても いいですか。",
+          "question": "What is the speaker asking?",
+          "options": [
+            "Can I delete photos?",
+            "Can I take photos?",
+            "Can I buy a camera?",
+            "Can I see your photos?"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "すみませんが、ちょっと...きんえんですから。",
+          "question": "Why was the request denied?",
+          "options": [
+            "It's expensive",
+            "It's no smoking area",
+            "It's too late",
+            "It's closed"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "まどを あけても いいですか。",
+          "question": "What does the speaker want to do?",
+          "options": [
+            "Close the window",
+            "Open the window",
+            "Clean the window",
+            "Break the window"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "クレジットカードで はらっても いいですか。",
+          "question": "How does the speaker want to pay?",
+          "options": [
+            "Cash",
+            "Credit card",
+            "Bank transfer",
+            "Check"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "もう かえっても いいですか。",
+          "question": "What does the speaker want?",
+          "options": [
+            "Stay longer",
+            "Go home",
+            "Eat more",
+            "Study more"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "しゃしんを とっても いいですか。 (More audio)",
+          "question": "What is the speaker asking?",
+          "options": [
+            "Can I delete photos?",
+            "Can I take photos?",
+            "Can I buy a camera?",
+            "Can I see your photos?"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "すみませんが、ちょっと...きんえんですから。 (More audio)",
+          "question": "Why was the request denied?",
+          "options": [
+            "It's expensive",
+            "It's no smoking area",
+            "It's too late",
+            "It's closed"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "まどを あけても いいですか。 (More audio)",
+          "question": "What does the speaker want to do?",
+          "options": [
+            "Close the window",
+            "Open the window",
+            "Clean the window",
+            "Break the window"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "クレジットカードで はらっても いいですか。 (More audio)",
+          "question": "How does the speaker want to pay?",
+          "options": [
+            "Cash",
+            "Credit card",
+            "Bank transfer",
+            "Check"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "もう かえっても いいですか。 (More audio)",
+          "question": "What does the speaker want?",
+          "options": [
+            "Stay longer",
+            "Go home",
+            "Eat more",
+            "Study more"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "しゃしんを とっても いいですか。 (More audio)",
+          "question": "What is the speaker asking?",
+          "options": [
+            "Can I delete photos?",
+            "Can I take photos?",
+            "Can I buy a camera?",
+            "Can I see your photos?"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "すみませんが、ちょっと...きんえんですから。 (More audio)",
+          "question": "Why was the request denied?",
+          "options": [
+            "It's expensive",
+            "It's no smoking area",
+            "It's too late",
+            "It's closed"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "まどを あけても いいですか。 (More audio)",
+          "question": "What does the speaker want to do?",
+          "options": [
+            "Close the window",
+            "Open the window",
+            "Clean the window",
+            "Break the window"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "クレジットカードで はらっても いいですか。 (More audio)",
+          "question": "How does the speaker want to pay?",
+          "options": [
+            "Cash",
+            "Credit card",
+            "Bank transfer",
+            "Check"
+          ],
+          "answer": 1
+        },
+        {
+          "sentence": "もう かえっても いいですか。 (More audio)",
+          "question": "What does the speaker want?",
+          "options": [
+            "Stay longer",
+            "Go home",
+            "Eat more",
+            "Study more"
+          ],
+          "answer": 1
+        }
+      ],
+      "quiz": [
+        {
+          "question": "How do you ask 'May I take a photo?'",
+          "options": [
+            "しゃしんを とります",
+            "しゃしんを とっても いいですか",
+            "しゃしんを とりませんか",
+            "しゃしんを とりたいです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'いけません' mean?",
+          "options": [
+            "It's OK",
+            "Must not",
+            "Please do",
+            "Of course"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you give permission?",
+          "options": [
+            "いけません",
+            "だめです",
+            "いいですよ。どうぞ",
+            "すみません"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'きんえん' mean?",
+          "options": [
+            "Smoking area",
+            "No smoking",
+            "No entry",
+            "No parking"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'まどを あけても いいですか' asks about:",
+          "options": [
+            "Closing a window",
+            "Opening a window",
+            "Cleaning a window",
+            "Fixing a window"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you ask 'May I take a photo?' (Extra 6)",
+          "options": [
+            "しゃしんを とります",
+            "しゃしんを とっても いいですか",
+            "しゃしんを とりませんか",
+            "しゃしんを とりたいです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'いけません' mean? (Extra 7)",
+          "options": [
+            "It's OK",
+            "Must not",
+            "Please do",
+            "Of course"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you give permission? (Extra 8)",
+          "options": [
+            "いけません",
+            "だめです",
+            "いいですよ。どうぞ",
+            "すみません"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'きんえん' mean? (Extra 9)",
+          "options": [
+            "Smoking area",
+            "No smoking",
+            "No entry",
+            "No parking"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'まどを あけても いいですか' asks about: (Extra 10)",
+          "options": [
+            "Closing a window",
+            "Opening a window",
+            "Cleaning a window",
+            "Fixing a window"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you ask 'May I take a photo?' (Extra 11)",
+          "options": [
+            "しゃしんを とります",
+            "しゃしんを とっても いいですか",
+            "しゃしんを とりませんか",
+            "しゃしんを とりたいです"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What does 'いけません' mean? (Extra 12)",
+          "options": [
+            "It's OK",
+            "Must not",
+            "Please do",
+            "Of course"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "How do you give permission? (Extra 13)",
+          "options": [
+            "いけません",
+            "だめです",
+            "いいですよ。どうぞ",
+            "すみません"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "What does 'きんえん' mean? (Extra 14)",
+          "options": [
+            "Smoking area",
+            "No smoking",
+            "No entry",
+            "No parking"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "'まどを あけても いいですか' asks about: (Extra 15)",
+          "options": [
+            "Closing a window",
+            "Opening a window",
+            "Cleaning a window",
+            "Fixing a window"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
