@@ -2,6 +2,27 @@
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
+/* ── Remove ALL browser tap/click highlights and focus boxes ── */
+* {
+  -webkit-tap-highlight-color: rgba(0,0,0,0) !important;
+  -webkit-touch-callout: none !important;
+}
+
+*:focus, *:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+* {
+  -webkit-tap-highlight-color: transparent !important;
+  --tw-ring-shadow: 0 0 #0000 !important;
+}
+
+button:focus, button:focus-visible,
+a:focus, a:focus-visible,
+[role="button"]:focus, [role="button"]:focus-visible {
+  outline: none !important;
+}
+
 /* ── DAY MODE — Rich warm nature-inspired sakura palette ── */
 :root {
   --mode: 'day';

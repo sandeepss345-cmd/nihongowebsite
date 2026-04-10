@@ -1,13 +1,25 @@
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import FloatingLines from './FloatingLines'
+
+// Module-level cache — survives tab switches (component unmount/remount)
+const pdfCache: Record<string, string> = {}
 
 interface Props { level: string }
 
 export default function TextbookView({ level }: Props) {
-  const [pdfUrl, setPdfUrl] = useState<string | null>(null)
+  const [pdfUrl, setPdfUrl] = useState<string | null>(() => pdfCache[level] ?? null)
   const [uploading, setUploading] = useState(false)
   const fileRef = useRef<HTMLInputElement>(null)
+
+  // Persist URL to cache whenever it changes
+  useEffect(() => {
+    if (pdfUrl) {
+      pdfCache[level] = pdfUrl
+    } else {
+      delete pdfCache[level]
+    }
+  }, [pdfUrl, level])
 
   async function handleUpload(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0]
@@ -33,13 +45,14 @@ export default function TextbookView({ level }: Props) {
     setUploading(false)
   }
 
-  // Try loading existing PDF
-  if (!pdfUrl) {
-    // Check if backend has a PDF
-    fetch(`/api/pdf/${level}`, { method: 'HEAD' })
-      .then(r => { if (r.ok) setPdfUrl(`/api/pdf/${level}`) })
-      .catch(() => {})
-  }
+  // Try loading existing PDF from backend (only if not already cached)
+  useEffect(() => {
+    if (!pdfUrl) {
+      fetch(`/api/pdf/${level}`, { method: 'HEAD' })
+        .then(r => { if (r.ok) setPdfUrl(`/api/pdf/${level}`) })
+        .catch(() => {})
+    }
+  }, [level])
 
   return (
     <div style={s.wrap}>

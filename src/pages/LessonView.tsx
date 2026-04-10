@@ -93,41 +93,70 @@ export default function LessonView({ isDark, onThemeToggle, lesson, level, onBac
       {/* Tab bar */}
       <div style={{
         display: 'flex', overflowX: 'auto', scrollbarWidth: 'none',
-        background: dark ? 'rgba(4,2,10,0.85)' : 'rgba(239,227,206,0.85)',
-        borderBottom: `1px solid ${dark ? 'rgba(255,255,255,0.04)' : 'rgba(166,120,50,0.08)'}`,
+        background: dark ? 'rgba(6,3,14,0.75)' : 'rgba(245,236,220,0.75)',
         backdropFilter: 'blur(30px)',
-        padding: '1.2rem 1.5rem',
-        gap: '1rem',
+        borderBottom: `1px solid ${dark ? 'rgba(255,255,255,0.04)' : 'rgba(166,120,50,0.08)'}`,
+        padding: '1.25rem 1.5rem',
+        gap: '0.875rem',
+        position: 'relative',
       }}>
         {TABS.map(t => {
           const active = tab === t.id
           return (
             <motion.button
               key={t.id}
-              whileHover={{ y: -3, scale: 1.03 }}
-              whileTap={{ scale: 0.95 }}
+              whileHover={{ y: -6, scale: 1.02 }}
+              whileTap={{ scale: 0.96 }}
               onClick={() => setTab(t.id)}
               style={{
-                display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '8px',
-                padding: '1rem 1.5rem', cursor: 'pointer',
-                background: active ? (dark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.5)') : (dark ? 'rgba(255,255,255,0.02)' : 'rgba(255,255,255,0.2)'),
-                color: active ? (dark ? 'var(--sakura-light)' : 'var(--sakura-dark)') : (dark ? 'rgba(255,255,255,0.4)' : 'var(--text-light)'),
-                borderRadius: '24px',
-                position: 'relative', whiteSpace: 'nowrap', minWidth: '100px',
+                display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
+                padding: '1.25rem 1.2rem', cursor: 'pointer',
+                background: dark ? 'rgba(255,255,255,0.02)' : 'rgba(20,10,15,0.02)',
+                border: active
+                  ? dark ? '1px solid rgba(255,92,138,0.45)' : '1px solid rgba(212,112,138,0.5)'
+                  : dark ? '1px solid rgba(255,255,255,0.06)' : '1px solid rgba(0,0,0,0.06)',
+                borderRadius: '20px', position: 'relative', minWidth: '120px',
                 transition: 'all 0.3s cubic-bezier(0.16, 1, 0.3, 1)',
-                boxShadow: active ? (dark ? '0 12px 24px rgba(0,0,0,0.3)' : '0 12px 24px rgba(255,92,138,0.15)') : 'none',
-                border: active ? `1px solid ${dark ? 'rgba(255,255,255,0.15)' : 'var(--sakura-dark)'}` : `1px solid ${dark ? 'transparent' : 'rgba(255,255,255,0.4)'}`
+                boxShadow: active
+                  ? dark ? '0 15px 30px rgba(255,92,138,0.15)' : '0 15px 30px rgba(212,112,138,0.15)'
+                  : dark ? '0 15px 30px rgba(0,0,0,0.3)' : '0 5px 20px rgba(0,0,0,0.05)',
+                backdropFilter: 'blur(10px)', flexShrink: 0,
               }}
             >
-              <motion.span 
-                animate={{ scale: active ? 1.2 : 1 }} 
-                style={{ fontSize: '1.6rem', filter: active && dark ? 'drop-shadow(0 0 8px rgba(255,255,255,0.3))' : 'none' }}
+              {/* Active glow dot */}
+              {active && (
+                <motion.span
+                  layoutId="tab-indicator"
+                  style={{
+                    position: 'absolute', top: 10, right: 10,
+                    width: 5, height: 5, borderRadius: '50%',
+                    background: dark ? '#ff6fa8' : '#c04070',
+                    boxShadow: dark ? '0 0 8px 3px rgba(255,92,138,0.7)' : '0 0 6px 3px rgba(200,80,120,0.5)',
+                  }}
+                />
+              )}
+
+              <motion.span
+                animate={{ scale: active ? 1.1 : 1 }}
+                style={{ 
+                  fontSize: '2rem', marginBottom: '0.6rem', 
+                  filter: active ? (dark ? 'drop-shadow(0 0 10px rgba(255,92,138,0.4))' : 'drop-shadow(0 0 10px rgba(212,112,138,0.4))') : 'drop-shadow(0 0 10px rgba(0,0,0,0.05))' 
+                }}
               >
                 {t.icon}
               </motion.span>
-              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '2px' }}>
-                <span style={{ fontFamily: 'Noto Serif JP, serif', fontSize: '1rem', fontWeight: 700 }}>{t.jp}</span>
-                <span style={{ fontSize: '0.65rem', letterSpacing: '1.5px', textTransform: 'uppercase', opacity: active ? 0.9 : 0.6, fontFamily: 'JetBrains Mono, monospace' }}>{t.en}</span>
+              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.2rem', width: '100%' }}>
+                <span style={{
+                  fontFamily: 'Noto Serif JP, serif', fontSize: '0.65rem', 
+                  color: active ? (dark ? '#ff9ec0' : '#a8365a') : (dark ? 'rgba(255,255,255,0.4)' : 'rgba(212,112,138,0.8)'),
+                  letterSpacing: '3px', textAlign: 'center', textTransform: 'uppercase',
+                  transition: 'color 0.2s', marginLeft: '3px',
+                }}>{t.jp}</span>
+                <span style={{
+                  fontFamily: 'Cormorant Garamond, serif', fontSize: '1.15rem', fontWeight: active ? 600 : 400,
+                  color: active ? (dark ? '#ffffff' : '#1a0e06') : (dark ? 'rgba(255,255,255,0.8)' : 'rgba(26,14,6,0.8)'),
+                  textAlign: 'center', transition: 'all 0.2s',
+                }}>{t.en}</span>
               </div>
             </motion.button>
           )

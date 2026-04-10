@@ -77,7 +77,11 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
         gsap.fromTo(el, { y: 70, opacity: 0 }, {
           y: 0, opacity: 1, duration: 1.1, ease: 'power3.out',
           delay: (i % 4) * 0.12,
-          scrollTrigger: { trigger: el, start: 'top 88%' },
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 88%',
+            toggleActions: 'play none none reset',
+          },
         })
       })
       gsap.utils.toArray<HTMLElement>('.js-parallax').forEach(el => {
@@ -228,7 +232,7 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
             <motion.div 
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
-              viewport={{ once: true, amount: 0.45 }}
+              viewport={{ once: false, amount: 0.45 }}
               transition={{ duration: 1.5, ease: 'easeOut' }}
               style={{
                 position: 'absolute', inset: 0, zIndex: 0,

@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { toRomaji } from 'wanakana'
 import type { VocabItem } from '../types'
 
 const SVG_BGS = [
@@ -149,25 +150,68 @@ export default function Flashcards({ vocab }: Props) {
                   position: 'absolute', inset: 0,
                 }}
               >
-                <div style={{ ...s.overlay, background: 'rgba(239,227,206,0.92)' }} />
-                
-                <div style={s.cardBody}>
+                <div style={{ ...s.overlay, background: 'rgba(239,227,206,0.96)' }} />
+
+                <div style={{ ...s.cardBody, gap: '0.55rem', padding: '1.6rem 2rem' }}>
+
+                  {/* Word + romaji */}
                   <motion.div
-                    initial={{ opacity: 0, scale: 0.5, filter: 'blur(10px)' }}
+                    initial={{ opacity: 0, y: -10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.05, duration: 0.35 }}
+                    style={s.wordBack}
+                  >{item.word}</motion.div>
+
+                  <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 0.1 }}
+                    style={s.romajiTag}
+                  >{toRomaji(item.word)}</motion.div>
+
+                  {/* Divider */}
+                  <motion.div
+                    initial={{ scaleX: 0 }}
+                    animate={{ scaleX: 1 }}
+                    transition={{ delay: 0.15, duration: 0.4 }}
+                    style={s.divider}
+                  />
+
+                  {/* Meaning */}
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.85, filter: 'blur(8px)' }}
                     animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
-                    transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                    transition={{ delay: 0.18, duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                     style={s.meaning}
                   >{item.meaning}</motion.div>
-                  <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} style={s.wordBack}>
-                    {item.word}
+
+                  {/* Example sentence */}
+                  {item.example && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.27, duration: 0.4 }}
+                      style={s.exampleBox}
+                    >
+                      <div style={s.exampleLabel}>例文 · Example</div>
+                      <div style={s.exampleText}>{item.example}</div>
+                      {item.translation && (
+                        <div style={s.exampleTrans}>{item.translation}</div>
+                      )}
+                    </motion.div>
+                  )}
+
+                  {/* Emoji + verified badge */}
+                  <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 0.38 }}
+                    style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', justifyContent: 'center' }}
+                  >
+                    <span style={s.emojiSmall}>{item.emoji}</span>
+                    <span style={s.techLine}>✓ VERIFIED</span>
                   </motion.div>
-                  <motion.div initial={{ opacity: 0 }} animate={{ opacity: 0.6 }} transition={{ delay: 0.18 }} style={s.emojiSmall}>
-                    {item.emoji}
-                  </motion.div>
-                  {['RECOGNIZED', 'MEANING LOADED', '✓ VERIFIED'].map((t, i) => (
-                    <motion.div key={t} initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.25 + i * 0.08 }} style={s.techLine}>{t}</motion.div>
-                  ))}
+
                 </div>
 
                 <div style={s.cTL} /><div style={s.cBR} />
@@ -267,9 +311,18 @@ const s: Record<string, React.CSSProperties> = {
   reading: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.85rem', color: 'var(--text-light)' },
   hint: { display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.68rem', color: 'var(--text-light)', letterSpacing: '2px' },
   dotSmall: { width: '4px', height: '4px', borderRadius: '50%', background: 'var(--sakura)', display: 'inline-block' },
-  meaning: { fontFamily: 'Cormorant Garamond, serif', fontSize: '2.2rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center' },
-  wordBack: { fontFamily: 'Noto Serif JP, serif', fontSize: '1rem', color: 'var(--text-mid)' },
-  emojiSmall: { fontSize: '1.5rem' },
+  meaning: { fontFamily: 'Cormorant Garamond, serif', fontSize: '1.9rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center', lineHeight: 1.2 },
+  wordBack: { fontFamily: 'Noto Serif JP, serif', fontSize: '1.25rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center' },
+  romajiTag: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.8rem', color: 'var(--sakura-dark)', letterSpacing: '2px', textAlign: 'center' as const, opacity: 0.85 },
+  divider: { width: '50px', height: '1.5px', background: 'linear-gradient(90deg, transparent, var(--sakura), transparent)', margin: '0 auto', transformOrigin: 'left' },
+  exampleBox: {
+    background: 'rgba(212,112,138,0.08)', border: '1px solid rgba(212,112,138,0.2)',
+    borderRadius: '12px', padding: '0.7rem 1rem', width: '100%', textAlign: 'center' as const,
+  },
+  exampleLabel: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.52rem', letterSpacing: '2.5px', color: 'var(--sakura-dark)', marginBottom: '0.35rem', opacity: 0.7 },
+  exampleText: { fontFamily: 'Noto Serif JP, serif', fontSize: '0.9rem', color: 'var(--text-main)', lineHeight: 1.6, marginBottom: '0.25rem' },
+  exampleTrans: { fontFamily: 'DM Sans, sans-serif', fontSize: '0.75rem', color: 'var(--text-mid)', fontStyle: 'italic' as const },
+  emojiSmall: { fontSize: '1.3rem' },
   techLine: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.55rem', color: 'var(--gold)', letterSpacing: '2px', opacity: 0.7 },
   cTL: { position: 'absolute', top: 14, left: 14, width: 20, height: 20, borderTop: '1.5px solid rgba(166,120,50,0.35)', borderLeft: '1.5px solid rgba(166,120,50,0.35)' },
   cBR: { position: 'absolute', bottom: 14, right: 14, width: 20, height: 20, borderBottom: '1.5px solid rgba(166,120,50,0.35)', borderRight: '1.5px solid rgba(166,120,50,0.35)' },

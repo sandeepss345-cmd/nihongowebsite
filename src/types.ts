@@ -3,6 +3,8 @@ export interface VocabItem {
   meaning: string
   emoji: string
   reading?: string
+  example?: string
+  translation?: string
 }
 
 export interface KanjiItem {
