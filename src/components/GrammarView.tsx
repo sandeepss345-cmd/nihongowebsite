@@ -80,7 +80,7 @@ export default function GrammarView({ grammar, dark }: Props) {
             style={{ marginBottom: '0.8rem', flexDirection: 'column', gap: '2px' }}
           >
             <span>{showExplanation ? '▲ HIDE' : '▼ DETAILS'}</span>
-            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showExplanation ? '隠す' : '詳細'}</span>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showExplanation ? '隠す' : '詳細'}</span>
           </motion.button>
 
           <AnimatePresence>
@@ -128,7 +128,7 @@ export default function GrammarView({ grammar, dark }: Props) {
                 style={{ marginTop: '0.75rem', fontSize: '0.75rem', padding: '0.35rem 1rem', flexDirection: 'column', gap: '2px' }}
               >
                 <span>🔊 SPEAK</span>
-                <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+                <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
               </button>
             </motion.div>
           )}
@@ -144,7 +144,7 @@ export default function GrammarView({ grammar, dark }: Props) {
               style={{ flexDirection: 'column', gap: '2px' }}
             >
               <span>← PREVIOUS</span>
-              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+              <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
             </motion.button>
           </div>
 
@@ -157,7 +157,7 @@ export default function GrammarView({ grammar, dark }: Props) {
               style={{ flexDirection: 'column', gap: '2px' }}
             >
               <span>NEXT →</span>
-              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+              <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
             </motion.button>
           </div>
         </div>
@@ -184,12 +184,12 @@ export default function GrammarView({ grammar, dark }: Props) {
 const s: Record<string, React.CSSProperties> = {
   wrap: { display: 'flex', flexDirection: 'column', gap: '1.25rem' },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
-  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
+  title: { fontFamily: 'Inter, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
   counter: { fontFamily: 'Orbitron, sans-serif', fontSize: '0.85rem', fontWeight: 700, color: 'var(--sakura-dark)' },
   pointTabs: { display: 'flex', gap: '0.5rem', flexWrap: 'wrap' },
   pointTab: {
     padding: '6px 14px', borderRadius: '20px', border: '1px solid',
-    cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
+    cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
     fontWeight: 500, background: 'transparent', transition: 'all 0.2s',
   },
   card: {
@@ -197,14 +197,14 @@ const s: Record<string, React.CSSProperties> = {
     borderRadius: '20px', padding: '2rem', boxShadow: 'var(--shadow-card)',
   },
   pattern: {
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.6rem', fontWeight: 600,
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1.6rem', fontWeight: 600,
     color: 'var(--sakura-dark)', marginBottom: '1rem', lineHeight: 1.4,
     padding: '0.75rem 1rem', background: 'var(--sakura-pale)',
     borderRadius: '12px', border: '1px solid var(--border-sakura)',
   },
   explToggle: {
     background: 'none', border: 'none', color: 'var(--text-light)',
-    fontSize: '0.75rem', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+    fontSize: '0.75rem', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif',
     padding: '4px 0', marginBottom: '0.5rem',
   },
   explanation: {
@@ -230,19 +230,19 @@ const s: Record<string, React.CSSProperties> = {
     marginBottom: '0.6rem',
   },
   exText: {
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.05rem',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1.05rem',
     color: 'var(--text-main)', lineHeight: 1.8,
   },
   exControls: { display: 'flex', justifyContent: 'space-between', gap: '1rem' },
   exBtn: {
     background: 'var(--bg-card)', border: '1px solid var(--border)',
     color: 'var(--text-light)', padding: '8px 20px', borderRadius: '40px',
-    cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
+    cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
   },
   exBtnNext: {
     background: 'var(--ink)', color: 'var(--bg-card)', border: 'none',
     padding: '8px 24px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem', fontWeight: 500,
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem', fontWeight: 500,
   },
   exDots: { display: 'flex', gap: '3px', justifyContent: 'center', flexWrap: 'wrap' },
   exDot: { height: '5px', borderRadius: '10px', cursor: 'pointer' },

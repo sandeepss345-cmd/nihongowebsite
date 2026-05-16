@@ -5,6 +5,7 @@ import HomePage from './pages/HomePage'
 import LevelSelect from './pages/LevelSelect'
 import LessonMap from './pages/LessonMap'
 import LessonView from './pages/LessonView'
+import AIChatBot from './components/AIChatBot'
 import type { Screen, Lesson } from './types'
 
 export default function App() {
@@ -38,7 +39,7 @@ export default function App() {
       const mod = lvl === 'n5'
         ? await import('./data/n5_lessons.json')
         : await import('./data/n4_lessons.json')
-      const ls = (mod.default as any).lessons.map((l: any, i: number) => ({
+      const ls = (mod.default as any).lessons.map((l: any) => ({
         ...l,
         status: 'unlocked',
         score: 0,
@@ -101,49 +102,52 @@ export default function App() {
   }
 
   return (
-    <AnimatePresence mode="wait">
-      {screen === 'home' && (
-        <HomePage
-          key="home"
-          isDark={isDark}
-          onThemeToggle={toggle}
-          onStart={() => setScreen('level')}
-        />
-      )}
-      {screen === 'level' && (
-        <LevelSelect
-          key="level"
-          isDark={isDark}
-          onThemeToggle={toggle}
-          totalXP={totalXP}
-          streak={streak}
-          onSelect={selectLevel}
-          onBack={() => setScreen('home')}
-        />
-      )}
-      {screen === 'map' && (
-        <LessonMap
-          key="map"
-          isDark={isDark}
-          onThemeToggle={toggle}
-          level={level}
-          lessons={lessons}
-          totalXP={totalXP}
-          onBack={() => setScreen('level')}
-          onOpen={openLesson}
-        />
-      )}
-      {screen === 'lesson' && current && (
-        <LessonView
-          key="lesson"
-          isDark={isDark}
-          onThemeToggle={toggle}
-          lesson={current}
-          level={level}
-          onBack={() => { setScreen('map'); refreshMap() }}
-          onXP={handleQuizDone}
-        />
-      )}
-    </AnimatePresence>
+    <>
+      <AnimatePresence mode="wait">
+        {screen === 'home' && (
+          <HomePage
+            key="home"
+            isDark={isDark}
+            onThemeToggle={toggle}
+            onStart={() => setScreen('level')}
+          />
+        )}
+        {screen === 'level' && (
+          <LevelSelect
+            key="level"
+            isDark={isDark}
+            onThemeToggle={toggle}
+            totalXP={totalXP}
+            streak={streak}
+            onSelect={selectLevel}
+            onBack={() => setScreen('home')}
+          />
+        )}
+        {screen === 'map' && (
+          <LessonMap
+            key="map"
+            isDark={isDark}
+            onThemeToggle={toggle}
+            level={level}
+            lessons={lessons}
+            totalXP={totalXP}
+            onBack={() => setScreen('level')}
+            onOpen={openLesson}
+          />
+        )}
+        {screen === 'lesson' && current && (
+          <LessonView
+            key="lesson"
+            isDark={isDark}
+            onThemeToggle={toggle}
+            lesson={current}
+            level={level}
+            onBack={() => { setScreen('map'); refreshMap() }}
+            onXP={handleQuizDone}
+          />
+        )}
+      </AnimatePresence>
+      <AIChatBot totalXP={totalXP} streak={streak} />
+    </>
   )
 }

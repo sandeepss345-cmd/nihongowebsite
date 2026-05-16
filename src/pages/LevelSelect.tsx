@@ -37,7 +37,7 @@ export default function LevelSelect({ isDark, onThemeToggle, totalXP, streak, on
         <div style={s.headerLeft}>
           <motion.button whileHover={{ x: -3 }} onClick={onBack} className="btn-sweep-sm" style={{ padding: '5px 16px', fontSize: '0.85rem', flexDirection: 'column', gap: '2px' }}>
             <span>← HOME</span>
-            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>ホーム</span>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>ホーム</span>
           </motion.button>
           <span style={s.logo}>日本語パートナー</span>
         </div>
@@ -122,10 +122,10 @@ const s: Record<string, React.CSSProperties> = {
   backBtn: {
     background: 'none', border: '1.5px solid var(--border-sakura)', borderRadius: '40px',
     color: 'var(--sakura-dark)', padding: '5px 16px', cursor: 'pointer',
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
     transition: 'all 0.3s',
   },
-  logo: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem', fontWeight: 300, color: 'var(--text-light)', letterSpacing: '1px' },
+  logo: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem', fontWeight: 300, color: 'var(--text-light)', letterSpacing: '1px' },
   statChip: {
     fontSize: '0.72rem', fontFamily: 'JetBrains Mono, monospace',
     padding: '4px 12px', borderRadius: '20px',
@@ -135,7 +135,7 @@ const s: Record<string, React.CSSProperties> = {
   content: { flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '3rem 2rem' },
   titleWrap: { textAlign: 'center', marginBottom: '3rem' },
   eyebrow: { fontSize: '0.65rem', letterSpacing: '4px', color: 'var(--sakura)', fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.75rem' },
-  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', fontWeight: 300, color: 'var(--text-main)', marginBottom: '0.75rem' },
+  title: { fontFamily: 'Inter, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', fontWeight: 300, color: 'var(--text-main)', marginBottom: '0.75rem' },
   subtitle: { fontSize: '0.95rem', color: 'var(--text-light)', fontWeight: 300 },
   grid: { display: 'flex', gap: '2rem', flexWrap: 'wrap', justifyContent: 'center' },
   card: {
@@ -148,13 +148,13 @@ const s: Record<string, React.CSSProperties> = {
   cardGlow: { position: 'absolute', inset: 0, pointerEvents: 'none' },
   cardContent: { position: 'relative', zIndex: 1, padding: '2.5rem 2rem' },
   cardN: { fontFamily: 'Orbitron, sans-serif', fontSize: '3rem', fontWeight: 900, marginBottom: '4px' },
-  cardJP: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.9rem', color: 'var(--text-light)', marginBottom: '0.3rem' },
-  cardEn: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.6rem', fontWeight: 600, color: 'var(--text-main)', marginBottom: '1rem' },
+  cardJP: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.9rem', color: 'var(--text-light)', marginBottom: '0.3rem' },
+  cardEn: { fontFamily: 'Inter, sans-serif', fontSize: '1.6rem', fontWeight: 600, color: 'var(--text-main)', marginBottom: '1rem' },
   divider: { width: '50px', height: '1px', background: 'var(--border)', margin: '0 auto 1rem' },
   cardDesc: { fontSize: '0.82rem', color: 'var(--text-mid)', marginBottom: '0.3rem', lineHeight: 1.6 },
   cardDetail: { fontSize: '0.7rem', color: 'var(--text-light)', fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.5rem' },
   startTag: {
     display: 'inline-block', padding: '6px 18px', borderRadius: '20px',
-    border: '1px solid', fontSize: '0.78rem', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontWeight: 500,
+    border: '1px solid', fontSize: '0.78rem', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontWeight: 500,
   },
 }

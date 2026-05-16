@@ -69,7 +69,7 @@ export default function LessonView({ isDark, onThemeToggle, lesson, level, onBac
       }}>
         <motion.button whileHover={{ x: -3 }} onClick={onBack} className="btn-sweep-sm" style={{ padding: '5px 14px', fontSize: '0.85rem', flexDirection: 'column', gap: '2px' }}>
           <span>← MAP</span>
-          <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>マップ</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>マップ</span>
         </motion.button>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1px', flex: 1 }}>
@@ -79,7 +79,7 @@ export default function LessonView({ isDark, onThemeToggle, lesson, level, onBac
             textTransform: 'uppercase', fontFamily: 'JetBrains Mono, monospace',
           }}>LESSON {String(lesson.lessonNumber ?? lesson.id).padStart(2, '0')}</span>
           <span style={{
-            fontFamily: 'M PLUS U, sans-serif', fontWeight: 600, fontSize: '0.95rem',
+            fontFamily: 'Inter, sans-serif', fontWeight: 600, fontSize: '0.95rem',
             color: dark ? 'white' : 'var(--text-main)',
           }}>{lessonDisplayName(lesson)}</span>
         </div>
@@ -155,13 +155,13 @@ export default function LessonView({ isDark, onThemeToggle, lesson, level, onBac
               </motion.span>
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.2rem', width: '100%' }}>
                 <span style={{
-                  fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.65rem', 
+                  fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.65rem', 
                   color: active ? (dark ? '#ff9ec0' : '#a8365a') : (dark ? 'rgba(255,255,255,0.4)' : 'rgba(212,112,138,0.8)'),
                   letterSpacing: '3px', textAlign: 'center', textTransform: 'uppercase',
                   transition: 'color 0.2s', marginLeft: '3px',
                 }}>{t.jp}</span>
                 <span style={{
-                  fontFamily: 'M PLUS U, sans-serif', fontSize: '1.15rem', fontWeight: active ? 600 : 400,
+                  fontFamily: 'Inter, sans-serif', fontSize: '1.15rem', fontWeight: active ? 600 : 400,
                   color: active ? (dark ? '#ffffff' : '#1a0e06') : (dark ? 'rgba(255,255,255,0.8)' : 'rgba(26,14,6,0.8)'),
                   textAlign: 'center', transition: 'all 0.2s',
                 }}>{t.en}</span>

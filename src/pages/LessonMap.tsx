@@ -28,7 +28,7 @@ export default function LessonMap({ isDark, onThemeToggle, level, lessons, total
         <div style={s.headerLeft}>
           <motion.button whileHover={{ x: -3 }} onClick={onBack} className="btn-sweep-sm" style={{ padding: '5px 16px', fontSize: '0.85rem', flexDirection: 'column', gap: '2px' }}>
             <span>← LEVELS</span>
-            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>レベル</span>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>レベル</span>
           </motion.button>
           <span style={s.levelBadge}>{level.toUpperCase()}</span>
         </div>
@@ -131,7 +131,7 @@ const s: Record<string, React.CSSProperties> = {
   backBtn: {
     background: 'none', border: '1px solid var(--border)', borderRadius: '40px',
     color: 'var(--text-light)', padding: '5px 16px', cursor: 'pointer',
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
   },
   levelBadge: {
     fontFamily: 'Orbitron, sans-serif', fontSize: '0.85rem', fontWeight: 700,
@@ -172,7 +172,7 @@ const s: Record<string, React.CSSProperties> = {
     color: 'var(--sakura-dark)', letterSpacing: '0.04em',
   },
   cardTitle: {
-    fontFamily: 'M PLUS U, sans-serif', fontSize: '1.2rem', fontWeight: 600,
+    fontFamily: 'Inter, sans-serif', fontSize: '1.2rem', fontWeight: 600,
     color: 'var(--text-main)', lineHeight: 1.35, paddingRight: '1rem',
   },
   cardTopic: {

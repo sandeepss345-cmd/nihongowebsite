@@ -256,7 +256,7 @@ export default function ListeningView({ lines }: Props) {
           <motion.button whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
             onClick={restart} className="btn-sweep-sm" style={{ flexDirection: 'column', gap: '2px' }}>
             <span>↺ TRY AGAIN</span>
-            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>もう一度</span>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>もう一度</span>
           </motion.button>
         </motion.div>
       </div>
@@ -333,7 +333,7 @@ export default function ListeningView({ lines }: Props) {
                       ? <motion.span animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 0.6, repeat: Infinity }}>🔊 PLAYING...</motion.span>
                       : '▶ PLAY'}
                   </div>
-                  <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>再生</span>
+                  <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>再生</span>
                 </motion.button>
                 {played && !playing && (
                   <motion.button initial={{ opacity: 0, x: 10 }} animate={{ opacity: 1, x: 0 }}
@@ -343,7 +343,7 @@ export default function ListeningView({ lines }: Props) {
                     style={{ flexDirection: 'column', gap: '2px' }}
                   >
                     <span>ANSWER THE QUESTION →</span>
-                    <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>質問に答える</span>
+                    <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>質問に答える</span>
                   </motion.button>
                 )}
               </div>
@@ -388,7 +388,7 @@ export default function ListeningView({ lines }: Props) {
               <motion.button whileHover={{ scale: 1.04, y: -2 }} whileTap={{ scale: 0.96 }}
                 onClick={next} className="btn-sweep-sm" style={{ width: '100%', justifyContent: 'center', flexDirection: 'column', gap: '2px' }}>
                 <span>{idx + 1 < total ? `NEXT SENTENCE ${idx + 2}/${total} →` : 'SEE RESULTS 🎌'}</span>
-                <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{idx + 1 < total ? '次の文' : '結果を見る'}</span>
+                <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{idx + 1 < total ? '次の文' : '結果を見る'}</span>
               </motion.button>
             </motion.div>
           )}
@@ -401,7 +401,7 @@ export default function ListeningView({ lines }: Props) {
 const ls: Record<string, React.CSSProperties> = {
   wrap: { display: 'flex', flexDirection: 'column', gap: '1rem' },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem' },
-  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'white' },
+  title: { fontFamily: 'Inter, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'white' },
   progress: { position: 'relative', width: '160px', height: '26px', background: 'rgba(255,255,255,0.06)', borderRadius: '20px', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' },
   progressFill: { position: 'absolute', left: 0, top: 0, bottom: 0, background: 'linear-gradient(90deg, var(--sakura), var(--gold))', borderRadius: '20px' },
   progressText: { position: 'relative', fontSize: '0.72rem', color: 'rgba(255,255,255,0.7)', fontFamily: 'JetBrains Mono, monospace' },
@@ -410,40 +410,40 @@ const ls: Record<string, React.CSSProperties> = {
   speedBar: { display: 'flex', alignItems: 'center', gap: '0.75rem', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.12)', borderRadius: '12px', padding: '0.75rem 1.25rem' },
   speedLabel: { fontSize: '0.6rem', letterSpacing: '2px', color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace', whiteSpace: 'nowrap' },
   slider: { flex: 1, cursor: 'pointer' },
-  speedVal: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', color: 'var(--sakura)', fontWeight: 600, fontSize: '0.85rem', minWidth: '35px' },
+  speedVal: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', color: 'var(--sakura)', fontWeight: 600, fontSize: '0.85rem', minWidth: '35px' },
   listenCard: { background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.12)', borderRadius: '16px', padding: '1.75rem' },
   listenNum: { fontSize: '0.58rem', letterSpacing: '3px', color: 'var(--gold)', textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.5rem' },
-  listenInstruction: { fontSize: '0.88rem', color: 'rgba(255,255,255,0.45)', marginBottom: '1.25rem', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif' },
+  listenInstruction: { fontSize: '0.88rem', color: 'rgba(255,255,255,0.45)', marginBottom: '1.25rem', fontFamily: 'Inter, "Noto Serif JP", sans-serif' },
   sentenceBox: { background: 'rgba(0,0,0,0.2)', borderRadius: '12px', padding: '1.25rem', marginBottom: '1.5rem', minHeight: '64px', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(255,255,255,0.05)' },
-  sentence: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.1rem', color: 'rgba(255,255,255,0.9)', textAlign: 'center', lineHeight: 1.6 },
+  sentence: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1.1rem', color: 'rgba(255,255,255,0.9)', textAlign: 'center', lineHeight: 1.6 },
   sentenceMask: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.78rem', color: 'rgba(255,255,255,0.18)', letterSpacing: '2px' },
   listenActions: { display: 'flex', gap: '1rem', alignItems: 'center', flexWrap: 'wrap' },
-  playBtn: { background: 'rgba(255,92,138,0.12)', border: '1px solid rgba(255,92,138,0.25)', color: 'var(--sakura)', padding: '12px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, display: 'flex', alignItems: 'center', gap: '8px' },
+  playBtn: { background: 'rgba(255,92,138,0.12)', border: '1px solid rgba(255,92,138,0.25)', color: 'var(--sakura)', padding: '12px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, display: 'flex', alignItems: 'center', gap: '8px' },
   playBtnActive: { background: 'rgba(255,92,138,0.2)', boxShadow: '0 0 25px rgba(255,92,138,0.35)' },
-  nextStepBtn: { background: 'var(--sakura)', color: 'white', border: 'none', padding: '12px 24px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, boxShadow: '0 4px 20px rgba(255,92,138,0.35)' },
+  nextStepBtn: { background: 'var(--sakura)', color: 'white', border: 'none', padding: '12px 24px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, boxShadow: '0 4px 20px rgba(255,92,138,0.35)' },
   answerCard: { background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.12)', borderRadius: '16px', padding: '1.75rem' },
   qLabel: { fontSize: '0.58rem', letterSpacing: '3px', color: 'var(--gold)', textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.5rem' },
-  question: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.2rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)', marginBottom: '1.25rem', lineHeight: 1.5 },
+  question: { fontFamily: 'Inter, sans-serif', fontSize: '1.2rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)', marginBottom: '1.25rem', lineHeight: 1.5 },
   options: { display: 'flex', flexDirection: 'column', gap: '0.5rem' },
-  option: { display: 'flex', alignItems: 'center', gap: '0.75rem', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '10px', padding: '0.75rem 1rem', cursor: 'pointer', color: 'rgba(255,255,255,0.8)', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.92rem', textAlign: 'left', transition: 'all 0.2s' },
+  option: { display: 'flex', alignItems: 'center', gap: '0.75rem', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '10px', padding: '0.75rem 1rem', cursor: 'pointer', color: 'rgba(255,255,255,0.8)', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.92rem', textAlign: 'left', transition: 'all 0.2s' },
   optOk: { background: 'rgba(60,114,80,0.15)', border: '1px solid rgba(60,114,80,0.4)', color: '#7dcf9a' },
   optBad: { background: 'rgba(192,57,43,0.12)', border: '1px solid rgba(192,57,43,0.35)', color: '#ff7070' },
-  optLetter: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1rem', fontWeight: 600, color: 'rgba(255,255,255,0.25)', minWidth: '20px' },
+  optLetter: { fontFamily: 'Inter, sans-serif', fontSize: '1rem', fontWeight: 600, color: 'rgba(255,255,255,0.25)', minWidth: '20px' },
   resultCard: { background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.15)', borderRadius: '16px', padding: '2rem', textAlign: 'center' },
   resultEmoji: { fontSize: '3rem', marginBottom: '0.5rem' },
-  resultLabel: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.6rem', fontWeight: 600, marginBottom: '1.25rem' },
+  resultLabel: { fontFamily: 'Inter, sans-serif', fontSize: '1.6rem', fontWeight: 600, marginBottom: '1.25rem' },
   correctAnswer: { display: 'flex', flexDirection: 'column', gap: '4px', marginBottom: '1rem', padding: '0.875rem', background: 'rgba(255,255,255,0.04)', borderRadius: '10px', border: '1px solid rgba(255,255,255,0.06)' },
   correctLabel: { fontSize: '0.58rem', letterSpacing: '2px', color: 'rgba(255,255,255,0.3)', textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace' },
-  correctText: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1rem', color: 'rgba(255,255,255,0.85)' },
-  listenSentence: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.95rem', color: 'rgba(255,255,255,0.45)', marginBottom: '1.5rem', lineHeight: 1.6 },
-  nextBtn: { background: 'var(--sakura)', color: 'white', border: 'none', padding: '12px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, boxShadow: '0 4px 20px rgba(255,92,138,0.35)' },
+  correctText: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1rem', color: 'rgba(255,255,255,0.85)' },
+  listenSentence: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.95rem', color: 'rgba(255,255,255,0.45)', marginBottom: '1.5rem', lineHeight: 1.6 },
+  nextBtn: { background: 'var(--sakura)', color: 'white', border: 'none', padding: '12px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500, boxShadow: '0 4px 20px rgba(255,92,138,0.35)' },
   scoreBox: { background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.15)', borderRadius: '20px', padding: '3rem 2rem', textAlign: 'center' },
   scoreEmoji: { fontSize: '4rem', marginBottom: '0.75rem' },
-  scoreTitle: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.8rem', fontWeight: 600, marginBottom: '1.25rem' },
+  scoreTitle: { fontFamily: 'Inter, sans-serif', fontSize: '1.8rem', fontWeight: 600, marginBottom: '1.25rem' },
   scoreRow: { display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: '4px', marginBottom: '1rem' },
-  scoreNum: { fontFamily: 'M PLUS U, sans-serif', fontSize: '4rem', fontWeight: 300, color: 'var(--sakura)', lineHeight: 1 },
-  scoreSep: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2rem', color: 'rgba(255,255,255,0.25)' },
-  scoreTotal: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2rem', color: 'rgba(255,255,255,0.25)' },
+  scoreNum: { fontFamily: 'Inter, sans-serif', fontSize: '4rem', fontWeight: 300, color: 'var(--sakura)', lineHeight: 1 },
+  scoreSep: { fontFamily: 'Inter, sans-serif', fontSize: '2rem', color: 'rgba(255,255,255,0.25)' },
+  scoreTotal: { fontFamily: 'Inter, sans-serif', fontSize: '2rem', color: 'rgba(255,255,255,0.25)' },
   scoreMsg: { fontSize: '0.88rem', color: 'rgba(255,255,255,0.4)', marginBottom: '1.5rem', lineHeight: 1.6 },
-  retryBtn: { background: 'rgba(255,92,138,0.12)', border: '1px solid rgba(255,92,138,0.3)', color: 'var(--sakura)', padding: '10px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 500 },
+  retryBtn: { background: 'rgba(255,92,138,0.12)', border: '1px solid rgba(255,92,138,0.3)', color: 'var(--sakura)', padding: '10px 28px', borderRadius: '40px', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 500 },
 }

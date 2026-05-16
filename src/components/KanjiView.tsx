@@ -10,11 +10,11 @@ interface Props {
 
 export default function KanjiView({ kanji, dark }: Props) {
   const [idx, setIdx] = useState(0)
-  const [showDetail, setShowDetail] = useState(true)
+  const [showDetail, setShowDetail] = useState(false)
 
   useEffect(() => {
     setIdx(0)
-    setShowDetail(true)
+    setShowDetail(false)
   }, [kanji])
 
   const item = kanji[idx]
@@ -69,16 +69,45 @@ export default function KanjiView({ kanji, dark }: Props) {
       <AnimatePresence mode="wait">
         <motion.div
           key={item.kanji}
-          initial={{ opacity: 0, y: 18, scale: 0.96 }}
+          initial={{ opacity: 0, y: 30, scale: 0.9 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
-          exit={{ opacity: 0, y: -14, scale: 0.97 }}
-          transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-          style={styles.mainCard}
+          exit={{ opacity: 0, y: -20, scale: 0.95 }}
+          transition={{ type: 'spring', damping: 20, stiffness: 100 }}
+          style={{ ...styles.mainCard, cursor: 'pointer' }}
+          onClick={() => setShowDetail(prev => !prev)}
+          whileHover={{ scale: 1.02, y: -4, boxShadow: dark ? '0 30px 90px rgba(255,92,138,0.15)' : '0 30px 80px rgba(212,112,138,0.15)' }}
+          whileTap={{ scale: 0.98 }}
         >
-          <div style={styles.kanjiChar}>{item.kanji}</div>
-          <div style={styles.reading}>{item.reading}</div>
-          <div style={styles.meaning}>{item.meaning}</div>
-          <div style={styles.emoji}>{item.emoji}</div>
+          <motion.div 
+            initial={{ scale: 0.5, opacity: 0, y: 20 }}
+            animate={{ scale: 1, opacity: 1, y: 0 }}
+            transition={{ type: 'spring', bounce: 0.5, delay: 0.1 }}
+            style={styles.kanjiChar}
+          >
+            {item.kanji}
+          </motion.div>
+          <AnimatePresence>
+            {showDetail && (
+              <motion.div 
+                initial={{ opacity: 0, height: 0, y: -10 }} 
+                animate={{ opacity: 1, height: 'auto', y: 0 }} 
+                exit={{ opacity: 0, height: 0, y: -10 }}
+                style={{ overflow: 'hidden' }}
+              >
+                <div style={styles.reading}>{item.reading}</div>
+                <div style={styles.meaning}>{item.meaning}</div>
+                <div style={styles.emoji}>{item.emoji}</div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+          
+          <motion.div 
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 0.6 }}
+            style={{ fontSize: '0.65rem', marginTop: '1rem', letterSpacing: '1px', textTransform: 'uppercase' }}
+          >
+            {showDetail ? 'Tap to hide details' : 'Tap to show details'}
+          </motion.div>
         </motion.div>
       </AnimatePresence>
 
@@ -92,12 +121,12 @@ export default function KanjiView({ kanji, dark }: Props) {
             style={styles.detailPanel}
           >
             <div style={styles.readingsGrid}>
-              <div style={styles.readingBox}>
+              <div style={{ ...styles.readingBox, background: styles.onBg, border: styles.onBorder }}>
                 <div style={styles.readingLabel}>音読み · ON&apos;YOMI</div>
                 <div style={{ ...styles.readingValue, color: styles.onColor }}>{item.onyomi || '—'}</div>
               </div>
-              <div style={styles.readingBox}>
-                <div style={styles.readingLabel}>訓読み · KUN&apos;YOMI</div>
+              <div style={{ ...styles.readingBox, background: styles.kunBg, border: styles.kunBorder }}>
+                <div style={{ ...styles.readingLabel, color: styles.kunColor }}>訓読み · KUN&apos;YOMI</div>
                 <div style={{ ...styles.readingValue, color: styles.kunColor }}>{item.kunyomi || '—'}</div>
               </div>
             </div>
@@ -127,13 +156,13 @@ export default function KanjiView({ kanji, dark }: Props) {
         <motion.button
           whileHover={{ x: -3 }}
           whileTap={{ scale: 0.96 }}
-          onClick={() => { setIdx((current) => Math.max(0, current - 1)); setShowDetail(true) }}
+          onClick={() => { setIdx((current) => Math.max(0, current - 1)); setShowDetail(false) }}
           className="btn-sweep-sm"
           disabled={idx === 0}
           style={{ flexDirection: 'column', gap: '2px' }}
         >
           <span>← PREVIOUS</span>
-          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
         </motion.button>
 
         <motion.button
@@ -144,7 +173,7 @@ export default function KanjiView({ kanji, dark }: Props) {
           style={{ flexDirection: 'column', gap: '2px' }}
         >
           <span>🔊 SPEAK</span>
-          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
         </motion.button>
 
         <motion.button
@@ -155,19 +184,19 @@ export default function KanjiView({ kanji, dark }: Props) {
           style={{ flexDirection: 'column', gap: '2px' }}
         >
           <span>{showDetail ? '▲ HIDE' : '▼ DETAILS'}</span>
-          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showDetail ? '隠す' : '詳細'}</span>
+          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showDetail ? '隠す' : '詳細'}</span>
         </motion.button>
 
         <motion.button
           whileHover={{ x: 3 }}
           whileTap={{ scale: 0.96 }}
-          onClick={() => { setIdx((current) => Math.min(kanji.length - 1, current + 1)); setShowDetail(true) }}
+          onClick={() => { setIdx((current) => Math.min(kanji.length - 1, current + 1)); setShowDetail(false) }}
           className="btn-sweep-sm"
           disabled={idx === kanji.length - 1}
           style={{ flexDirection: 'column', gap: '2px' }}
         >
           <span>NEXT →</span>
-          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
         </motion.button>
       </div>
 
@@ -179,7 +208,7 @@ export default function KanjiView({ kanji, dark }: Props) {
               key={`${entry.kanji}-${entryIndex}`}
               whileHover={{ y: -3, scale: 1.05 }}
               whileTap={{ scale: 0.96 }}
-              onClick={() => { setIdx(entryIndex); setShowDetail(true) }}
+              onClick={() => { setIdx(entryIndex); setShowDetail(false) }}
               style={{
                 ...styles.gridItem,
                 ...(active ? styles.gridItemActive : null),
@@ -203,8 +232,12 @@ function createStyles(dark: boolean) {
   const tileBg = dark ? 'rgba(255,255,255,0.03)' : 'linear-gradient(180deg, rgba(252,249,244,0.98), rgba(246,240,232,0.98))'
 
   return {
-    onColor: dark ? '#ff9ab8' : '#dc8ba3',
-    kunColor: dark ? '#ffacc4' : '#d4859a',
+    onColor: dark ? 'var(--sakura-light)' : 'var(--sakura-dark)',
+    kunColor: dark ? 'var(--gold-light)' : 'var(--gold)',
+    onBg: dark ? 'rgba(255,92,138,0.08)' : 'rgba(212,112,138,0.06)',
+    onBorder: dark ? '1px solid rgba(255,92,138,0.2)' : '1px solid rgba(212,112,138,0.25)',
+    kunBg: dark ? 'rgba(255,200,0,0.08)' : 'rgba(166,120,50,0.06)',
+    kunBorder: dark ? '1px solid rgba(255,200,0,0.2)' : '1px solid rgba(166,120,50,0.25)',
     wrap: {
       display: 'flex',
       flexDirection: 'column',
@@ -221,7 +254,7 @@ function createStyles(dark: boolean) {
       gap: '1rem',
     } as const,
     title: {
-      fontFamily: 'M PLUS U, sans-serif',
+      fontFamily: 'Inter, sans-serif',
       fontSize: '1.55rem',
       fontWeight: 700,
       color: dark ? '#fff7fb' : '#2f1f14',
@@ -280,7 +313,7 @@ function createStyles(dark: boolean) {
     reading: {
       position: 'relative',
       zIndex: 1,
-      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, Inter, "Noto Serif JP", sans-serif',
       fontSize: '1.15rem',
       fontWeight: 400,
       letterSpacing: '0.06em',
@@ -290,7 +323,7 @@ function createStyles(dark: boolean) {
     meaning: {
       position: 'relative',
       zIndex: 1,
-      fontFamily: 'M PLUS U, sans-serif',
+      fontFamily: 'Inter, sans-serif',
       fontSize: '1.4rem',
       fontWeight: 600,
       color: dark ? '#f7ecef' : '#332015',
@@ -341,7 +374,7 @@ function createStyles(dark: boolean) {
       textTransform: 'uppercase',
     } as const,
     readingValue: {
-      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, Inter, "Noto Serif JP", sans-serif',
       fontSize: '1.75rem',
       fontWeight: 300,
       letterSpacing: '0.05em',
@@ -365,7 +398,7 @@ function createStyles(dark: boolean) {
       alignItems: 'flex-start',
       gap: '0.65rem',
       color: dark ? mutedText : '#7d6650',
-      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Inter, "Noto Serif JP", sans-serif',
       fontSize: '1.16rem',
       fontWeight: 300,
       lineHeight: 1.82,
@@ -397,7 +430,7 @@ function createStyles(dark: boolean) {
       background: dark ? 'rgba(255,92,138,0.16)' : 'rgba(212,112,138,0.12)',
       color: 'var(--sakura)',
       cursor: 'pointer',
-      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Inter, "Noto Serif JP", sans-serif',
       fontSize: '0.92rem',
       fontWeight: 600,
     } as const,
@@ -409,7 +442,7 @@ function createStyles(dark: boolean) {
       background: dark ? 'rgba(255,200,0,0.12)' : 'rgba(166,120,50,0.1)',
       color: 'var(--gold)',
       cursor: 'pointer',
-      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Inter, "Noto Serif JP", sans-serif',
       fontSize: '0.92rem',
       fontWeight: 600,
     } as const,
@@ -428,7 +461,7 @@ function createStyles(dark: boolean) {
       border: dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(191, 160, 118, 0.2)',
       background: tileBg,
       color: dark ? 'rgba(255,255,255,0.68)' : 'rgba(58,34,20,0.75)',
-      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, Inter, "Noto Serif JP", sans-serif',
       fontSize: '1.35rem',
       fontWeight: 400,
       lineHeight: 1,

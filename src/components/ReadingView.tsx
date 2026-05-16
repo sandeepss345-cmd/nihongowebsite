@@ -72,7 +72,7 @@ export default function ReadingView({ reading, dark }: Props) {
             }}
           >
             <span>{focusMode ? 'FOCUS ON' : 'FOCUS OFF'}</span>
-            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{focusMode ? '集中する' : '集中をやめる'}</span>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{focusMode ? '集中する' : '集中をやめる'}</span>
           </button>
         </div>
       </motion.section>
@@ -186,7 +186,7 @@ const s: Record<string, React.CSSProperties> = {
   },
   heading: {
     margin: 0,
-    fontFamily: 'M PLUS U, sans-serif',
+    fontFamily: 'Inter, sans-serif',
     fontSize: '1.45rem',
     fontWeight: 600,
     lineHeight: 1.2,
@@ -217,7 +217,7 @@ const s: Record<string, React.CSSProperties> = {
     border: '1px solid',
     borderRadius: '999px',
     padding: '0.45rem 0.85rem',
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif',
     fontSize: '0.78rem',
     cursor: 'pointer',
   },
@@ -239,7 +239,7 @@ const s: Record<string, React.CSSProperties> = {
     opacity: 0.9,
   },
   tabTitle: {
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif',
     fontSize: '0.82rem',
     fontWeight: 500,
   },
@@ -257,7 +257,7 @@ const s: Record<string, React.CSSProperties> = {
   articleBody: { display: 'flex', flexDirection: 'column', gap: '0.85rem', width: '100%', margin: '0 auto' },
   paragraph: {
     margin: 0,
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif',
     fontWeight: 300,
     lineHeight: 1.95,
     whiteSpace: 'pre-wrap',

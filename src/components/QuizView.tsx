@@ -196,7 +196,7 @@ export default function QuizView({ quiz, level, lessonId, onDone }: Props) {
             <motion.button whileHover={{ scale: 1.04, y: -2 }} whileTap={{ scale: 0.96 }}
               onClick={retry} className="btn-sweep-sm" style={{ flexDirection: 'column', gap: '2px' }}>
               <span>TRY AGAIN</span>
-              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>もう一度</span>
+              <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>もう一度</span>
             </motion.button>
           )}
         </motion.div>
@@ -331,7 +331,7 @@ export default function QuizView({ quiz, level, lessonId, onDone }: Props) {
             className="btn-sweep"
             style={{ opacity: chosen === null ? 0.5 : 1, width: '100%', justifyContent: 'center', letterSpacing: '0.5px', flexDirection: 'column', gap: '2px' }}>
             <span>CONFIRM ANSWER</span>
-            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>確認</span>
+            <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>確認</span>
           </motion.button>
         ) : (
           <motion.button whileHover={{ scale: 1.02, y: -2 }} whileTap={{ scale: 0.98 }}
@@ -339,7 +339,7 @@ export default function QuizView({ quiz, level, lessonId, onDone }: Props) {
             className="btn-sweep"
             style={{ width: '100%', justifyContent: 'center', letterSpacing: '0.5px', flexDirection: 'column', gap: '2px' }}>
             <span>{qIdx + 1 < total ? `NEXT QUESTION ${qIdx + 2}/${total} →` : 'SEE RESULTS 🌸'}</span>
-            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{qIdx + 1 < total ? '次の問題' : '結果を見る'}</span>
+            <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{qIdx + 1 < total ? '次の問題' : '結果を見る'}</span>
           </motion.button>
         )}
       </div>
@@ -355,14 +355,14 @@ const s: Record<string, React.CSSProperties> = {
     boxShadow: 'inset 0 0 100px rgba(0,0,0,0.4)',
   },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', position: 'relative', zIndex: 2 },
-  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'white' },
+  title: { fontFamily: 'Inter, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'white' },
   meta: { display: 'flex', alignItems: 'center', gap: '0.75rem' },
   partRow: { display: 'flex', flexWrap: 'wrap', gap: '0.5rem', position: 'relative', zIndex: 2 },
   partBtn: {
     display: 'inline-flex', alignItems: 'center', gap: '0.45rem',
     padding: '0.45rem 0.85rem', borderRadius: '999px',
     border: '1px solid rgba(255,255,255,0.16)', background: 'rgba(255,255,255,0.04)',
-    color: '#f0e8ec', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
+    color: '#f0e8ec', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
     cursor: 'pointer',
   },
   partBtnActive: {
@@ -386,38 +386,38 @@ const s: Record<string, React.CSSProperties> = {
   },
   burstOverlay: { position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, rgba(60,114,80,0.3), transparent 70%)', pointerEvents: 'none', zIndex: 0 },
   qNum: { fontSize: '0.58rem', letterSpacing: '3px', color: 'var(--sakura)', textTransform: 'uppercase' as const, marginBottom: '0.6rem', fontFamily: 'JetBrains Mono, monospace', position: 'relative', zIndex: 1 },
-  qText: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.25rem', fontWeight: 600, color: '#f8f4f6', marginBottom: '1.5rem', lineHeight: 1.55, position: 'relative', zIndex: 1 },
+  qText: { fontFamily: 'Inter, sans-serif', fontSize: '1.25rem', fontWeight: 600, color: '#f8f4f6', marginBottom: '1.5rem', lineHeight: 1.55, position: 'relative', zIndex: 1 },
   options: { display: 'flex', flexDirection: 'column', gap: '0.6rem', position: 'relative', zIndex: 1 },
   opt: {
     display: 'flex', alignItems: 'center', gap: '0.875rem',
     background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '14px',
     padding: '0.85rem 1.2rem', color: '#eae0e4',
-    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.92rem', textAlign: 'left',
+    fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.92rem', textAlign: 'left',
     transition: 'all 0.2s', boxShadow: '0 2px 8px rgba(0,0,0,0.03)',
   },
   optChosen: { background: 'rgba(255,92,138,0.15)', border: '1px solid rgba(255,92,138,0.5)', color: 'var(--sakura)' },
   optOk: { background: 'rgba(60,114,80,0.2)', border: '1px solid rgba(60,114,80,0.6)', color: '#7dcf9a', boxShadow: '0 0 20px rgba(60,114,80,0.2)' },
   optBad: { background: 'rgba(166,50,50,0.15)', border: '1px solid rgba(166,50,50,0.5)', color: '#ff9999' },
-  optLetter: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.1rem', fontWeight: 600, color: 'rgba(255,255,255,0.4)', minWidth: '22px' },
-  checkmark: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontWeight: 700, color: 'var(--green)', fontSize: '1.2rem' },
-  crossmark: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontWeight: 700, color: '#ff9999', fontSize: '1.2rem' },
+  optLetter: { fontFamily: 'Inter, sans-serif', fontSize: '1.1rem', fontWeight: 600, color: 'rgba(255,255,255,0.4)', minWidth: '22px' },
+  checkmark: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontWeight: 700, color: 'var(--green)', fontSize: '1.2rem' },
+  crossmark: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontWeight: 700, color: '#ff9999', fontSize: '1.2rem' },
   feedback: { display: 'flex', alignItems: 'center', gap: '0.75rem', padding: '0.875rem 1.25rem', borderRadius: '14px', border: '1px solid' },
   actions: { display: 'flex', flexDirection: 'column', gap: '0.75rem' },
-  confirmBtn: { width: '100%', padding: '1.15rem', background: '#e8dbdf', color: '#1a0e14', border: 'none', borderRadius: '16px', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1rem', fontWeight: 600, cursor: 'pointer', boxShadow: '0 8px 30px rgba(26,14,6,0.25)', letterSpacing: '0.5px', transition: 'opacity 0.2s' },
-  nextBtn: { width: '100%', padding: '1.15rem', background: 'linear-gradient(135deg, var(--sakura), var(--sakura-dark))', color: 'white', border: 'none', borderRadius: '16px', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1rem', fontWeight: 500, cursor: 'pointer', boxShadow: '0 8px 30px rgba(212,112,138,0.3)', letterSpacing: '0.5px' },
+  confirmBtn: { width: '100%', padding: '1.15rem', background: '#e8dbdf', color: '#1a0e14', border: 'none', borderRadius: '16px', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1rem', fontWeight: 600, cursor: 'pointer', boxShadow: '0 8px 30px rgba(26,14,6,0.25)', letterSpacing: '0.5px', transition: 'opacity 0.2s' },
+  nextBtn: { width: '100%', padding: '1.15rem', background: 'linear-gradient(135deg, var(--sakura), var(--sakura-dark))', color: 'white', border: 'none', borderRadius: '16px', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1rem', fontWeight: 500, cursor: 'pointer', boxShadow: '0 8px 30px rgba(212,112,138,0.3)', letterSpacing: '0.5px' },
   resultBox: { background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: '24px', padding: '2.5rem', textAlign: 'center', position: 'relative', overflow: 'hidden', boxShadow: 'var(--shadow-float)' },
   confetti: { position: 'absolute', top: '8%', width: '8px', height: '8px', borderRadius: '50%', pointerEvents: 'none' },
   resultEmoji: { fontSize: '4.5rem', display: 'block', marginBottom: '0.75rem' },
-  resultTitle: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2.2rem', fontWeight: 600, marginBottom: '1.25rem' },
+  resultTitle: { fontFamily: 'Inter, sans-serif', fontSize: '2.2rem', fontWeight: 600, marginBottom: '1.25rem' },
   scoreCircle: { display: 'inline-flex', alignItems: 'baseline', gap: '4px', padding: '0.5rem 2rem', background: 'var(--bg-base)', borderRadius: '50px', border: '1px solid var(--border)', marginBottom: '1.5rem' },
-  scoreNum: { fontFamily: 'M PLUS U, sans-serif', fontSize: '4rem', fontWeight: 300, color: 'var(--sakura-dark)', lineHeight: 1 },
-  scoreSep: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2rem', color: 'var(--text-light)' },
-  scoreTotal: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2rem', color: 'var(--text-light)' },
+  scoreNum: { fontFamily: 'Inter, sans-serif', fontSize: '4rem', fontWeight: 300, color: 'var(--sakura-dark)', lineHeight: 1 },
+  scoreSep: { fontFamily: 'Inter, sans-serif', fontSize: '2rem', color: 'var(--text-light)' },
+  scoreTotal: { fontFamily: 'Inter, sans-serif', fontSize: '2rem', color: 'var(--text-light)' },
   statsRow: { display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1.5rem', padding: '0.875rem 1.5rem', background: 'var(--bg-base)', borderRadius: '40px', border: '1px solid var(--border)', marginBottom: '1.25rem', flexWrap: 'wrap' },
   statBlock: { textAlign: 'center' },
-  statVal: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontWeight: 600, fontSize: '0.95rem', color: 'var(--text-main)', marginBottom: '2px' },
+  statVal: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontWeight: 600, fontSize: '0.95rem', color: 'var(--text-main)', marginBottom: '2px' },
   statLabel: { fontSize: '0.55rem', letterSpacing: '2px', color: 'var(--text-light)', textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace' },
   statDiv: { width: '1px', height: '30px', background: 'var(--border)' },
   resultMsg: { fontSize: '0.88rem', color: 'var(--text-mid)', marginBottom: '1.5rem', lineHeight: 1.7 },
-  retryBtn: { padding: '10px 30px', background: 'var(--bg-base)', border: '1px solid var(--border-sakura)', color: 'var(--sakura-dark)', borderRadius: '40px', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 500 },
+  retryBtn: { padding: '10px 30px', background: 'var(--bg-base)', border: '1px solid var(--border-sakura)', color: 'var(--sakura-dark)', borderRadius: '40px', cursor: 'pointer', fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 500 },
 }

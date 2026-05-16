@@ -164,7 +164,7 @@ export default function Flashcards({ vocab, dark = false }: Props) {
                     style={{ fontSize: '0.78rem', padding: '0.4rem 1.2rem', marginBottom: '0.5rem', flexDirection: 'column', gap: '2px' }}
                   >
                     <span>🔊 SPEAK</span>
-                    <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+                    <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
                   </button>
                   <div style={s.hint}>
                     <span style={s.dotSmall} />tap to reveal<span style={s.dotSmall} />
@@ -262,15 +262,15 @@ export default function Flashcards({ vocab, dark = false }: Props) {
       <div style={s.controls}>
         <motion.button whileHover={{ x: -4 }} whileTap={{ scale: 0.95 }} onClick={() => go(-1)} className="btn-sweep-sm" style={{ flexDirection: 'column', gap: '2px' }}>
           <span>← PREVIOUS</span>
-          <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
         </motion.button>
         <motion.button whileHover={{ scale: 1.07 }} whileTap={{ scale: 0.93 }} onClick={handleFlip} className="btn-sweep-sm" style={{ padding: '0.7rem 2rem', flexDirection: 'column', gap: '2px' }}>
           <span>{flipped ? '↩ HIDE' : '↩ FLIP'}</span>
-          <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{flipped ? '隠す' : '反転'}</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{flipped ? '隠す' : '反転'}</span>
         </motion.button>
         <motion.button whileHover={{ x: 4 }} whileTap={{ scale: 0.95 }} onClick={() => go(1)} className="btn-sweep-sm" style={{ flexDirection: 'column', gap: '2px' }}>
           <span>NEXT →</span>
-          <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
         </motion.button>
       </div>
 
@@ -306,7 +306,7 @@ export function Empty({ msg, dark }: { msg: string; dark?: boolean }) {
   return (
     <div style={{
       color: dark ? 'rgba(255,255,255,0.3)' : 'var(--text-light)',
-      padding: '3rem', textAlign: 'center', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      padding: '3rem', textAlign: 'center', fontFamily: 'Inter, "Noto Serif JP", sans-serif',
     }}>{msg}</div>
   )
 }
@@ -319,10 +319,10 @@ const s: Record<string, React.CSSProperties> = {
     boxShadow: 'inset 0 0 100px rgba(0,0,0,0.03)',
   },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', width: '100%' },
-  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
+  title: { fontFamily: 'Inter, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
   sub: { fontSize: '0.72rem', color: 'var(--text-light)', letterSpacing: '1px' },
   counter: { display: 'flex', alignItems: 'baseline', gap: '2px' },
-  cNum: { fontFamily: 'M PLUS U, sans-serif', fontSize: '2rem', fontWeight: 600, color: 'var(--sakura-dark)' },
+  cNum: { fontFamily: 'Inter, sans-serif', fontSize: '2rem', fontWeight: 600, color: 'var(--sakura-dark)' },
   cOf: { fontSize: '1rem', color: 'var(--text-light)' },
   track: { width: '100%', height: '3px', background: 'var(--bg-deep)', borderRadius: '4px', overflow: 'hidden' },
   fill: { height: '100%', background: 'linear-gradient(90deg, var(--sakura), var(--gold))', borderRadius: '4px', boxShadow: '0 0 12px var(--sakura-glow)' },
@@ -363,12 +363,12 @@ const s: Record<string, React.CSSProperties> = {
     alignItems: 'center', gap: '0.8rem', padding: '2.5rem',
   },
   emoji: { fontSize: '3.8rem', lineHeight: 1, filter: 'drop-shadow(0 4px 15px rgba(212,112,138,0.5))' },
-  word: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '2.4rem', fontWeight: 300, color: 'var(--text-main)', textAlign: 'center' },
+  word: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '2.4rem', fontWeight: 300, color: 'var(--text-main)', textAlign: 'center' },
   reading: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.85rem', color: 'var(--text-light)' },
   hint: { display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.68rem', color: 'var(--text-light)', letterSpacing: '2px' },
   dotSmall: { width: '4px', height: '4px', borderRadius: '50%', background: 'var(--sakura)', display: 'inline-block' },
-  meaning: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.9rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center', lineHeight: 1.2 },
-  wordBack: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.25rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center' },
+  meaning: { fontFamily: 'Inter, sans-serif', fontSize: '1.9rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center', lineHeight: 1.2 },
+  wordBack: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '1.25rem', fontWeight: 600, color: 'var(--text-main)', textAlign: 'center' },
   romajiTag: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.8rem', color: 'var(--sakura-dark)', letterSpacing: '2px', textAlign: 'center' as const, opacity: 0.85 },
   divider: { width: '50px', height: '1.5px', background: 'linear-gradient(90deg, transparent, var(--sakura), transparent)', margin: '0 auto', transformOrigin: 'left' },
   exampleBox: {
@@ -376,8 +376,8 @@ const s: Record<string, React.CSSProperties> = {
     borderRadius: '12px', padding: '0.7rem 1rem', width: '100%', textAlign: 'center' as const,
   },
   exampleLabel: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.52rem', letterSpacing: '2.5px', color: 'var(--sakura-dark)', marginBottom: '0.35rem', opacity: 0.7 },
-  exampleText: { fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 300, color: 'var(--text-main)', lineHeight: 1.6, marginBottom: '0.25rem' },
-  exampleTrans: { fontFamily: 'M PLUS U, sans-serif', fontSize: '0.85rem', fontWeight: 400, color: 'var(--text-mid)', fontStyle: 'italic' as const },
+  exampleText: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.9rem', fontWeight: 300, color: 'var(--text-main)', lineHeight: 1.6, marginBottom: '0.25rem' },
+  exampleTrans: { fontFamily: 'Inter, sans-serif', fontSize: '0.85rem', fontWeight: 400, color: 'var(--text-mid)', fontStyle: 'italic' as const },
   emojiSmall: { fontSize: '1.3rem' },
   techLine: { fontFamily: 'JetBrains Mono, monospace', fontSize: '0.55rem', color: 'var(--gold)', letterSpacing: '2px', opacity: 0.7 },
   cTL: { position: 'absolute', top: 14, left: 14, width: 20, height: 20, borderTop: '1.5px solid rgba(166,120,50,0.35)', borderLeft: '1.5px solid rgba(166,120,50,0.35)' },
