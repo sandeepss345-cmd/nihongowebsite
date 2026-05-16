@@ -31,7 +31,7 @@ export default function App() {
     try {
       const res = await fetch('/api/lessons/' + lvl)
       const data = await res.json()
-      setLessons(data)
+      setLessons(data.map((l: any) => ({ ...l, status: l.status === 'locked' ? 'unlocked' : l.status })))
       setScreen('map')
     } catch {
       // Fallback: load from static data if no backend
@@ -40,7 +40,7 @@ export default function App() {
         : await import('./data/n4_lessons.json')
       const ls = (mod.default as any).lessons.map((l: any, i: number) => ({
         ...l,
-        status: i === 0 ? 'unlocked' : 'locked',
+        status: 'unlocked',
         score: 0,
         xp: 0,
         deadline: null,
@@ -80,7 +80,7 @@ export default function App() {
     try {
       const res = await fetch('/api/lessons/' + level)
       const data = await res.json()
-      setLessons(data)
+      setLessons(data.map((l: any) => ({ ...l, status: l.status === 'locked' ? 'unlocked' : l.status })))
     } catch {}
   }
 

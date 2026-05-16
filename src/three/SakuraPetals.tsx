@@ -4,20 +4,20 @@ import * as THREE from 'three';
 
 const AntigravityInner = ({
   count = 200,
-  magnetRadius = 6,
-  ringRadius = 7,
-  waveSpeed = 0.4,
-  waveAmplitude = 1,
-  particleSize = 0.5,
-  lerpSpeed = 0.02,
+  magnetRadius = 10,
+  ringRadius = 12,
+  waveSpeed = 0.3,
+  waveAmplitude = 1.5,
+  particleSize = 0.6,
+  lerpSpeed = 0.025,
   colorDark = '#ff5c8a',
   colorLight = '#d4708a',
   autoAnimate = true,
-  particleVariance = 1,
-  rotationSpeed = 0,
+  particleVariance = 1.5,
+  rotationSpeed = 0.05,
   depthFactor = 1,
-  pulseSpeed = 3,
-  fieldStrength = 10,
+  pulseSpeed = 2,
+  fieldStrength = 8,
   dark = false
 }) => {
   const meshRef = useRef<THREE.InstancedMesh>(null!);
@@ -85,7 +85,7 @@ const AntigravityInner = ({
       destY = Math.cos(time * 0.5 * 2) * (v.height / 4);
     }
 
-    const smoothFactor = 0.05;
+    const smoothFactor = 0.04;
     virtualMouse.current.x += (destX - virtualMouse.current.x) * smoothFactor;
     virtualMouse.current.y += (destY - virtualMouse.current.y) * smoothFactor;
 

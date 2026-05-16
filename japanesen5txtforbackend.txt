@@ -1,0 +1,1479 @@
+✅ I've successfully read Lesson 1 of your Minna no Nihongo textbook. Now I'll generate the structured study material. I'll do Lessons 1–3 now, then wait for your "continue" before proceeding.
+
+📘 JLPT N5 — みんなの にほんご
+LESSON 1 ─ じこしょうかい (Self-Introduction)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationわたしI / meわたしは がくせいです。I am a student.わたしたちweわたしたちは にほんごの がくせいです。We are Japanese students.あなたyouあなたは せんせいですか。Are you a teacher?あのひと / あのかたthat person / he / she (polite)あのひとは だれですか。Who is that person?みなさんladies and gentlemen / everyoneみなさん、おはようございます。Good morning, everyone.〜さんMr. / Ms.ミラーさんは えんじにあです。Mr. Miller is an engineer.〜じんnational of (a country)わたしは インドじんです。I am Indian.せんせいteacher / instructorあのひとは せんせいです。That person is a teacher.きょうしteacher (formal title)かれは きょうしです。He is a teacher.がくせいstudentわたしは がくせいです。I am a student.かいしゃいんcompany employeeミラーさんは かいしゃいんです。Mr. Miller is a company employee.ぎんこういんbank employeeわたしは ぎんこういんです。I am a bank employee.いしゃdoctorあのひとは いしゃです。That person is a doctor.けんきゅうしゃresearcher / scholarさとうさんは けんきゅうしゃです。Ms. Sato is a researcher.エンジニアengineerわたしは エンジニアです。I am an engineer.だいがくuniversityわたしは だいがくの がくせいです。I am a university student.びょういんhospitalあそこは びょういんです。That place over there is a hospital.〜さい— years oldわたしは にじゅうさんさいです。I am 23 years old.なんさい / おいくつhow oldなんさいですか。How old are you?はいyesはい、そうです。Yes, that's right.いいえnoいいえ、ちがいます。No, that's wrong.しつれいですがExcuse me, but…しつれいですが、おなまえは？Excuse me, but what is your name?おなまえは？May I have your name?おなまえは なんですか。What is your name?はじめましてHow do you do?はじめまして。よろしく。How do you do? Nice to meet you.どうぞよろしくPleased to meet youはじめまして。どうぞ よろしく。How do you do? Nice to meet you.だれ / どなたwho (polite: どなた)あのひとは だれですか。Who is that person?〜からきましたI came from ~わたしは インドから きました。I came from India.
+
+2. GRAMMAR POINTS 📐
+① N₁ は N₂ です
+
+Structure: [Topic] は [Noun] です
+Meaning: "[Topic] is [Noun]." — Basic noun sentence. は marks the topic; です is polite copula.
+① わたしは がくせいです。→ I am a student.
+② ミラーさんは エンジニアです。→ Mr. Miller is an engineer.
+
+
+② N₁ は N₂ じゃ ありません
+
+Structure: [Topic] は [Noun] じゃ ありません
+Meaning: "[Topic] is not [Noun]." — Negative form. (Formal: では ありません)
+① わたしは せんせいじゃ ありません。→ I am not a teacher.
+② サントスさんは がくせいじゃ ありません。→ Mr. Santos is not a student.
+
+
+③ S か (Question)
+
+Structure: [Sentence] か
+Meaning: Turns a statement into a yes/no question. Word order does NOT change.
+① ミラーさんは かいしゃいんですか。→ Is Mr. Miller a company employee?
+② あなたは がくせいですか。→ Are you a student?
+
+
+④ N も (also / too)
+
+Structure: [Noun] も [predicate]
+Meaning: Replaces は when the new topic shares the same description as the previous one.
+① グプタさんも かいしゃいんです。→ Mr. Gupta is also a company employee.
+② わたしも がくせいです。→ I am also a student.
+
+
+⑤ N₁ の N₂ (Possession / belonging)
+
+Structure: [N₁] の [N₂]
+Meaning: N₁ modifies N₂. In this lesson N₁ is a group/organization N₂ belongs to.
+① ミラーさんは IMCの しゃいんです。→ Mr. Miller is an IMC employee.
+② わたしは さくらだいがくの がくせいです。→ I am a Sakura University student.
+
+
+⑥ 〜さん (Name suffix)
+
+Structure: [Name] + さん
+Meaning: Added to show respect. Never use with your own name.
+① あの かたは ミラーさんです。→ That person is Mr. Miller.
+② やまださんは せんせいですか。→ Is Mr./Ms. Yamada a teacher?
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningわたしは マイク・ミラーです。I am Mike Miller.サントスさんは がくせいじゃ ありません。Mr. Santos is not a student.ミラーさんは かいしゃいんですか。Is Mr. Miller a company employee?あの ひとは だれですか。Who is that person?あの かたは ワットせんせいです。That person is Professor Watt.テレサさんは なんさいですか。How old is Teresa?…きゅうさいです。…She is nine years old.はじめまして。どうぞ よろしく。How do you do? Nice to meet you.わたしは アメリカから きました。I came from America.こちらは ミラーさんです。This is Mr. Miller.
+
+
+LESSON 2 ─ これは なんですか (What is this?)
+
+(I'll now pull the Lesson 2 pages for accuracy.)
+Continue10 AprViewed 11 files, ran a commandViewed 11 files, ran a commandNow I have all the content needed for Lessons 2 and 3. Here's the structured study material:
+
+LESSON 2 ─ これは なんですか (What is this?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationこれthis (near speaker)これは なんですか。What is this?それthat (near listener)それは じしょですか。Is that a dictionary?あれthat (far from both)あれは わたしの かばんです。That is my bag.この〜this ~この ほんは わたしのです。This book is mine.その〜that ~ (near you)その ノートは だれのですか。Whose notebook is that?あの〜that ~ (over there)あの かさは さとうさんのです。That umbrella is Ms. Sato's.ほんbookこれは にほんごの ほんです。This is a Japanese book.じしょdictionaryそれは じしょですか。Is that a dictionary?ざっしmagazineあれは くるまの ざっしです。That is a car magazine.しんぶんnewspaperこれは にほんの しんぶんです。This is a Japanese newspaper.ノートnotebookこのノートは わたしのです。This notebook is mine.てちょうpocket notebookそれは てちょうです。That is a pocket notebook.めいしbusiness cardこれは わたしの めいしです。This is my business card.カードcardこれは テレホンカードです。This is a telephone card.えんぴつpencilその えんぴつは わたしのです。That pencil is mine.ボールペンballpoint penこのボールペンは いくらですか。How much is this ballpoint pen?かぎkeyあれは なんの かぎですか。What key is that?とけいwatch / clockこのとけいは にまんえんです。This watch is 20,000 yen.かさumbrellaこのかさは あなたのですか。Is this umbrella yours?かばんbag / briefcaseあれは だれの かばんですか。Whose bag is that?テレビtelevisionこれは あたらしい テレビです。This is a new television.ラジオradioそれは ラジオです。That is a radio.カメラcameraこのカメラは たかいです。This camera is expensive.コンピューターcomputerこれは コンピューターの ほんです。This is a book about computers.つくえdeskあれは せんせいの つくえです。That is the teacher's desk.いすchairこのいすは わたしのです。This chair is mine.えいごEnglish (language)これは えいごの じしょです。This is an English dictionary.にほんごJapanese (language)これは にほんごの ほんです。This is a Japanese book.なんwhatこれは なんですか。What is this?ちがいますNo, it isn't. / Wrongちがいます。それは ノートです。That's wrong. It's a notebook.そうですかI see. / Is that so?そうですか。ありがとう。I see. Thank you.どうぞplease / here you areどうぞ。Here you are.どうも ありがとうthank you very muchどうも ありがとう ございます。Thank you very much.ほんの きもちですit's just a small tokenほんの きもちです。It's just a small token.
+
+2. GRAMMAR POINTS 📐
+① これ／それ／あれ (Demonstrative pronouns – things)
+
+Structure: これ／それ／あれ は N です
+Meaning: These stand alone as nouns referring to things. これ = near speaker, それ = near listener, あれ = far from both.
+① それは じしょですか。→ Is that a dictionary?
+② あれは わたしの かばんです。→ That is my bag.
+
+
+② この N／その N／あの N (Demonstrative adjectives)
+
+Structure: この／その／あの + Noun
+Meaning: These modify a noun directly. Same distance rules as これ／それ／あれ.
+① この ほんは わたしのです。→ This book is mine.
+② あの かたは どなたですか。→ Who is that person over there?
+
+
+③ そうです／そうじゃ ありません
+
+Structure: はい、そうです。／ いいえ、そうじゃ ありません。
+Meaning: Short yes/no answers to noun-predicate questions. ちがいます also means "no, it isn't."
+① それは テレホンカードですか。→ Is that a telephone card?
+…はい、そうです。→ Yes, it is.
+② いいえ、そうじゃ ありません。→ No, it isn't.
+
+
+④ S₁か、S₂か (Either/or question)
+
+Structure: [S₁] ですか、[S₂] ですか
+Meaning: Asks the listener to choose between two options. Answer with the chosen option only — do NOT use はい／いいえ.
+① これは「９」ですか、「７」ですか。→ Is this a "9" or a "7"?
+…「９」です。→ It's a "9."
+② これは ほんですか、ざっしですか。→ Is this a book or a magazine?
+
+
+⑤ N₁ の N₂ (Ownership / topic)
+
+Use 1: N₁ owns N₂ → これは わたしの ほんです。(This is my book.)
+Use 2: N₁ describes what N₂ is about → これは コンピューターの ほんです。(This is a book on computers.)
+① あれは だれの かばんですか。→ Whose bag is that?
+…さとうさんのです。→ It's Ms. Sato's.
+② この かばんは あなたのですか。→ Is this bag yours?
+
+
+⑥ そうですか (I see / Is that so?)
+
+Meaning: Used when receiving new information. Shows understanding or mild surprise.
+① いいえ、シュミットさんのです。そうですか。→ No, it's Mr. Schmidt's. I see.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningこれは なんですか。What is this?それは じしょですか。はい、そうです。Is that a dictionary? Yes, it is.いいえ、ちがいます。てちょうです。No, it isn't. It's a pocket notebook.あれは だれの かばんですか。Whose bag is that?…さとうさんのです。…It's Ms. Sato's.この かばんは あなたのですか。Is this bag yours?いいえ、わたしのじゃ ありません。No, it's not mine.これは コンピューターの ほんです。This is a book about computers.このとけいは いくらですか。How much is this watch?どうも ありがとう ございます。Thank you very much.
+
+
+LESSON 3 ─ ここは どこですか (Where is this place?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationここhere / this placeここは しょくどうです。This place is a dining hall.そこthere (near listener)そこは じむしょですか。Is that place an office?あそこover thereトイレは あそこです。The restroom is over there.どこwhereエレベーターは どこですか。Where is the elevator?こちらthis way (polite ここ)こちらは かいぎしつです。This way is the conference room.そちらthat way (polite そこ)うけつけは そちらです。The reception desk is that way.あちらthat way over thereエスカレーターは あちらです。The escalator is over there.どちらwhich way / where (polite)おくには どちらですか。Where are you from?きょうしつclassroomきょうしつは にかいです。The classroom is on the 2nd floor.しょくどうdining hall / canteenしょくどうは あそこです。The dining hall is over there.じむしょofficeやまださんは じむしょです。Mr. Yamada is in the office.かいぎしつconference roomかいぎしつは なんがいですか。What floor is the conference room?うけつけreception deskうけつけは こちらです。The reception desk is this way.ロビーlobbyロビーは いっかいです。The lobby is on the first floor.へやroomわたしの へやは さんかいです。My room is on the 3rd floor.トイレ／おてあらいtoilet / restroomトイレは どこですか。Where is the restroom?かいだんstaircaseかいだんは あそこです。The staircase is over there.エレベーターelevator / liftエレベーターは そちらです。The elevator is that way.エスカレーターescalatorエスカレーターは あちらです。The escalator is over there.かいしゃcompanyおかいしゃは どちらですか。What company do you work for?うちhouse / homeうちは とうきょうです。My home is in Tokyo.でんわtelephoneでんわは あそこです。The telephone is over there.くつshoesこのくつは イタリアのです。These shoes are Italian.ネクタイnecktieこのネクタイは いくらですか。How much is this necktie?ワインwineこのワインは フランスのです。This wine is French.うりばdepartment / counterワインの うりばは どこですか。Where is the wine department?ちかbasementちか いっかいです。It is the first basement floor.〜かい（〜がい）-th floorここは なんがいですか。What floor is this?なんがいwhat floorトイレは なんがいですか。What floor is the restroom?いくらhow muchこのとけいは いくらですか。How much is this watch?ひゃくhundredにひゃくえんです。It is 200 yen.せんthousandいっせんえんです。It is 1,000 yen.まんten thousandいちまんえんです。It is 10,000 yen.すみませんexcuse meすみません、トイレは どこですか。Excuse me, where is the restroom?〜を くださいplease give me ~これを ください。Please give me this.〜を みせて くださいplease show me ~それを みせて ください。Please show me that.
+
+2. GRAMMAR POINTS 📐
+① ここ／そこ／あそこ (Place demonstratives)
+
+Structure: ここ／そこ／あそこ は N です
+Meaning: Refer to places. ここ = here, そこ = there (near listener), あそこ = over there (far).
+① ここは しょくどうです。→ This place is a dining hall.
+② でんわは あそこです。→ The telephone is over there.
+
+
+② N₁ は N₂（place）です (Location sentence)
+
+Structure: [Thing/Person] は [Place] です
+Meaning: States where something or someone is.
+① おてあらいは あそこです。→ The restroom is over there.
+② やまださんは じむしょです。→ Mr. Yamada is in the office.
+
+
+③ どこ／どちら (Where / which direction)
+
+Meaning: どこ = where; どちら = polite "where" / which direction. Use どちら when asking what organization someone belongs to.
+① おてあらいは どこですか。→ Where is the restroom?
+…あそこです。→ It's over there.
+② おかいしゃは どちらですか。→ What company do you work for?
+
+
+④ N₁ の N₂ (Country/company of origin)
+
+Meaning: When N₁ is a country or company and N₂ is a product, it means N₂ is made in/by N₁.
+① これは どこの コンピューターですか。→ Where is this computer made?
+…にほんの コンピューターです。→ It's a Japanese computer.
+② このくつは イタリアのです。→ These shoes are Italian.
+
+
+⑤ こ／そ／あ／ど system (Summary)
+こ seriesそ seriesあ seriesど seriesthingこれそれあれどれ (L.8)thing + nounこの Nその Nあの Nどの Nplaceここそこあそこどこdirection (polite)こちらそちらあちらどちら
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningここは しょくどうです。This place is a dining hall.でんわは あそこです。The telephone is over there.トイレは どこですか。…あそこです。Where is the restroom? …Over there.やまださんは じむしょです。Mr. Yamada is in the office.エレベーターは そちらです。The elevator is that way.おくには どちらですか。…アメリカです。Where are you from? …America.このくつは どこのですか。…イタリアのです。Where are these shoes from? …They're Italian.このとけいは いくらですか。…いちまんはっせんろっぴゃくえんです。How much is this watch? …18,600 yen.すみません、ワインの うりばは どこですか。Excuse me, where is the wine department?じゃ、これを ください。Well then, I'll take this.
+
+📌 Lessons 1–3 complete! Type continue and I'll move on to Lessons 4–6 🎌continue10 AprViewed 16 files, ran 2 commandsViewed 16 files, ran 2 commandsI now have all the content needed for Lessons 4, 5, and 6. Here's the full structured study material:
+
+LESSON 4 ─ いま なんじですか (What time is it now?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationおきますget up / wake upまいあさ ろくじに おきます。I get up at six every morning.ねますsleep / go to bedじゅういちじに ねます。I go to bed at eleven.はたらきますworkくじから ごじまで はたらきます。I work from nine to five.やすみますrest / take a holidayにちようびは やすみます。I rest on Sundays.べんきょうしますstudyまいにち にほんごを べんきょうします。I study Japanese every day.おわりますfinish / endしごとは ごじに おわります。Work finishes at five.デパートdepartment storeデパートは くじから です。The department store opens from nine.ぎんこうbankぎんこうは さんじまでです。The bank is open until three.ゆうびんきょくpost officeゆうびんきょくは どこですか。Where is the post office?としょかんlibraryとしょかんは なんじから ですか。From what time does the library open?いまnowいま なんじですか。What time is it now?〜じ— o'clockいま しちじです。It is seven o'clock now.〜ふん（〜ぷん）— minuteじゅっぷんです。It is ten minutes.はんhalfくじはんです。It is nine thirty.なんじwhat timeいま なんじですか。What time is it now?ごぜんa.m. / morningごぜん くじです。It is nine a.m.ごごp.m. / afternoonごご さんじです。It is three p.m.あさmorningあさ ごはんを たべます。I eat breakfast in the morning.ひるdaytime / noonひる じゅうにじに たべます。I eat at noon.ばん（よる）night / eveningまいばん じゅういちじに ねます。I go to bed at eleven every night.おとといthe day before yesterdayおとといは やすみでした。The day before yesterday was a holiday.きのうyesterdayきのう べんきょうしました。I studied yesterday.きょうtodayきょうは もくようびです。Today is Thursday.あしたtomorrowあした しごとが あります。I have work tomorrow.あさってthe day after tomorrowあさって きます。I will come the day after tomorrow.けさthis morningけさ ろくじに おきました。I got up at six this morning.こんばんtonight / this eveningこんばん なにを しますか。What will you do tonight?やすみholiday / restどようびは やすみです。Saturday is a holiday.ひるやすみlunchtimeひるやすみは じゅうにじから です。Lunchtime starts from twelve.まいあさevery morningまいあさ ろくじに おきます。I get up at six every morning.まいばんevery nightまいばん ビールを のみます。I drink beer every night.まいにちevery dayまいにち べんきょうします。I study every day.げつようびMondayげつようびは ぎんこうが やすみです。The bank is closed on Monday.かようびTuesdayかようびに いきます。I will go on Tuesday.すいようびWednesdayすいようびに きます。I will come on Wednesday.もくようびThursdayもくようびは なんじですか。What time on Thursday?きんようびFridayきんようびに おわります。It finishes on Friday.どようびSaturdayどようびと にちようびは やすみです。Saturday and Sunday are holidays.にちようびSundayにちようびに でかけます。I will go out on Sunday.なんようびwhat day of the weekきょうは なんようびですか。What day of the week is today?〜からfrom ~くじから はたらきます。I work from nine.〜までuntil ~ / up to ~ごじまで はたらきます。I work until five.〜と〜~ and ~ (nouns)どようびと にちようびは やすみです。Saturday and Sunday are days off.
+
+2. GRAMMAR POINTS 📐
+① いま〜じ〜ふんです (Telling time)
+
+Structure: いま [hour]じ [minute]ふんです
+Meaning: States the current time. なんじ = what time; なんふん = what minute.
+① いま なんじですか。…しちじじゅっぷんです。→ What time? …7:10.
+② ごぜん よじです。→ It is 4 a.m.
+
+
+② V ます／V ません／V ました／V ませんでした (Verb conjugation)
+
+Structure: verb stem + ます (non-past), ません (negative), ました (past), ませんでした (past negative)
+Meaning: These four forms cover all basic tenses for polite speech.
+
+non-pastpastaffirmativeおきますおきましたnegativeおきませんおきませんでした
+
+① まいあさ ろくじに おきます。→ I get up at six every morning.
+② きのう べんきょうしませんでした。→ I didn't study yesterday.
+
+
+③ N(time) に V (Time particle に)
+
+Structure: [time noun] に [verb]
+Meaning: に marks the specific time of an action. Used with clock times and days. NOT used with words like きのう、まいにち、etc.
+① ろくじに おきます。→ I get up at six.
+② にちようびに やすみます。→ I rest on Sundays.
+
+
+④ N₁ から N₂ まで (From ~ to ~)
+
+Structure: [start] から [end] まで
+Meaning: Shows a range of time or place — from start to finish.
+① くじから ごじまで はたらきます。→ I work from nine to five.
+② ぎんこうは くじから さんじまでです。→ The bank is open from nine to three.
+
+
+⑤ N₁ と N₂ (and — connecting nouns)
+
+Structure: [Noun 1] と [Noun 2]
+Meaning: Connects two nouns (like "and"). Used only between nouns, not sentences.
+① どようびと にちようびは やすみです。→ Saturday and Sunday are holidays.
+
+
+⑥ S ね (Sentence-ending particle ね)
+
+Meaning: Seeks or confirms agreement from the listener; also expresses sympathy.
+① まいにち じゅうじごろまで べんきょうします。…たいへんですね。→ That must be hard.
+② でんわばんごうは 871の 6813ですね。→ The number is 871-6813, right?
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningいま なんじですか。…しちじじゅっぷんです。What time is it now? …It is 7:10.くじから ごじまで はたらきます。I work from nine to five.まいあさ ろくじに おきます。I get up at six every morning.きのう べんきょうしましたか。…はい、べんきょうしました。Did you study yesterday? …Yes, I did.ぎんこうは なんじから なんじまでですか。What hours is the bank open?どようびも はたらきますか。…いいえ、はたらきません。Do you work on Saturdays? …No, I don't.やすみは なんようびですか。What day is your day off?ぎんこうの きゅうじつは なんようびですか。What day is the bank closed?
+
+
+LESSON 5 ─ どこへ いきますか (Where are you going?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationいきますgoあした とうきょうへ いきます。I will go to Tokyo tomorrow.きますcomeにほんへ きました。I came to Japan.かえりますgo home / returnごじに うちへ かえります。I return home at five.がっこうschoolがっこうへ いきます。I go to school.スーパーsupermarketスーパーで かいます。I buy it at the supermarket.えきstationえきは どこですか。Where is the station?ひこうきairplaneひこうきで いきます。I will go by airplane.ふねshipふねで きました。I came by ship.でんしゃelectric trainでんしゃで かえります。I go home by train.ちかてつsubway / undergroundちかてつで いきます。I go by subway.しんかんせんShinkansen / bullet trainしんかんせんで いきました。I went by Shinkansen.バスbusバスで きます。I come by bus.タクシーtaxiタクシーで かえりました。I went home by taxi.じてんしゃbicycleじてんしゃで いきます。I go by bicycle.あるいてon footえきから あるいて かえります。I walk home from the station.ともだちfriendともだちと いきます。I go with a friend.かれhe / boyfriendかれは がくせいです。He is a student.かのじょshe / girlfriendかのじょと えいがを みます。I watch a movie with her.かぞくfamilyかぞくと にほんへ きました。I came to Japan with my family.ひとりでalone / by oneselfひとりで いきます。I go alone.せんしゅうlast weekせんしゅう どこへ いきましたか。Where did you go last week?こんしゅうthis weekこんしゅう いそがしいです。I'm busy this week.らいしゅうnext weekらいしゅう きます。I will come next week.いつwhenいつ にほんへ きましたか。When did you come to Japan?たんじょうびbirthdayたんじょうびは いつですか。When is your birthday?ついたち1st of the monthたんじょうびは しがつ ついたちです。My birthday is April 1st.〜がつ-th monthたんじょうびは なんがつですか。What month is your birthday?なんにちwhat day of the monthきょうは なんにちですか。What day of the month is today?どういたしましてyou're welcomeどういたしまして。You're welcome.
+
+2. GRAMMAR POINTS 📐
+① N(place) へ いきます／きます／かえります
+
+Structure: [place] へ [movement verb]
+Meaning: Particle へ (read え) shows direction of movement toward a place.
+① きょうとへ いきます。→ I will go to Kyoto.
+② にほんへ きました。→ I came to Japan.
+
+
+② どこ[へ]も いきません／いきませんでした (Nowhere / nothing)
+
+Structure: [interrogative] も + negative verb
+Meaning: Interrogative + も + negative = total negation (nowhere, nothing, nobody).
+① どこへも いきませんでした。→ I didn't go anywhere.
+② なにも たべません。→ I don't eat anything.
+
+
+③ N(vehicle) で いきます (Means of transport)
+
+Structure: [vehicle] で [movement verb]
+Meaning: で marks the means of transport. あるいて (on foot) does NOT use で.
+① でんしゃで いきます。→ I'll go by train.
+② えきから あるいて かえりました。→ I walked home from the station.
+
+
+④ N(person) と V (With someone)
+
+Structure: [person] と [verb]
+Meaning: と marks who accompanies the action. Doing it alone → ひとりで (no と).
+① かぞくと にほんへ きました。→ I came to Japan with my family.
+② ひとりで とうきょうへ いきます。→ I'll go to Tokyo alone.
+
+
+⑤ いつ (When — asking about time)
+
+Meaning: いつ asks "when" and does NOT take the particle に.
+① いつ にほんへ きましたか。…さんがつ にじゅうごにちに きました。→ When did you come to Japan? …I came on March 25th.
+② いつ ひろしまへ いきますか。…らいしゅう いきます。→ When will you go? …Next week.
+
+
+⑥ S よ (Sentence-ending particle よ)
+
+Meaning: よ emphasizes information the listener doesn't know; gives assertion or correction.
+① いいえ、いきません。つぎの ふつうですよ。→ No, it doesn't. The next local train does.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningあした どこへ いきますか。…ならへ いきます。Where will you go tomorrow? …I'll go to Nara.せんしゅうの にちようびは どこへ いきましたか。Where did you go last Sunday?…どこへも いきませんでした。…I didn't go anywhere.とうきょうまで どうやって いきますか。How will you go to Tokyo?…しんかんせんで いきます。…I'll go by Shinkansen.だれと いきますか。…やまださんと いきます。Who will you go with? …With Mr. Yamada.いつ にほんへ きましたか。…さんがつ にじゅうごにちに きました。When did you come to Japan? …I came on March 25th.たんじょうびは いつですか。…ろくがつ じゅうさんにちです。When is your birthday? …June 13th.
+
+
+LESSON 6 ─ まいにち なにを しますか (What do you do every day?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationたべますeatまいあさ パンを たべます。I eat bread every morning.のみますdrinkみずを のみます。I drink water.すいます（たばこを）smoke (a cigarette)たばこを すいますか。Do you smoke?みますsee / look at / watchえいがを みます。I watch a movie.ききますhear / listenおんがくを ききます。I listen to music.よみますreadしんぶんを よみます。I read the newspaper.かきますwrite / drawてがみを かきます。I write a letter.かいますbuyスーパーで やさいを かいます。I buy vegetables at the supermarket.とります（しゃしんを）take (a photo)しゃしんを とります。I take a photo.しますdoサッカーを します。I play soccer.あいます（ともだちに）meet (a friend)ともだちに あいます。I meet a friend.ごはんa meal / cooked riceごはんを たべます。I eat a meal.あさごはんbreakfastあさごはんを たべません。I don't eat breakfast.ひるごはんlunchひるごはんは どこで たべますか。Where do you eat lunch?ばんごはんsupper / dinnerばんごはんを いっしょに たべませんか。Won't you have dinner with me?パンbreadあさ パンを たべます。I eat bread in the morning.たまごeggたまごを たべます。I eat an egg.にくmeatにくを たべません。I don't eat meat.さかなfishさかなを たべます。I eat fish.やさいvegetableやさいを かいます。I buy vegetables.くだものfruitくだものを たべます。I eat fruit.みずwaterみずを のみます。I drink water.おちゃtea / green teaおちゃを のみます。I drink green tea.こうちゃblack teaこうちゃを のみます。I drink black tea.ぎゅうにゅう（ミルク）milkミルクを のみます。I drink milk.ジュースjuiceジュースを のみます。I drink juice.ビールbeerビールを のみませんか。Won't you have some beer?えいがmovieえいがを みます。I watch a movie.てがみletterてがみを かきます。I write a letter.しゃしんphotographしゃしんを とります。I take a photograph.しゅくだいhomeworkしゅくだいを します。I do homework.テニスtennisテニスを します。I play tennis.サッカーsoccer / footballサッカーを します。I play soccer.いっしょにtogetherいっしょに いきませんか。Won't you go together?ちょっとa little bit / a momentちょっと やすみましょう。Let's rest for a moment.いつもalways / usuallyいつも あさごはんを たべます。I always eat breakfast.ときどきsometimesときどき えいがを みます。I sometimes watch movies.それからafter that / and thenそれから えいがを みました。After that, I watched a movie.わかりましたI understand / I seeわかりました。I understand.
+
+2. GRAMMAR POINTS 📐
+① N を V (Object particle を)
+
+Structure: [object] を [transitive verb]
+Meaning: を marks the direct object of a transitive verb.
+① ジュースを のみます。→ I drink juice.
+② えきで しんぶんを かいます。→ I buy a newspaper at the station.
+
+
+② N を します (Do/play ~ using します)
+
+Structure: [noun] を します
+Meaning: します is used with nouns meaning sports, games, activities, and events.
+① サッカーを します。→ I play soccer.
+② しゅくだいを します。→ I do homework.
+
+
+③ なにを しますか (What will you do?)
+
+Structure: [time] なにを しますか
+Meaning: Asks what activity someone does or did. なに is used before を.
+① げつようびに なにを しますか。→ What will you do on Monday?
+② きのう なにを しましたか。…サッカーを しました。→ What did you do yesterday? …I played football.
+
+
+④ N(place) で V (Location of action)
+
+Structure: [place] で [action verb]
+Meaning: で marks where an action takes place (different from は/に for existence).
+① えきで しんぶんを かいます。→ I buy a newspaper at the station.
+② レストランで ひるごはんを たべます。→ I eat lunch at a restaurant.
+
+
+⑤ V ませんか (Invitation: Won't you ~?)
+
+Structure: verb stem + ませんか
+Meaning: Politely invites someone to do something together. More considerate than V ましょう.
+① いっしょに きょうとへ いきませんか。…ええ、いいですね。→ Won't you come to Kyoto with us? …That sounds nice.
+② ビールを のみませんか。→ Won't you have some beer?
+
+
+⑥ V ましょう (Let's ~)
+
+Structure: verb stem + ましょう
+Meaning: Proposes doing something together; also responds positively to invitations.
+① ちょっと やすみましょう。→ Let's take a rest.
+② いっしょに ひるごはんを たべましょう。→ Let's eat lunch together.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningたばこを すいますか。…いいえ、すいません。Do you smoke? …No, I don't.まいあさ なにを たべますか。…たまごと パンを たべます。What do you eat every morning? …I have egg and toast.けさ なにを たべましたか。…なにも たべませんでした。What did you eat this morning? …I didn't eat anything.せんしゅうの どようびに なにを しましたか。What did you do last Saturday?…にほんごを べんきょうしました。それから えいがを みました。…I studied Japanese. Then I watched a movie.そのかばんは どこで かいましたか。…メキシコで かいました。Where did you buy that bag? …I bought it in Mexico.いっしょに ビールを のみませんか。…ええ、のみましょう。Won't you have a beer with me? …Yes, let's drink.いっしょに いきませんか。…ええ、いいですね。Won't you come with us? …That sounds nice.
+
+📌 Lessons 4–6 complete! Type continue for Lessons 7–9 🎌continue10 AprViewed 15 files, ran a commandViewed 15 files, ran a commandI now have all the content for Lessons 7, 8, and 9. Here's the full structured study material:
+
+LESSON 7 ─ にほんごで なんと いいますか (How do you say it in Japanese?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationきりますcut / sliceはさみで かみを きります。I cut paper with scissors.おくりますsendにもつを おくります。I send a parcel.あげますgiveともだちに プレゼントを あげます。I give a present to a friend.もらいますreceiveははに はなを もらいました。I received flowers from my mother.かしますlendともだちに ほんを かします。I lend a book to a friend.かりますborrowともだちに CDを かりました。I borrowed a CD from a friend.おしえますteachえいごを おしえます。I teach English.ならいますlearnピアノを ならいます。I learn piano.かけます（でんわを）make (a telephone call)かいしゃに でんわを かけます。I call my company.てhand / armてで たべます。I eat with my hands.はしchopsticksはしで たべます。I eat with chopsticks.スプーンspoonスプーンで たべます。I eat with a spoon.ナイフknifeナイフで きります。I cut with a knife.フォークforkフォークで たべます。I eat with a fork.はさみscissorsはさみで きります。I cut with scissors.ファクスfaxファクスを おくります。I send a fax.パソコンpersonal computerパソコンで レポートを かきます。I write a report on a PC.けしゴムeraserけしゴムを かします。I lend an eraser.かみpaperかみを きります。I cut paper.はなflowerはなを あげます。I give flowers.シャツshirtシャツを もらいました。I received a shirt.プレゼントpresent / giftたんじょうびに プレゼントを あげます。I give a present on the birthday.おかねmoneyぎんこうから おかねを かりました。I borrowed money from the bank.きっぷticketしんかんせんの きっぷを かいました。I bought a Shinkansen ticket.クリスマスChristmasクリスマスに プレゼントを あげます。I give presents at Christmas.ちち(my) fatherちちは かいしゃいんです。My father is a company employee.はは(my) motherははは せんせいです。My mother is a teacher.おとうさん(someone else's) fatherおとうさんは おげんきですか。Is your father well?おかあさん(someone else's) motherおかあさんに あいます。I meet your/his/her mother.もうalreadyもう たべました。I have already eaten.まだnot yetまだ たべていません。I haven't eaten yet.ごめんくださいexcuse me / anyone home?ごめんください。Excuse me, anyone home?いらっしゃいwelcome / how nice of you to comeいらっしゃい。どうぞ おあがりください。Welcome. Please come in.〜は いかがですかwould you like ~?おちゃは いかがですか。Would you like some tea?いただきますthank you (before eating)いただきます。Thank you for the food.おみやげsouvenir / presentおみやげを もらいました。I received a souvenir.
+
+2. GRAMMAR POINTS 📐
+① N(tool/means) で V (Means/method particle で)
+
+Structure: [tool/means] で [verb]
+Meaning: で marks the tool or means used to do something (instrument, language, method).
+① はしで たべます。→ I eat with chopsticks.
+② にほんごで レポートを かきます。→ I write a report in Japanese.
+
+
+② 「word」は〜ごで なんですか (How do you say ~ in ~?)
+
+Structure: 「word/sentence」は〜ごで なんですか
+Meaning: Used to ask how to say a word/sentence in another language.
+① 「ありがとう」は えいごで なんですか。→ What is "ありがとう" in English?
+…「Thank you」です。→ It's "Thank you."
+② 「Thank you」は にほんごで なんですか。→ What is "Thank you" in Japanese?
+
+
+③ N(person) に あげます／かします／おしえます (Giving/lending to someone)
+
+Structure: [person] に [object] を [verb]
+Meaning: に marks the recipient. Used with あげます, かします, おしえます, etc.
+① やまださんは きむらさんに はなを あげました。→ Mr. Yamada gave flowers to Ms. Kimura.
+② たろうくんに えいごを おしえます。→ I teach Taro English.
+
+
+④ N(person) に もらいます／かります／ならいます (Receiving from someone)
+
+Structure: [person] に/から [object] を [verb]
+Meaning: に marks who you receive FROM. から can also be used (and must be used for organizations).
+① カリナさんに CDを かりました。→ I borrowed a CD from Ms. Karina.
+② ぎんこうから おかねを かりました。→ I borrowed money from the bank.
+
+
+⑤ もう V ました (Already done)
+
+Structure: もう + V ました  /  Question answer: いいえ、まだです
+Meaning: もう with past tense = "already." Answer to もう〜ましたか: はい、もう〜ました or いいえ、まだです.
+① もう にもつを おくりましたか。→ Have you sent the parcel yet?
+…はい、もう おくりました。→ Yes, I already sent it.
+…いいえ、まだです。→ No, not yet.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningワープロで てがみを かきます。I write letters with a word processor.きむらさんに はなを あげます。I will give flowers to Ms. Kimura.カリナさんに チョコレートを もらいました。I received chocolates from Ms. Karina.「さようなら」は えいごで なんですか。What is "さようなら" in English?もう しんかんせんの きっぷを かいましたか。…はい、もう かいました。Have you bought your Shinkansen ticket? …Yes, I have.ひるごはんは もう たべましたか。…いいえ、まだです。Have you had lunch? …No, not yet.おちゃは いかがですか。…いただきます。Would you like some tea? …Thank you, I'll have some.
+
+
+LESSON 8 ─ この まちは どんな まちですか (What kind of town is this?)
+
+1. VOCABULARY 🃏
+な-adjectives (before a noun: な + N)
+KanaMeaningExample SentenceTranslationハンサム[な]handsomeかれは ハンサムな ひとです。He is a handsome person.きれい[な]beautiful / cleanきれいな まちです。It is a beautiful town.しずか[な]quietここは しずかな ところです。This is a quiet place.にぎやか[な]livelyとうきょうは にぎやかです。Tokyo is lively.ゆうめい[な]famousこれは ゆうめいな えいがです。This is a famous movie.しんせつ[な]kindせんせいは しんせつです。The teacher is kind.げんき[な]healthy / cheerfulまいにち げんきです。I am cheerful every day.ひま[な]free (time)きょうは ひまです。I am free today.べんり[な]convenientえきの ちかくは べんりです。Near the station is convenient.すてき[な]fine / nice / wonderfulすてきな シャツですね。What a nice shirt!
+い-adjectives (end in い; negative: change い → くない)
+KanaMeaningExample SentenceTranslationおおきいbig / largeおおきい まちです。It is a big city.ちいさいsmall / littleちいさい いぬです。It is a small dog.あたらしいnewあたらしい くるまです。It is a new car.ふるいold (not age)ふるい まちです。It is an old town.いい（よい）goodいい てんきです。It is good weather.わるいbadてんきが わるいです。The weather is bad.あついhotきょうは あついです。It is hot today.さむいcold (temperature)ふゆは さむいです。Winter is cold.つめたいcold (touch)みずが つめたいです。The water is cold.むずかしいdifficultにほんごは むずかしいです。Japanese is difficult.やさしいeasyこのほんは やさしいです。This book is easy.たかいexpensive / tallこのとけいは たかいです。This watch is expensive.やすいinexpensiveこのみせは やすいです。This store is cheap.おもしろいinterestingおもしろい えいがです。It is an interesting movie.おいしいdelicious / tastyこのりょうりは おいしいです。This dish is delicious.いそがしいbusyまいにち いそがしいです。I am busy every day.たのしいenjoyableりょこうは たのしいです。Travel is enjoyable.しろいwhiteしろい くるまです。It is a white car.くろいblackくろい かばんです。It is a black bag.あかいredあかい はなです。It is a red flower.あおいblueあおい かさです。It is a blue umbrella.まちtown / cityいい まちです。It is a nice town.どうhowにほんの せいかつは どうですか。How is life in Japan?どんな〜what kind of ~どんな まちですか。What kind of town is it?どれwhich one (3+)ミラーさんの かさは どれですか。Which is Mr. Miller's umbrella?とてもveryとても おいしいです。It is very delicious.あまりnot very (+ negative)あまり むずかしくないです。It is not very difficult.そしてand (connects sentences)きれいです。そして やすいです。It is beautiful and cheap.〜が、〜~, but ~おいしいですが、たかいです。It is delicious, but expensive.
+
+2. GRAMMAR POINTS 📐
+① N は な-adj[な] です／N は い-adj（〜い）です
+
+Meaning: Adjective sentences. な-adjectives drop [な] before です. い-adjectives keep い before です.
+① ワットせんせいは しんせつです。→ Mr. Watt is kind.
+② ふじさんは たかいです。→ Mt. Fuji is high.
+
+
+② Negative adjectives
+
+な-adj negative: な-adj じゃ ありません
+い-adj negative: change い → くない → くないです (いい → よくない)
+① あそこは しずかじゃ ありません。→ It's not quiet there.
+② このほんは おもしろくないです。→ This book is not interesting.
+
+
+③ な-adj な N／い-adj（〜い）N (Adjective modifying a noun)
+
+Meaning: Adjectives placed before a noun. な-adj needs な; い-adj attaches directly.
+① ワットせんせいは しんせつな せんせいです。→ Mr. Watt is a kind teacher.
+② ふじさんは たかい やまです。→ Mt. Fuji is a high mountain.
+
+
+④ とても／あまり (Degree adverbs)
+
+とても = "very" (affirmative); あまり = "not very/much" (always with negative)
+① ペキンは とても さむいです。→ Beijing is very cold.
+② シャンハイは あまり さむくないです。→ Shanghai is not very cold.
+
+
+⑤ N は どうですか (How is ~? — asking impressions)
+
+Meaning: Asks for an opinion or impression about something experienced.
+① にほんの せいかつは どうですか。…たのしいです。→ How is life in Japan? …It's enjoyable.
+
+
+⑥ N₁ は どんな N₂ ですか (What kind of ~?)
+
+Meaning: Asks for a description. どんな is always followed by a noun.
+① ならは どんな まちですか。…ふるい まちです。→ What kind of town is Nara? …It's an old town.
+
+
+⑦ S₁が、S₂ (but — contrasting sentences)
+
+Meaning: が connects two sentences with a contrasting relationship.
+① にほんの たべものは おいしいですが、たかいです。→ Japanese food is good, but expensive.
+
+
+⑧ どれ (Which one — 3 or more)
+
+Meaning: Asks to choose one from three or more options shown or named.
+① ミラーさんの かさは どれですか。…あの あおい かさです。→ Which is Mr. Miller's umbrella? …That blue one.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningならは どんな まちですか。…ふるい まちです。What kind of town is Nara? …It's an old town.ペキンは さむいですか。…はい、とても さむいです。Is Beijing cold? …Yes, very cold.このほんは おもしろくないです。This book is not interesting.あそこは しずかじゃ ありません。It's not quiet there.にほんの せいかつは どうですか。…たのしいです。How is life in Japan? …It's enjoyable.にほんの たべものは おいしいですが、たかいです。Japanese food is delicious, but expensive.ミラーさんの かさは どれですか。…あの あおい かさです。Which is Mr. Miller's umbrella? …That blue one.
+
+
+LESSON 9 ─ かぞくの たんじょうびに なにを あげますか (What will you give for your family's birthday?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationわかりますunderstandにほんごが すこし わかります。I understand Japanese a little.ありますhave / exist (things)じかんが ありません。I don't have time.すき[な]likeさかながが すきです。I like fish.きらい[な]dislikeたばこが きらいです。I dislike tobacco.じょうず[な]good atえを かくのが じょうずです。She is good at drawing.へた[な]poor atうたが へたです。I am poor at singing.りょうりdish / cookingイタリアりょうりが すきです。I like Italian cuisine.のみものdrinksのみものは なにが すきですか。What drink do you like?スポーツsportスポーツが すきですか。Do you like sports?やきゅうbaseballやきゅうを します。I play baseball.ダンスdanceダンスが じょうずです。She is good at dancing.おんがくmusicおんがくが すきです。I like music.うたsongうたが すきです。I like songs.クラシックclassical musicクラシックが すきです。I like classical music.ジャズjazzジャズが すきですか。Do you like jazz?コンサートconcertコンサートに いきます。I go to a concert.カラオケkaraokeカラオケが すきです。I like karaoke.えpicture / drawingえを かきます。I draw a picture.じletter / characterかんじが わかりますか。Do you understand kanji?ひらがなhiragana scriptひらがなが わかります。I understand hiragana.かたかなkatakana scriptかたかなが すこし わかります。I understand katakana a little.じかんtimeじかんが ありません。I don't have time.ようじsomething to do / errandようじが あります。I have something to do.やくそくappointment / promiseやくそくが あります。I have an appointment.ごしゅじん(someone else's) husbandごしゅじんは おげんきですか。Is your husband well?おっと／しゅじん(my) husbandしゅじんは いそがしいです。My husband is busy.おくさん(someone else's) wifeおくさんは りょうりが じょうずです。Your wife is good at cooking.つま／かない(my) wifeかないは にほんごが すきです。My wife likes Japanese.こどもchildこどもの たんじょうびです。It is my child's birthday.よくwell / much / oftenよく わかります。I understand well.だいたいmostly / roughlyだいたい わかります。I mostly understand.たくさんmany / muchおかねが たくさん あります。I have a lot of money.すこしa little / a fewすこし わかります。I understand a little.ぜんぜんnot at all (+ negative)ぜんぜん わかりません。I don't understand at all.はやくearly / quickly / fastはやく かえります。I go home early.〜からbecause ~じかんが ありませんから。Because I don't have time.どうしてwhyどうして かえりますか。Why are you going home?ざんねんですねthat's a pity / I'm sorryざんねんですね。That's a pity.もしもしhello (phone)もしもし、ミラーですが。Hello, this is Miller.〜は ちょっと……~ is a bit difficult (decline)きんようびは ちょっと……。Friday is a bit difficult.
+
+2. GRAMMAR POINTS 📐
+① N が あります／わかります (が with あります/わかります)
+
+Meaning: Objects of あります (have) and わかります (understand) take が not を.
+① わたしは くるまが あります。→ I have a car.
+② わたしは にほんごが わかります。→ I understand Japanese.
+
+
+② N が すきです／きらいです／じょうずです／へたです
+
+Meaning: These な-adjectives also take が for their objects (not を).
+① わたしは イタリアりょうりが すきです。→ I like Italian food.
+② どんな スポーツが すきですか。…サッカーが すきです。→ What sports do you like? …I like football.
+
+
+③ Adverbs of degree with verbs
+AffirmativeNegativeよく わかりますあまり わかりませんだいたい わかりますぜんぜん わかりませんすこし わかりますたくさん ありますあまり ありません / ぜんぜん ありません
+
+① えいごが よく わかります。→ I understand English very well.
+② おかねが ぜんぜん ありません。→ I have no money at all.
+
+
+④ S₁ から、S₂ (Because ~ / So ~)
+
+Structure: [Reason] から、[Result]
+Meaning: から connects reason to result. Can also come after the result.
+① じかんが ありませんから、しんぶんを よみません。→ Because I don't have time, I don't read newspapers.
+② どうして はやく かえりましたか。…こどもの たんじょうびですから。→ Why did you go home early? …Because it's my child's birthday.
+
+
+⑤ どうして (Why — asking reasons)
+
+Meaning: Asks for a reason. The answer always ends with から.
+① どうして まいにち はやく かえりますか。→ Why do you go home early every day?
+…じかんが ありませんから。→ Because I don't have time.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningおさけが すきですか。…いいえ、すきじゃ ありません。Do you like alcohol? …No, I don't.どんな スポーツが すきですか。…サッカーが すきです。What sports do you like? …I like soccer.カリナさんは えを かくのが じょうずですか。…ええ、とても じょうずです。Is Ms. Karina good at drawing? …Yes, very.インドネシアごが わかりますか。…いいえ、ぜんぜん わかりません。Do you understand Indonesian? …No, not at all.こまかい おかねが ありますか。…いいえ、ありません。Do you have any small change? …No, I don't.まいあさ しんぶんを よみますか。…いいえ、じかんが ありませんから。Do you read a newspaper? …No, because I have no time.どうして きのう はやく かえりましたか。…ようじが ありましたから。Why did you go home early yesterday? …Because I had something to do.きんようびは ちょっと……。また こんど おねがいします。Friday is a bit difficult. Please invite me another time.
+
+📌 Lessons 7–9 complete! Type continue for Lessons 10–12 🎌continue10 AprViewed 15 files, ran a commandViewed 15 files, ran a commandI now have all the content for Lessons 10, 11, and 12. Here is the full structured study material:
+
+LESSON 10 ─ でんわの ちかくに なにが ありますか (What is near the telephone?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationいますexist / be (animate)にわに ねこが います。There is a cat in the garden.ありますexist / be (inanimate)つくえの うえに ほんが あります。There is a book on the desk.いろいろ[な]variousいろいろな ひとが います。There are various people.おとこのひとmanあそこに おとこのひとが います。There is a man over there.おんなのひとwomanあの おんなのひとは だれですか。Who is that woman?おとこのこboyおとこのこが ふたり います。There are two boys.おんなのこgirlおんなのこが います。There is a girl.いぬdogそとに いぬが います。There is a dog outside.ねこcatねこが いません。There is no cat.きtree / woodこうえんに きが あります。There are trees in the park.フィルムfilmかばんの なかに フィルムが あります。There is film in my bag.でんちbatteryでんちが ありません。There are no batteries.はこboxはこの なかに なにが ありますか。What is in the box?れいぞうこrefrigeratorれいぞうこの なかに みずが あります。There is water in the refrigerator.テーブルtableテーブルの うえに あります。It is on the table.ベッドbedベッドの したに あります。It is under the bed.たなshelfたなの うえに あります。It is on the shelf.ドアdoorドアの まえに います。He is in front of the door.まどwindowまどの ちかくに います。She is near the window.ポストmailbox / postboxポストは どこですか。Where is the mailbox?ビルbuildingあの ビルの なかです。It is in that building.こうえんparkこうえんに いぬが います。There is a dog in the park.きっさてんcoffee shopえきの ちかくに きっさてんが あります。There is a coffee shop near the station.ほんやbookstoreほんやは ぎんこうの となりです。The bookstore is next to the bank.うえon / aboveつくえの うえon the deskしたunder / belowいすの したunder the chairまえfront / beforeビルの まえin front of the buildingうしろback / behindえきの うしろbehind the stationみぎright sideみぎに あります。It is on the right.ひだりleft sideひだりに います。He is on the left.なかin / insideはこの なかinside the boxそとoutsideそとに います。He is outside.となりnext / next doorゆうびんきょくの となりnext to the post officeちかくnear / vicinityえきの ちかくnear the stationあいだbetweenぎんこうと ほんやの あいだbetween the bank and the bookstore〜や〜[など]~, ~ and so onてがみや しゃしんなどが あります。There are letters, photos and so on.いちばん〜the most ~いちばん うえthe top / the highest
+
+2. GRAMMAR POINTS 📐
+① N が あります／います (Existence sentences)
+
+あります = inanimate things, plants, places
+います = animate beings (people, animals)
+① コンピューターが あります。→ There is a computer.
+② おとこのひとが います。→ There is a man.
+
+
+② N₁(place) に N₂ が あります／います
+
+Structure: [place] に [thing/person] が あります／います
+Meaning: States what exists at a specific location.
+① わたしの へやに つくえが あります。→ There is a desk in my room.
+② じむしょに ミラーさんが います。→ Mr. Miller is in the office.
+
+
+③ N₁ は N₂(place) に あります／います
+
+Structure: [thing/person] は [place] に あります／います
+Meaning: States where a known thing or person is.
+① ミラーさんは じむしょに います。→ Mr. Miller is in the office.
+② ゆうびんきょくは ぎんこうの となりに あります。→ The post office is next to the bank.
+
+
+④ N₁(thing) の N₂(position) (Relative position)
+
+Meaning: Position words (うえ、した、まえ etc.) come after の to describe where something is relative to something else.
+① つくえの うえに しゃしんが あります。→ There is a photo on the desk.
+② えきの ちかくで ともだちに あいました。→ I met a friend near the station.
+
+
+⑤ N₁ や N₂[など] (~ and ~ and so on)
+
+Meaning: や connects nouns like と (and) but implies the list is not exhaustive. など adds "and so on."
+① はこの なかに てがみや しゃしんが あります。→ There are letters, photos, etc. in the box.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningさとうさんは あそこに います。Ms. Sato is over there.つくえの うえに しゃしんが あります。There is a photo on the desk.にわに だれが いますか。…だれも いません。ねこが います。Who is in the garden? …Nobody. There is a cat.はこの なかに なにが ありますか。…てがみや しゃしんなどが あります。What is in the box? …Letters, photos and so on.ミラーさんは どこに いますか。…かいぎしつに います。Where is Mr. Miller? …He's in the meeting room.ゆうびんきょくは どこですか。…えきの ちかくです。ぎんこうの まえです。Where is the post office? …Near the station. In front of the bank.
+
+
+LESSON 11 ─ りんごを みっつ ください (Please give me three apples)
+
+1. VOCABULARY 🃏
+Japanese counter words (general things — ひとつ〜とお)
+KanaMeaningひとつoneふたつtwoみっつthreeよっつfourいつつfiveむっつsixななつsevenやっつeightここのつnineとおtenいくつhow many
+Other vocabulary
+KanaMeaningExample SentenceTranslationかかりますtake (time/money)どのくらい かかりますか。How long does it take?やすみます（かいしゃを）take a day off (from work)きょう かいしゃを やすみます。I am taking the day off today.ひとりone personひとりで いきます。I go alone.ふたりtwo peopleふたりで いきます。We go together (two people).〜にん— people (3+)さんにん います。There are three people.〜だいcounter (machines/cars)くるまが にだい あります。There are two cars.〜まいcounter (flat things)きってを ごまい ください。Please give me five stamps.〜かい— timesいっかい いきました。I went once.りんごappleりんごを みっつ かいました。I bought three apples.みかんmandarin orangeみかんを ふたつ ください。Please give me two mandarin oranges.サンドイッチsandwichサンドイッチを ひとつ ください。Please give me one sandwich.カレー[ライス]curry (and rice)カレーを ふたつ ください。Please give me two curries.アイスクリームice creamアイスクリームは いくつ ありますか。How many ice creams are there?きってpostage stampはちじゅうえんの きってを ごまい。Five 80-yen stamps please.はがきpost cardはがきを にまい ください。Please give me two postcards.ふうとうenvelopeふうとうを みっつ ください。Please give me three envelopes.そくたつspecial deliveryそくたつで おねがいします。By special delivery, please.かきとめregistered mailかきとめで おくります。I'll send it by registered mail.エアメールairmailエアメールで おくります。I'll send it by airmail.ふなびんsea mailふなびんで いくらですか。How much is it by sea mail?りょうしんparentsりょうしんが にほんに います。My parents are in Japan.きょうだいbrothers and sistersきょうだいが ふたり います。I have two siblings.あに(my) elder brotherあには とうきょうに います。My elder brother is in Tokyo.おにいさん(someone else's) elder brotherおにいさんは なんさいですか。How old is your elder brother?あね(my) elder sisterあねは けっこんしています。My elder sister is married.おとうと(my) younger brotherおとうとは がくせいです。My younger brother is a student.いもうと(my) younger sisterいもうとは こうこうせいです。My younger sister is a high school student.がいこくforeign countryがいこくに いきたいです。I want to go to a foreign country.〜じかん— hoursにじかん かかります。It takes two hours.〜しゅうかん— weeksいっしゅうかん かかります。It takes one week.〜かげつ— monthsさんかげつ べんきょうしました。I studied for three months.〜ねん— yearsいちねん にほんに います。I will be in Japan for one year.〜ぐらいabout ~いっかげつぐらい かかります。It takes about one month.どのくらいhow longどのくらい かかりますか。How long does it take?ぜんぶでin totalぜんぶで いくらですか。How much is it in total?〜だけonly ~にちようびだけ やすみです。I only have Sundays off.いらっしゃいませwelcome (to shop)いらっしゃいませ。Welcome! May I help you?
+
+2. GRAMMAR POINTS 📐
+① Counting things — ひとつ、ふたつ…とお (Japanese native numbers)
+
+Used to count general objects up to 10. From 11 onward, use Chinese-derived numbers.
+① りんごを よっつ かいました。→ I bought four apples.
+② みかんを いくつ かいましたか。…やっつ かいました。→ How many? …I bought eight.
+
+
+② Counter suffixes (with Chinese-derived numbers)
+CounterUsed forExample〜にんpeople (3+)さんにん います〜だいmachines / vehiclesくるまが にだい〜まいflat/thin thingsきってを ごまい〜かいtimes (frequency)いっかい いきました〜じかんhoursにじかん かかります〜しゅうかんweeksいっしゅうかん〜かげつmonthsさんかげつ〜ねんyearsいちねん います
+
+③ Quantifier (period) に 〜かい V (Frequency expression)
+
+Structure: [period] に [number] かい [verb]
+Meaning: Expresses how many times something is done per period.
+① いっかげつに にかい えいがを みます。→ I see movies twice a month.
+② いっしゅうかんに なんかい テニスを しますか。→ How many times a week do you play tennis?
+
+
+④ 〜ぐらい (About ~)
+
+Meaning: Added after a quantifier to mean "about/approximately."
+① いっかげつぐらい かかります。→ It takes about one month.
+② さんじゅうにんぐらい います。→ There are about thirty people.
+
+
+⑤ Quantifier だけ／N だけ (Only ~)
+
+Meaning: だけ after a number or noun means "only."
+① にちようびだけ やすみです。→ I only have Sundays off.
+② ひとりだけ います。→ There is only one person.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningりんごを みっつ かいました。I bought three apples.はちじゅうえんの きってを ごまい と はがきを にまい ください。Five 80-yen stamps and two postcards, please.ぜんぶで ごひゃくえんです。That's 500 yen in total.かぞくは なんにんですか。…ごにんです。How many people are in your family? …Five.いっしゅうかんに なんかい テニスを しますか。…にかいぐらいします。How many times a week do you play tennis? …About twice.おおさかから とうきょうまで どのくらい かかりますか。How long does it take from Osaka to Tokyo?…しんかんせんで にじかんはん かかります。…It takes two and a half hours by Shinkansen.ふなびんで おねがいします。By sea mail please.
+
+
+LESSON 12 ─ きょうとは よかったですか (Was Kyoto nice?)
+
+1. VOCABULARY 🃏
+KanaMeaningExample SentenceTranslationかんたん[な]easy / simpleこのしけんは かんたんでした。This exam was easy.ちかいnearえきは ちかいです。The station is near.とおいfarくうこうは とおいです。The airport is far.はやいfast / earlyでんしゃの ほうが はやいです。The train is faster.おそいslow / lateバスは おそいです。The bus is slow.おおい（ひとが〜）many / muchとうきょうは ひとが おおいです。Tokyo has many people.すくない（ひとが〜）few / a littleこのまちは ひとが すくないです。This town has few people.あたたかいwarmはるは あたたかいです。Spring is warm.すずしいcoolあきは すずしいです。Autumn is cool.あまいsweetこのケーキは あまいです。This cake is sweet.からいhot (taste) / spicyこのりょうりは からいです。This dish is spicy.おもいheavyこのかばんは おもいです。This bag is heavy.かるいlightこのかばんは かるいです。This bag is light.いい（コーヒーが〜）prefer (coffee)コーヒーが いいです。I prefer coffee.きせつseasonすきな きせつは なんですか。What season do you like?はるspringはるが いちばん すきです。I like spring the most.なつsummerなつは あついです。Summer is hot.あきautumn / fallあきは もみじが きれいです。The autumn leaves are beautiful.ふゆwinterふゆは さむいです。Winter is cold.てんきweatherてんきは どうでしたか。How was the weather?あめrain / rainyきのうは あめでした。Yesterday it was rainy.ゆきsnow / snowyほっかいどうは ゆきが おおいです。Hokkaido has a lot of snow.くもりcloudyきょうは くもりです。Today is cloudy.ホテルhotelホテルは どうでしたか。How was the hotel?くうこうairportくうこうは とおいです。The airport is far.うみsea / oceanうみが すきです。I like the sea.パーティーpartyきのうの パーティーは にぎやかでした。Yesterday's party was lively.[お]まつりfestivalまつりは たのしかったです。The festival was enjoyable.しけんexaminationしけんは むずかしかったです。The exam was difficult.すきやきsukiyakiすきやきが いちばん すきです。I like sukiyaki the most.さしみsashimiさしみは おいしかったです。The sashimi was delicious.[お]すしsushiすしが すきです。I like sushi.てんぷらtempuraてんぷらが いちばん おいしいです。Tempura is the most delicious.どちらwhich one (between two)どちらが すきですか。Which one do you like?どちらもbothどちらも すきです。I like both.ずっとby farこっちの ほうが ずっと いいです。This one is by far better.はじめてfor the first timeはじめて きょうとに いきました。I went to Kyoto for the first time.ただいまI'm homeただいま。I'm home.おかえりなさいwelcome homeおかえりなさい。Welcome home.つかれましたI'm tiredつかれました。I'm tired.
+
+2. GRAMMAR POINTS 📐
+① Past tense of noun & な-adjective sentences
+Non-pastPastaffirmativeN/な-adj ですN/な-adj でしたnegativeN/な-adj じゃ ありませんN/な-adj じゃ ありませんでした
+
+① きのうは あめでした。→ It was rainy yesterday.
+② きのうの しけんは かんたんじゃ ありませんでした。→ Yesterday's exam was not easy.
+
+
+② Past tense of い-adjective sentences
+Non-pastPastaffirmativeあつい ですあつかった ですnegativeあつくない ですあつくなかった です
+
+① きのうは あつかったです。→ It was hot yesterday.
+② きのうの パーティーは あまり たのしくなかったです。→ I didn't enjoy yesterday's party very much.
+
+
+③ N₁ は N₂ より adjective です (Comparison: ~ is more ~ than ~)
+
+Structure: [N₁] は [N₂] より [adjective] です
+Meaning: Compares two things. N₁ is more adjective than N₂.
+① この くるまは あの くるまより おおきいです。→ This car is bigger than that one.
+② とうきょうは ニューヨークより ひとが おおいですか。→ Does Tokyo have more people than New York?
+
+
+④ N₁ と N₂ と どちらが adjective ですか → N₁/N₂ の ほうが adjective です (Which of two?)
+
+Structure: [A] と [B] と どちらが [adj] ですか → [A/B] の ほうが [adj] です
+Meaning: Comparing two things, asking which is more adjective.
+① サッカーと やきゅうと どちらが おもしろいですか。→ Which is more interesting, soccer or baseball?
+…サッカーの ほうが おもしろいです。→ Soccer is more interesting.
+② はると あきと どちらが すきですか。…どちらも すきです。→ Which do you like? …I like both.
+
+
+⑤ N₁[の なか]で なに／どこ／だれ が いちばん adjective ですか (Superlative — most ~)
+
+Structure: [group] で [interrogative] が いちばん [adj] ですか → [answer] が いちばん [adj] です
+Meaning: Asks which is the most adjective in a group.
+① にほんりょうりの なかで なにが いちばん おいしいですか。…てんぷらが いちばん おいしいです。→ What Japanese dish is the most delicious? …Tempura.
+② いちねんで いつが いちばん さむいですか。…にがつが いちばん さむいです。→ When is coldest in a year? …February.
+
+
+3. IMPORTANT SENTENCES ✏️
+Japanese (Kana)English Meaningきのうは あめでした。It was rainy yesterday.きのうは さむかったです。It was cold yesterday.きょうとは しずかでしたか。…いいえ、しずかじゃ ありませんでした。Was Kyoto quiet? …No, it wasn't.りょこうは たのしかったですか。…はい、とても たのしかったです。Was the trip enjoyable? …Yes, very enjoyable.ほっかいどうは きゅうしゅうより おおきいです。Hokkaido is bigger than Kyushu.くうこうまで バスと でんしゃと どちらが はやいですか。…でんしゃの ほうが はやいです。Which is faster to the airport, bus or train? …The train is.にほんりょうりの なかで なにが いちばん すきですか。…てんぷらが いちばん すきです。What Japanese food do you like best? …Tempura.いちねんで なつが いちばん すきです。I like summer best of all the seasons.
+
+📘 LESSON 13 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationあそびますenjoy oneself, playこうえんで あそびます。I play in the park.およぎますswimプールで およぎます。I swim in the pool.むかえますgo to meet, welcomeえきへ むかえに いきます。I go to the station to meet (someone).つかれますget tiredしごとで つかれました。I got tired from work.だします [てがみを〜]send (a letter)てがみを だします。I send a letter.はいります [きっさてんに〜]enter (a coffee shop)きっさてんに はいります。I enter the coffee shop.でます [きっさてんを〜]go out (of a coffee shop)きっさてんを でます。I leave the coffee shop.けっこんしますmarry, get marriedらいねん けっこんします。I will get married next year.かいものしますdo shoppingデパートで かいものします。I go shopping at the department store.しょくじしますhave a meal, dineレストランで しょくじします。I dine at a restaurant.さんぽします [こうえんを〜]take a walkこうえんを さんぽします。I take a walk in the park.たいへん [な]hard, tough, awfulしごとが たいへんです。Work is tough.ほしいwant (something)くるまが ほしいです。I want a car.さびしいlonelyさびしいです。I am lonely.ひろいwide, spaciousへやが ひろいです。The room is spacious.せまいnarrow, small (room)このへやは せまいです。This room is narrow.しゃくしょmunicipal office, city hallしゃくしょに いきます。I go to the city hall.プールswimming poolプールで およぎます。I swim in the pool.かわriverかわの ちかくに います。I am near the river.けいざいeconomyけいざいを べんきょうします。I study economics.びじゅつfine artsびじゅつが すきです。I like fine arts.つりfishingかわで つりを します。I go fishing at the river.スキーskiingほっかいどうで スキーを します。I ski in Hokkaido.かいぎmeeting, conferenceかいぎを します。I hold a meeting.しゅうまつweekendしゅうまつは どこへ いきますか。Where will you go on the weekend?〜ごろabout (time)じゅうにじごろ たべます。I eat at about twelve o'clock.なにかsomethingなにか たべたいです。I want to eat something.どこかsomewhere, some placeどこかへ いきましたか。Did you go somewhere?おなかが すきました。I'm hungry.おなかが すきました。I'm hungry.おなかが いっぱいです。I'm full.おなかが いっぱいです。I'm full.のどが かわきました。I'm thirsty.のどが かわきました。I'm thirsty.そう しましょう。Let's do that.そう しましょう。Let's do that.
+
+2. 📝 GRAMMAR POINTS
+
+① N が ほしいです (want something)
+Structure: [N] が ほしいです。
+Meaning: "I want [N]." Used only for the speaker's own desire. ほしい works like an い-adjective.
+
+いま なにが いちばん ほしいですか。
+What do you want most now?
+
+
+くるまが ほしいです。
+I want a car.
+
+
+② V ます-form たいです (want to do)
+Structure: [Verb ます-form] たいです。
+Meaning: "I want to do ~." The object can use either を or が. Only used for the speaker.
+
+おきなわへ いきたいです。
+I want to go to Okinawa.
+
+
+てんぷらを たべたいです。
+I want to eat tempura.
+
+
+③ N(place) へ V ます-form に いきます／きます／かえります (purpose of going)
+Structure: [Place] へ [Verb ます-form] に いきます。
+Meaning: "I go to [place] to do [action]." に marks the purpose of movement.
+
+こうべへ かいものに いきます。
+I go to Kobe for shopping.
+
+
+にほんへ びじゅつの べんきょうに きました。
+I came to Japan to study fine arts.
+
+
+④ N に V／N を V (enter / exit a place)
+Structure: [place] に はいります。／ [place] を でます。
+Meaning: に marks the destination of entering; を marks the place exited from.
+
+きっさてんに はいりましょう。
+Let's go into that coffee shop.
+
+
+しちじに うちを でます。
+I leave my house at 7 o'clock.
+
+
+⑤ どこか／なにか (somewhere / something)
+Structure: どこか［へ］／なにか［を］
+Meaning: Used in questions or statements meaning "somewhere" or "something." Particles へ and を are often dropped.
+
+ふゆやすみは どこかへ いきましたか。
+Did you go anywhere in the winter vacation?
+
+
+のどが かわきました。なにか のみたいです。
+I'm thirsty. I want to drink something.
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningいま なにが いちばん ほしいですか。What do you want most now?うちが ほしいです。I want a house.なつやすみに どこへ いきたいですか。Where do you want to go for summer vacation?こどもと こうべへ ふねを みに いきます。I will go to Kobe with my children to see the ships.にほんへ なにを べんきょうしに きましたか。What did you come to Japan to study?けいざいを べんきょうしに きました。I came here to study economics.ふゆやすみに どこかへ いきましたか。Did you go anywhere in the winter vacation?ほっかいどうへ スキーを しに いきました。I went to Hokkaido to ski.おなかが すきました。しょくじしましょう。I'm hungry. Let's have a meal.そう しましょう。Let's do that.
+
+
+📘 LESSON 14 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationつけますturn onエアコンを つけます。I turn on the air conditioner.けしますturn offでんきを けします。I turn off the light.あけますopenまどを あけます。I open the window.しめますclose, shutドアを しめます。I close the door.いそぎますhurryいそいで ください。Please hurry.まちますwaitすこし まって ください。Please wait a moment.とめますstop, parkここに とめて ください。Please stop here.まがります [みぎへ〜]turn (to the right)みぎへ まがって ください。Please turn to the right.もちますholdかばんを もちましょうか。Shall I hold your bag?とりますtake, passしおを とって ください。Please pass me the salt.てつだいますhelp (with a task)てつだいましょうか。Shall I help you?よびますcallタクシーを よびます。I call a taxi.はなしますspeak, talkえいごで はなします。I speak in English.みせますshowパスポートを みせて ください。Please show me your passport.おしえます [じゅうしょを〜]tell (an address)じゅうしょを おしえて ください。Please tell me your address.はじめますstart, beginかいぎを はじめます。I start the meeting.ふります [あめが〜]rainあめが ふっています。It is raining.コピーしますcopyこれを コピーして ください。Please copy this.エアコンair conditionerエアコンを つけて ください。Please turn on the air conditioner.パスポートpassportパスポートを みせて ください。Please show your passport.なまえnameなまえを かいて ください。Please write your name.じゅうしょaddressじゅうしょを おしえて ください。Please tell me your address.ちずmapちずを みて ください。Please look at the map.しおsaltしおを とって ください。Please pass the salt.さとうsugarさとうを とって ください。Please pass the sugar.よみかたhow to read, way of readingこの かんじの よみかたを おしえて ください。Please tell me how to read this kanji.〜かたhow to ~, way of ~ingつかいかたを おしえて ください。Please tell me how to use it.ゆっくりslowly, leisurelyゆっくり はなして ください。Please speak slowly.すぐimmediatelyすぐ きて ください。Please come immediately.またagainまた きて ください。Please come again.あとでlaterあとで かけなおします。I will call back later.もう すこしa little moreもう すこし まって ください。Please wait a little more.いいですよ。Sure. / Certainly.いいですよ。Sure!さあright (encouraging action)さあ、いきましょう。Right, let's go.
+
+2. 📝 GRAMMAR POINTS
+
+① Verb て-form (making the て-form)
+Structure: Group I → varies by ending; Group II → replace ます with て; Group III → します→して、きます→きて
+Meaning: The て-form is the base for many grammar patterns. It connects verbs and expresses actions in sequence or progress.
+
+かいて → write (かきます)
+たべて → eat (たべます)
+
+
+して → do (します)
+きて → come (きます)
+
+
+② V て-form ください (Please do ~)
+Structure: [Verb て-form] ください。
+Meaning: Politely asks or instructs someone to do something. すみませんが before it makes it even more polite.
+
+すみませんが、ゆっくり はなして ください。
+Excuse me, please speak slowly.
+
+
+ここに なまえと じゅうしょを かいて ください。
+Please write your name and address here.
+
+
+③ V て-form います (be V-ing / present progressive)
+Structure: [Verb て-form] います。
+Meaning: Expresses an action currently in progress — like English "-ing."
+
+ミラーさんは いま でんわを かけて います。
+Mr. Miller is making a phone call now.
+
+
+いま あめが ふって います。
+It is raining now.
+
+
+④ V ます-form ましょうか (Shall I ~?)
+Structure: [Verb ます-form] ましょうか。
+Meaning: Offers to do something for someone. Polite offer of help.
+
+かばんを もちましょうか。
+Shall I carry your bag?
+
+
+まどを あけましょうか。
+Shall I open the window?
+
+
+⑤ S₁ が、S₂ (…but / introductory softener)
+Structure: [Sentence 1] が、[Sentence 2]
+Meaning: が here connects two sentences gently. Often used as an introductory softener before a request.
+
+すみませんが、しおを とって ください。
+Excuse me, please pass the salt.
+
+
+しつれいですが、おなまえは？
+Excuse me, but may I have your name?
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningすこし まって ください。Please wait a moment.ミラーさんは いま でんわを かけて います。Mr. Miller is making a phone call now.ここに じゅうしょと なまえを かいて ください。Please write your name and address here.あの シャツを みせて ください。Please show me that shirt.この かんじの よみかたを おしえて ください。Please tell me how to read this kanji.まどを あけましょうか。Shall I open the window?えきまで むかえに いきましょうか。Shall I come to the station to pick you up?しんごうを みぎへ まがって ください。Please turn right at the traffic light.はなやの まえで とめて ください。Please stop in front of the flower shop.いま あめが ふって いますか。Is it raining now?
+
+✅ Lessons 13 & 14 done! Type "continue" for Lessons 15 & 16.continue10 AprViewed 11 files, ran a commandViewed 11 files, ran a commandI now have all the content needed. Let me compile both lessons.
+
+📘 LESSON 15 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationたちますstand upたって ください。Please stand up.すわりますsit downすわって ください。Please sit down.つかいますuseパソコンを つかいます。I use a computer.おきますput, placeここに おいて ください。Please put it here.つくりますmake, produceりょうりを つくります。I make food.うりますsellスーパーで フィルムを うって います。The supermarket sells film.しりますget to knowしって います。I know.すみますbe going to live, liveおおさかに すんで います。I live in Osaka.けんきゅうしますdo researchにほんごを けんきゅうして います。I am doing research on Japanese.しって いますknowしって いますか。Do you know?すんで いますlive (in Osaka)おおさかに すんで います。I live in Osaka.しりょうmaterials, dataしりょうを つかいます。I use the data.カタログcatalogこのカタログを もらっても いいですか。May I have this catalog?じこくひょうtimetableじこくひょうを みます。I look at the timetable.ふくclothesあたらしい ふくを かいました。I bought new clothes.せいひんproductsこの せいひんは いいです。This product is good.ソフトsoftwareコンピューターソフトを つくって います。I make computer software.せんもんspeciality, field of studyせんもんは なんですか。What is your speciality?はいしゃdentistはいしゃに いきます。I go to the dentist.とこやbarberとこやで かみを きります。I cut my hair at the barber.どくしんsingle, unmarriedどくしんですか。Are you single?とくにespeciallyなつが とくに すきです。I especially like summer.
+
+2. 📝 GRAMMAR POINTS
+
+① V て-form も いいです (You may do ~ / May I ~?)
+Structure: [Verb て-form] も いいです。／ [Verb て-form] も いいですか。
+Meaning: Grants or asks for permission. "It is okay to do ~." / "May I ~?"
+
+しゃしんを とっても いいです。
+You may take photographs.
+
+
+このカタログを もらっても いいですか。
+May I have this catalog?
+
+
+② V て-form は いけません (You must not do ~)
+Structure: [Verb て-form] は いけません。
+Meaning: Expresses prohibition — "You must not ~."
+
+ここで たばこを すっては いけません。
+You must not smoke here.
+
+
+ここで あそんでは いけません。
+You must not play here.
+
+
+③ V て-form います (continuing state from past action)
+Structure: [Verb て-form] います。
+Meaning: Beyond the progressive form (Lesson 14), this also describes a state that results from a past action — like being married, knowing something, living somewhere, having something.
+
+わたしは けっこんして います。
+I am married.
+
+
+わたしは おおさかに すんで います。
+I live in Osaka.
+
+
+④ V て-form います (habitual / occupational action)
+Structure: [Verb て-form] います。
+Meaning: Also used for habitual or recurring actions, including one's job or profession.
+
+ミラーさんは IMCで はたらいて います。
+Mr. Miller works for IMC.
+
+
+いもうとは だいがくで べんきょうして います。
+My younger sister is studying at university.
+
+
+⑤ しって います／しりません (know / don't know)
+Structure: しって います (affirmative) ／ しりません (negative)
+Meaning: The negative of しって います is NOT しって いません — it is しりません.
+
+しゃくしょの でんわばんごうを しって いますか。
+Do you know the phone number of the city hall?
+
+
+いいえ、しりません。
+No, I don't know.
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningこのカタログを もらっても いいですか。May I keep this catalog?ええ、いいですよ。どうぞ。Yes, please go ahead.ここで たばこを すっては いけません。You must not smoke here.しゃくしょの でんわばんごうを しって いますか。Do you know the phone number of the city hall?いいえ、しりません。No, I don't know.マリアさんは どこに すんで いますか。Where do you live, Ms. Maria?おおさかに すんで います。I live in Osaka.おしごとは なんですか。What is your job?ふじだいがくで おしえて います。せんもんは びじゅつです。I teach at Fuji University. My speciality is fine arts.ワンさんは どくしんですか。Is Mr. Wang single?
+
+
+📘 LESSON 16 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationのります [でんしゃに〜]ride, get on (a train)でんしゃに のります。I get on the train.おります [でんしゃを〜]get off (a train)つぎの えきで おります。I get off at the next station.のりかえますchange (trains)でんしゃを のりかえます。I change trains.あびます [シャワーを〜]take (a shower)シャワーを あびます。I take a shower.いれますput in, insertカードを いれます。I insert the card.だしますtake out, withdrawおかねを だします。I withdraw money.はいります [だいがくに〜]enter (university)だいがくに はいります。I enter university.でます [だいがくを〜]graduate from (university)だいがくを でます。I graduate from university.やめます [かいしゃを〜]quit / retire fromかいしゃを やめます。I quit my company.おしますpush, pressボタンを おします。I push the button.わかいyoungわかい ひとです。He/she is a young person.ながいlongかみが ながいです。She has long hair.みじかいshortかみが みじかいです。She has short hair.あかるいbright, lightこのへやは あかるいです。This room is bright.くらいdarkそとは くらいです。Outside is dark.せが たかいtall (person)せが たかい ひとです。He is a tall person.あたまが いいclever, smartあたまが いい ひとです。She is a smart person.からだbodyからだに いいです。It is good for the body.あたまheadあたまが いたいです。I have a headache.かみhairかみが ながいです。She has long hair.かおfaceかおが きれいです。She has a pretty face.めeyeめが おおきいです。She has big eyes.みみearみみが いたいです。My ear hurts.くちmouthくちが おおきいです。He has a big mouth.はtoothはが いたいです。I have a toothache.おなかstomachおなかが いたいです。I have a stomachache.あしleg, footあしが ながいです。She has long legs.サービスserviceサービスが いいです。The service is good.ジョギングjoggingまいあさ ジョギングを します。I jog every morning.シャワーshowerシャワーを あびます。I take a shower.みどりgreen, greeneryみどりが おおいです。There is a lot of greenery.おてらBuddhist templeおてらに いきます。I go to the temple.じんじゃShinto shrineじんじゃを みます。I visit the shrine.りゅうがくせいforeign studentりゅうがくせいです。I am a foreign student.どうやってin what way, howどうやって いきますか。How do you get there?どの〜which ~ (3 or more)どの ひとですか。Which person is it?
+
+2. 📝 GRAMMAR POINTS
+
+① V て-form、V て-form、〜 (sequence of actions)
+Structure: [V て-form]、[V て-form]、〜。
+Meaning: Connects actions in the order they happen. Like "I do A, then B, then C."
+
+あさ ジョギングを して、シャワーを あびて、かいしゃへ いきます。
+In the morning, I jog, take a shower, and go to the office.
+
+
+こうべへ いって、えいがを みて、おちゃを のみました。
+I went to Kobe, saw a movie, and drank tea.
+
+
+② い-adj → 〜くて、〜 (connecting い-adjectives)
+Structure: [い-adj stem] くて、〜。
+Meaning: Joins two い-adjective descriptions. Drop い and add くて. Note: いい → よくて (exception).
+
+ミラーさんは わかくて、げんきです。
+Mr. Miller is young and lively.
+
+
+きのうは てんきが よくて、あつかったです。
+Yesterday it was fine and hot.
+
+
+③ N／な-adj で、〜 (connecting nouns and な-adjectives)
+Structure: [N／な-adj] で、〜。
+Meaning: Joins two noun or な-adjective sentences. Replace です with で.
+
+ならは しずかで、きれいな まちです。
+Nara is a quiet and beautiful city.
+
+
+カリナさんは インドネシアじんで、りゅうがくせいです。
+Ms. Karina is Indonesian and a foreign student.
+
+
+④ V₁ て-form から、V₂ (after doing V₁, do V₂)
+Structure: [V₁ て-form] から、[V₂]。
+Meaning: "After doing V₁, do V₂." The action in V₁ must be fully completed first.
+
+くにへ かえってから、ちちの かいしゃで はたらきます。
+I will work for my father's company after going back to my country.
+
+
+コンサートが おわってから、レストランで しょくじしました。
+We dined at a restaurant after the concert was over.
+
+
+⑤ N₁ は N₂ が adjective (describing an attribute)
+Structure: [N₁] は [N₂] が [adjective] です。
+Meaning: Describes a feature or attribute of N₁, where N₂ is the specific part described.
+
+マリアさんは かみが ながいです。
+Maria has long hair.
+
+
+おおさかは たべものが おいしいです。
+Food is delicious in Osaka.
+
+
+⑥ どうやって (how / in what way)
+Structure: [Place] まで どうやって いきますか。
+Meaning: Asks about the method or way of doing something.
+
+だいがくまで どうやって いきますか。
+How do you get to the university?
+
+
+きょうとえきから じゅうろくばんの バスに のって、だいがくまえで おります。
+I take a No.16 bus from Kyoto Station and get off at Daigaku-mae.
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningあさ ジョギングを して、シャワーを あびて、かいしゃへ いきます。In the morning, I jog, take a shower, and go to the office.だいがくまで どうやって いきますか。How do you go to your university?きょうとえきから バスに のって、だいがくまえで おります。I take a bus from Kyoto Station and get off at Daigaku-mae.くにへ かえってから、ちちの かいしゃで はたらきます。I will work for my father's company after going back to my country.サントスさんは どの ひとですか。Which person is Mr. Santos?あの せが たかくて、かみが くろい ひとです。He is that tall person with dark hair.ならは どんな まちですか。What kind of city is Nara?しずかで、きれいな まちです。It is a quiet and beautiful city.まず、この ボタンを おして ください。First, please push this button.つぎに、キャッシュカードを いれて ください。Next, please insert your cash card.
+
+✅ Lessons 15 & 16 done! Type "continue" for Lessons 17 & 18.continue10 AprViewed 10 files, ran a commandViewed 10 files, ran a commandI now have everything needed. Let me compile both lessons.
+
+📘 LESSON 17 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationおぼえますmemorizeたんごを おぼえます。I memorize vocabulary.わすれますforgetパスポートを わすれないで ください。Please don't forget your passport.なくしますloseさいふを なくしました。I lost my wallet.だします [レポートを〜]hand in (a report)きんようびまでに レポートを だします。I will hand in the report by Friday.はらいますpayおかねを はらいます。I pay money.かえしますgive back, returnほんを かえします。I return the book.でかけますgo outでかけます。I go out.ぬぎますtake off (clothes, shoes)くつを ぬいで ください。Please take off your shoes.もっていきますtake (something)かさを もっていきます。I take an umbrella.もってきますbring (something)おみやげを もってきました。I brought a souvenir.しんぱいしますworryしんぱいしないで ください。Please don't worry.ざんぎょうしますwork overtimeきょう ざんぎょうします。I work overtime today.しゅっちょうしますgo on a business tripとうきょうへ しゅっちょうします。I go on a business trip to Tokyo.のみます [くすりを〜]take (medicine)くすりを のんで ください。Please take the medicine.はいります [おふろに〜]take (a bath)おふろに はいります。I take a bath.たいせつ [な]important, preciousからだを たいせつに して ください。Please take care of your body.だいじょうぶ [な]all right, okayだいじょうぶですか。Are you all right?あぶないdangerousあぶないですから、きを つけて ください。It is dangerous, so please be careful.もんだいquestion, problemもんだいが あります。There is a problem.こたえanswerこたえを かいて ください。Please write the answer.きんえんno smokingここは きんえんです。This is a no-smoking area.かぜcold, fluかぜを ひきました。I caught a cold.ねつfeverねつが あります。I have a fever.びょうきillness, diseaseびょうきですか。Are you sick?くすりmedicineくすりを のみます。I take medicine.おふろbathおふろに はいります。I take a bath.のどthroatのどが いたいです。My throat hurts.〜までにby ~ (time limit)きんようびまでに だして ください。Please hand it in by Friday.ですからtherefore, soねつが あります。ですから、やすみます。I have a fever. So I will rest.どう しましたか。What's the matter?どう しましたか。What's the matter?お大事に。Take care of yourself.お大事に。Take care of yourself.
+
+2. 📝 GRAMMAR POINTS
+
+① Verb ない-form (making the negative plain form)
+Structure: Group I: change い-row → あ-row + ない。 Group II: ます → ない。 Group III: します → しない、きます → こない。
+Meaning: The base form for negative expressions. Used in patterns like ないでください、なければなりません、なくてもいいです.
+
+かきます → かかない
+たべます → たべない
+します → しない
+
+
+② V ない-form ないで ください (Please don't ~)
+Structure: [Verb ない-form] ないで ください。
+Meaning: Politely asks or instructs someone NOT to do something.
+
+ここで しゃしんを とらないで ください。
+Please don't take pictures here.
+
+
+しんぱいしないで ください。
+Please don't worry.
+
+
+③ V ない-form なければ なりません (must / have to ~)
+Structure: [Verb ない-form] なければ なりません。
+Meaning: "Must do ~." Expresses obligation — something has to be done regardless of one's wishes.
+
+くすりを のまなければ なりません。
+I must take medicine.
+
+
+はやく かえらなければ なりません。
+I must go home early.
+
+
+④ V ない-form なくても いいです (don't have to ~)
+Structure: [Verb ない-form] なくても いいです。
+Meaning: "Don't need to do ~." No obligation.
+
+あした こなくても いいです。
+You don't have to come tomorrow.
+
+
+レポートを ださなくても いいですか。
+Do I not have to submit the report?
+
+
+⑤ N (time) までに V (by a time limit)
+Structure: [Time] までに [Verb]。
+Meaning: "Do [verb] by [time]." までに sets a deadline. Do not confuse with まで (= until/up to).
+
+きんようびまでに レポートを だして ください。
+Please submit the report by Friday.
+
+
+かいぎは ごじまでに おわります。
+The meeting will be over by five.
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningここで しゃしんを とらないで ください。Please don't take photos here.パスポートを みせなければ なりません。You must show your passport.レポートを ださなくても いいです。You do not have to submit the report.いつまでに レポートを だしますか。By when do I have to submit the report?きんようびまでに だして ください。Please submit it by Friday.こどもも はらわなければ なりませんか。Do the children have to pay too?いいえ、はらわなくても いいです。No, they don't have to pay.のどが いたいです。きのうから ねつも あります。My throat hurts. I also have a fever since yesterday.くすりを のんで、はやく ねて ください。Please take the medicine and go to bed early.おふろに はいらないで ください。Please don't take a bath tonight.
+
+
+📘 LESSON 18 — みんなの にほんご
+
+1. 📚 VOCABULARY (Flashcard Style — Kana Only)
+Word (Kana)MeaningExample SentenceTranslationできますbe able to, canにほんごが できます。I can speak Japanese.あらいますwashてを あらいます。I wash my hands.ひきますplay (stringed instrument/piano)ピアノを ひきます。I play the piano.うたいますsingうたを うたいます。I sing a song.あつめますcollect, gatherきってを あつめます。I collect stamps.すてますthrow awayごみを すてます。I throw away rubbish.かえますexchange, changeおかねを かえます。I exchange money.うんてんしますdriveくるまを うんてんします。I drive a car.よやくしますreserve, bookホテルを よやくします。I reserve a hotel.けんがくしますvisit (for study)こうじょうを けんがくします。I visit a factory for study.ピアノpianoピアノを ひくことが できます。I can play the piano.こくさい〜international ~こくさいでんわを かけます。I make an international phone call.げんきんcashげんきんで はらいます。I pay in cash.しゅみhobbyしゅみは なんですか。What is your hobby?にっきdiaryねるまえに にっきを かきます。I write in my diary before going to bed.かちょうsection chiefかちょうに ほうこくします。I report to the section chief.ぶちょうdepartment chiefぶちょうが います。The department chief is here.しゃちょうpresident (company)しゃちょうに あいます。I meet the company president.なかなかnot easily (with negative)にほんでは なかなか うまを みることが できません。In Japan we can rarely see horses.ぜひby all meansぜひ ほっかいどうへ いきたいです。I really want to go to Hokkaido.
+
+2. 📝 GRAMMAR POINTS
+
+① N／V dictionary-form こと が できます (can / be able to ~)
+Structure: [Noun] が できます。／ [V dictionary-form] こと が できます。
+Meaning: Expresses ability or possibility — "can do ~." こと turns a verb into a noun phrase.
+
+ミラーさんは にほんごが できます。
+Mr. Miller can speak Japanese.
+
+
+ミラーさんは かんじを よむ ことが できます。
+Mr. Miller can read Kanji.
+
+
+② わたしの しゅみは [N／V dictionary-form こと] です (My hobby is ~)
+Structure: わたしの しゅみは [Noun／V dictionary-form こと] です。
+Meaning: States your hobby. Using V dictionary-form + こと makes the description more specific.
+
+わたしの しゅみは おんがくです。
+My hobby is music.
+
+
+わたしの しゅみは おんがくを きく ことです。
+My hobby is listening to music.
+
+
+③ V dictionary-form まえに、V₂ (before doing ~)
+Structure: [V₁ dictionary-form] まえに、[V₂]。
+Meaning: "Before doing V₁, do V₂." The first verb is ALWAYS in dictionary form regardless of the overall tense.
+
+ねる まえに、ほんを よみます。
+I read a book before I go to bed.
+
+
+にほんへ くる まえに、にほんごを べんきょうしました。
+I studied Japanese before I came to Japan.
+
+
+④ N の まえに、V (before N, do V)
+Structure: [Noun] の まえに、[Verb]。
+Meaning: "Before [noun], do [verb]." Used when a noun (implying an action) precedes まえに.
+
+しょくじの まえに、てを あらいます。
+I wash my hands before eating.
+
+
+かいぎの まえに、しりょうを よみます。
+I read the materials before the meeting.
+
+
+⑤ なかなか〜ません (not easily / can rarely ~)
+Structure: なかなか [negative verb]。
+Meaning: "Not easily" or "hardly ever." Always used with a negative ending.
+
+にほんでは なかなか うまを みることが できません。
+In Japan, we can rarely see horses.
+
+
+3. 💬 IMPORTANT SENTENCES (from exercises)
+Japanese (Kana)English Meaningスキーが できますか。Can you ski?はい、でも あまり じょうずじゃ ないです。Yes, but I am not very good at it.カードで はらう ことが できますか。Can I pay by credit card?すみませんが、げんきんで おねがいします。I'm sorry, but please pay in cash.しゅみは なんですか。What is your hobby?ふるい とけいを あつめる ことです。It is collecting old clocks.ねる まえに にっきを かきます。I write in my diary before going to bed.しょくじの まえに、てを あらいます。I wash my hands before eating.ぜひ ほっかいどうへ いきたいです。I really want to go to Hokkaido.にほんでは なかなか うまを みることが できません。In Japan, we can rarely see horses.
+
+I was able to confirm the exact content of Lessons 19 and 20 from the textbook. Let me now compile the full structured study material for Lessons 19–21 based on what I've read:
+
+📘 LESSON 19
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationのぼりますclimb (a mountain)やまに のぼります。I climb a mountain.とまりますstay (at a hotel)ホテルに とまります。I stay at a hotel.そうじしますclean (a room)へやを そうじします。I clean the room.せんたくしますwash clothesシャツを せんたくします。I wash my shirt.れんしゅうしますpracticeまいにち れんしゅうします。I practice every day.なりますbecomeいしゃに なります。I will become a doctor.ねむいsleepyいま ねむいです。I am sleepy now.つよいstrongあの ひとは つよいです。That person is strong.よわいweakわたしは よわいです。I am weak.ちょうしが いいbe in good conditionきょう ちょうしが いいです。I am in good condition today.ちょうしが わるいbe in bad conditionきょう ちょうしが わるいです。I am in bad condition today.ちょうしconditionちょうしは どうですか。How is your condition?ゴルフgolfゴルフを します。I play golf.すもうsumo wrestlingすもうを みます。I watch sumo.パチンコpinball gameパチンコを します。I play pachinko.おちゃtea ceremonyおちゃを ならいます。I learn the tea ceremony.いちどonceいちど いきました。I went once.いちどもnot once / neverいちども みたことが ありません。I have never seen it.だんだんgraduallyだんだん さむく なります。It is gradually getting cold.もうすぐsoonもうすぐ なつです。Summer is coming soon.おかげさまでThank you (for your support)おかげさまで げんきです。Thanks to you, I am well.
+
+2. GRAMMAR POINTS
+① V た-form（past tense plain form）
+Structure: Change て→た, で→だ from the て-form
+Meaning: Plain past tense — used to build other grammar patterns.
+
+のんで → のんだ
+たべて → たべた
+きて → きた / して → した
+
+
+② V た-form ことが あります — have experienced ~
+Structure: V た-form + ことが あります
+Meaning: "I have (done something before)" — expresses past experience.
+
+うまに のったことが あります。→ I have ridden a horse.
+すもうを みたことが あります。→ I have watched sumo.
+
+
+③ V た-form り、V た-form り します — do things like ~ and ~
+Structure: V た-form + り、V た-form + り + します
+Meaning: Lists some actions among many (not all actions are listed). "I do things like ~ and ~."
+
+にちようびは テニスを したり、えいがを みたり します。→ On Sundays I do things like playing tennis and watching movies.
+きょうとで おてらを みたり、かいものを したり しました。→ In Kyoto I visited temples and went shopping and so on.
+
+
+④ い-adj →〜く なります / な-adj → 〜に なります / N に なります — become ~
+Structure:
+
+い-adj: drop い → add く なります
+な-adj: drop な → add に なります
+Noun: N に なります
+
+Meaning: Shows a change of state — "become ~"
+
+さむく なります。→ It becomes cold.
+げんきに なります。→ I get well.
+いしゃに なります。→ I become a doctor.
+
+
+⑤ そうですね — I agree / Yes, that's right
+Meaning: Used to agree or sympathize with what the other person said. Different from そうですか↗ (new info).
+
+さむく なりましたね。…そうですね。→ It's got cold, hasn't it? …Yes, it has.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishほっかいどうへ いったことが ありますか。Have you been to Hokkaido?はい、いちど あります。Yes, I have been once.うまに のったことが ありますか。Have you ever ridden a horse?いいえ、いちども ありません。No, I never have.にほんで なにを したいですか。What would you like to do in Japan?ちょうしは どうですか。How are you feeling?おかげさまで よく なりました。I've got better, thank you.にほんごが じょうずに なりましたね。You have become good at Japanese.もうすぐ あつく なります。It will get hot soon.
+
+
+📘 LESSON 20
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationいりますneed, requireビザが いります。I need a visa.しらべますcheck, investigateインターネットで しらべます。I check on the internet.なおしますrepair, correctくるまを なおします。I repair the car.しゅうりしますrepairじてんしゃを しゅうりします。I repair the bicycle.でんわしますphone, callともだちに でんわします。I call my friend.ぼくI (informal, male)ぼくは がくせいです。I am a student.きみyou (informal, male)きみは だれですか。Who are you?〜くんMr. / suffix (informal, male)たなかくん、きて。Tanaka, come here.うんyes (informal)うん、そうだよ。Yeah, that's right.ううんno (informal)ううん、ちがう。No, that's wrong.サラリーマンsalaried office workerちちは サラリーマンです。My father is an office worker.ことばword, languageにほんごの ことばを おぼえます。I memorize Japanese words.ぶっかcommodity pricesぶっかが たかいです。Prices are high.きものkimonoきものを きます。I wear a kimono.ビザvisaビザが いります。I need a visa.はじめthe beginningはじめは むずかしいです。The beginning is difficult.おわりthe endおわりは かんたんです。The end is easy.こっちthis way (informal)こっちに きて。Come this way.そっちthat way (informal)そっちは どこですか。Where is that place?あっちover there (informal)あっちに います。They are over there.どっちwhich one / which way (informal)どっちが いいですか。Which one is better?このあいだthe other dayこのあいだ ともだちに あいました。I met my friend the other day.みんなでall togetherみんなで たべましょう。Let's eat together.〜けど~, but (informal)たかいけど、かいます。It's expensive, but I'll buy it.
+
+2. GRAMMAR POINTS
+① Plain form (informal speech) — dictionary / plain past forms
+Structure: Use plain forms instead of 〜ます / 〜ません / 〜ました
+Meaning: Used in casual conversation among friends, family, younger people.
+FormalInformalたべますたべるたべましたたべたたべませんたべないたべませんでしたたべなかった
+
+きょう がっこうへ いく？ → Are you going to school today?
+うん、いくよ。 → Yeah, I'm going.
+
+
+② Plain form + んです — explanation / giving a reason
+Structure: Plain form + んです
+Meaning: Used to explain a situation or give a reason. Softer and more natural in conversation.
+
+あたまが いたいんです。 → I have a headache (that's why...).
+びょうきなんです。 → The fact is I'm sick.
+
+
+③ 〜から — because / so (plain form)
+Structure: Plain form + から
+Meaning: Gives a reason. Comes BEFORE the result in Japanese (opposite of English).
+
+やすいから、かいます。 → Because it's cheap, I'll buy it.
+あめだから、いきません。 → Because it's raining, I won't go.
+
+
+④ どうしたんですか — What happened? / What's wrong?
+Meaning: A set phrase used to ask someone what the matter is.
+
+どうしたんですか。 → What happened?
+あたまが いたいんです。 → I have a headache.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishビザが いりますか。Do I need a visa?くにへ かえるんですか。Are you going back to your country?どう するんですか。What will you do?このあいだ でんわしたけど、いなかった。I called the other day but you weren't there.ぶっかが たかいから、たいへんです。It's tough because prices are high.どっちが すきですか。Which one do you like?みんなで いきましょう。Let's all go together.
+
+Type "continue" and I'll generate Lessons 21–22 next! 📖Continue10 AprLet me read the pages for Lessons 21-22.Viewed 16 files, ran a commandViewed 16 files, ran a commandI now have everything I need. Here is the complete structured study material for Lessons 21 and 22:
+
+📘 LESSON 21
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationおもいますthinkあしたは あめだと おもいます。I think it will rain tomorrow.いいますsayせんせいは なんと いいましたか。What did the teacher say?たりますbe enough, sufficientおかねが たります。The money is enough.かちますwinしあいに かちます。I win the match.まけますlose, be beatenしあいに まけます。I lose the match.ありますbe held, take placeおまつりが あります。A festival will be held.やくに たちますbe usefulにほんごが やくに たちます。Japanese is useful.むだ（な）wastefulむだに おかねを つかいます。I spend money wastefully.ふべん（な）inconvenientあのえきは ふべんです。That station is inconvenient.おなじthe sameおなじ いけんです。It's the same opinion.すごいamazing, greatすごい ですね！That's amazing!しゅしょうprime ministerしゅしょうが スピーチを します。The prime minister makes a speech.だいとうりょうpresident (of a country)だいとうりょうが きます。The president is coming.せいじpoliticsせいじに きょうみが あります。I am interested in politics.ニュースnewsまいにち ニュースを みます。I watch the news every day.スピーチspeechスピーチを します。I make a speech.しあいgame, matchサッカーの しあいが あります。There is a soccer match.アルバイトpart-time jobアルバイトを します。I work part-time.いけんopinionいけんを いいます。I give my opinion.おはなしtalk, speech, storyおはなしを します。I give a talk.ユーモアhumorユーモアが あります。He has a sense of humor.こうつうtransportation, trafficこうつうが ふべんです。The transportation is inconvenient.ラッシュrush hourラッシュの じかんです。It's rush hour.さいきんrecently, these daysさいきん いそがしいです。I have been busy lately.たぶんprobably, perhapsたぶん あめが ふります。It will probably rain.きっとsurelyきっと かちます。We will surely win.ほんとうにreallyほんとうに おいしいです。It is really delicious.そんなにnot so much (negative)そんなに むずかしくないです。It's not so difficult.〜についてabout ~, concerning ~にほんについて おしえてください。Please tell me about Japan.しかたが ありません。It can't be helped.しかたが ありません。There's no other choice.しばらくですね。Long time no see.しばらくですね。It's been a long time!もちろんof courseもちろん いきます。Of course I'll go.
+
+2. GRAMMAR POINTS
+① plain form + と おもいます — I think that ~
+Structure: Plain form verb/adj/noun + と おもいます
+Meaning: Expresses your opinion or conjecture. と links your thought.
+
+あした あめが ふると おもいます。→ I think it will rain tomorrow.
+にほんは ぶっかが たかいと おもいます。→ I think prices are high in Japan.
+
+
+💡 For negative opinions, make the clause before と negative:
+たぶん しらないと おもいます。→ I don't think he knows.
+
+
+② plain form + と いいます — say that ~
+Structure: "Quote" と いいます / plain form + と いいました
+Meaning: Reports what someone said. Direct quotes use 「 」 brackets. Indirect quotes use plain form.
+
+ねるまえに「おやすみなさい」と いいます。→ We say "Good night" before sleeping.
+ミラーさんは らいしゅう とうきょうへ いくと いいました。→ Mr. Miller said he would go to Tokyo next week.
+
+
+③ plain form + でしょう？ — ...right? / ...isn't it?
+Structure: Plain form + でしょう？(rising tone)
+Meaning: Used to confirm what you think the listener also knows or agrees with.
+
+あした パーティーに いくでしょう？→ You're going to the party tomorrow, aren't you?
+ほっかいどうは さむかったでしょう？→ It was cold in Hokkaido, wasn't it?
+
+
+④ N₁ (place) で N₂ が あります — ~ is held at ~
+Structure: Place + で + event + が あります
+Meaning: あります here means "to take place" or "to be held" (for events, festivals, matches).
+
+とうきょうで サッカーの しあいが あります。→ A soccer match will be held in Tokyo.
+きょうとで おまつりが あります。→ A festival will be held in Kyoto.
+
+
+⑤ N でも V — how about ~ / shall we ~ or something?
+Structure: Noun + でも + verb
+Meaning: でも softens a suggestion — "how about (doing) something like ~?"
+
+ちょっと ビールでも のみませんか。→ How about going for a beer or something?
+
+
+⑥ V ない-form ないと…… — I have to ~ (casual)
+Structure: V ない-form + ないと……
+Meaning: Casual version of なければなりません. The ending …… implies "otherwise it's bad."
+
+もう かえらないと……。→ I have to go home now.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishしごとと かぞく、どちらが たいせつだと おもいますか。Which is more important, work or family?どちらも たいせつだと おもいます。I think both are important.にほんに ついて どう おもいますか。What do you think about Japan?ミラーさんは かいぎに いると おもいます。I think Mr. Miller is in the meeting room.わたしも そう おもいます。I think so, too.わたしは そう[は] おもいません。I don't think so.あたらしい くうこうに ついて どう おもいますか。What do you think of the new airport?しばらくですね。It's been a long time!もちろん、ブラジルです。Of course, Brazil.
+
+
+📘 LESSON 22
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationきますput on (shirt, upper body)シャツを きます。I put on a shirt.はきますput on (shoes, trousers)くつを はきます。I put on shoes.かぶりますput on (hat)ぼうしを かぶります。I put on a hat.かけますput on (glasses)めがねを かけます。I put on glasses.うまれますbe bornとうきょうで うまれました。I was born in Tokyo.コートcoatさむいから コートを きます。It's cold so I put on a coat.スーツsuitスーツを きて かいしゃへ いきます。I go to the office in a suit.セーターsweaterセーターを きます。I put on a sweater.ぼうしhat, capぼうしを かぶります。I put on a hat.めがねglassesめがねを かけます。I put on glasses.よくoftenよく えいがを みます。I often watch movies.おめでとう ございます。Congratulations!おたんじょうび おめでとう ございます。Happy birthday!
+
+2. GRAMMAR POINTS
+① Noun modification by sentence (relative clause)
+Structure: [plain form sentence] + Noun
+Meaning: In Japanese, the describing sentence comes BEFORE the noun. The predicate must be in plain form. This is like "who/which/that" in English.
+
+いく ひと → a person who goes
+いった ひと → a person who went
+いかない ひと → a person who doesn't go
+
+Examples:
+
+これは ミラーさんが つくった ケーキです。→ This is the cake that Mr. Miller made.
+きものを きている ひとは だれですか。→ Who is the person wearing a kimono?
+
+
+② が in relative clauses
+Structure: [Subject + が + verb plain form] + Noun
+Meaning: When a noun is modified by a clause, the subject inside that clause is marked with が (not は).
+
+ミラーさんが かいた え → the picture that Mr. Miller drew
+わたしが きのう かった かさ → the umbrella I bought yesterday
+
+Examples:
+
+これは わたしが せんしゅう みた えいがです。→ This is the movie I saw last week.
+カリナさんが かいた えが すきです。→ I like the picture that Ms. Karina drew.
+
+
+③ V dictionary form + じかん / やくそく / ようじ が あります — have time to / an arrangement to
+Structure: V dictionary form + 時間 / 約束 / 用事 が あります
+Meaning: Expresses having time, an appointment, or errands to do something.
+
+あさごはんを たべる じかんが ありません。→ I have no time to eat breakfast.
+ともだちと えいがを みる やくそくが あります。→ I have an arrangement to see a movie with a friend.
+きょうは しやくしょへ いく ようじが あります。→ I have something to do at city hall today.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishこれは わたしが とった しゃしんです。This is a photo I took.きのう かった かさを なくしました。I lost the umbrella I bought yesterday.きものを きている ひとは だれですか。Who is the person wearing the kimono?おおきい にわが ある うちが ほしいです。I want a house that has a big garden.こんばん ともだちに あう やくそくが あります。I have a promise to meet a friend this evening.かれが うまれた ところを しっていますか。Do you know the place where he was born?おめでとう ございます！Congratulations!
+
+Type "continue" for Lessons 23–24 next! 📖continue11:20Viewed 13 files, ran 2 commandsViewed 13 files, ran 2 commandsI now have all the content needed for Lessons 23 and 24. Here is the full structured study material:
+
+📘 LESSON 23
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationききますask (someone)せんせいに ききます。I ask the teacher.まわしますturnつまみを まわします。I turn the knob.ひきますpullドアを ひきます。I pull the door.かえますchangeチャンネルを かえます。I change the channel.さわりますtouchドアに さわります。I touch the door.でますcome out, change comes outおつりが でます。Change comes out.うごきますmove, work (machine/watch)とけいが うごきます。The watch works.あるきますwalk (along a road)みちを あるきます。I walk along the road.わたりますcross (a bridge)はしを わたります。I cross the bridge.きを つけますpay attention, take careくるまに きを つけます。I take care with cars.ひっこしますmove (house)らいしゅう ひっこします。I am moving house next week.でんきやelectricianでんきやを よびます。I call the electrician.〜やperson of ~ shopさかなや、パンやfish shop, bakeryサイズsizeサイズが ちいさいです。The size is small.おとsoundおとが ちいさいです。The sound is small/low.きかいmachineきかいが こしょう しました。The machine broke down.つまみknobつまみを まわします。I turn the knob.こしょうbreakdownこしょう しました。It broke down.みちroad, wayこのみちを まっすぐ いきます。Go straight down this road.こうさてんcrossroad, intersectionこうさてんを まがります。I turn at the intersection.しんごうtraffic lightしんごうを みます。I look at the traffic light.かどcornerかどを まがります。I turn the corner.はしbridgeはしを わたります。I cross the bridge.ちゅうしゃじょうparking lotちゅうしゃじょうに くるまを とめます。I park the car in the parking lot.
+
+2. GRAMMAR POINTS
+① 〜とき、〜 — When ~ / At the time of ~
+Structure: V plain form / V ない-form / い-adj (~い) / な-adj な / N の + とき、〜
+Meaning: Connects two sentences — "when (condition), (main action)."
+
+としょかんで ほんを かりる とき、カードが いります。→ When you borrow books from the library, you need a card.
+ひまな とき、うちへ あそびに きませんか。→ Won't you come to visit when you're free?
+
+
+② V dictionary form とき / V た-form とき — difference in timing
+Structure: Dictionary form とき = action not yet complete / た-form とき = action already complete
+Meaning: Very important distinction — changes the meaning of timing.
+
+くにへ かえる とき、かばんを かいました。→ I bought a bag (before/on the way) when going back to my country.
+くにへ かえった とき、かばんを かいました。→ I bought a bag after I returned to my country.
+
+
+③ V dictionary form と、〜 — If/when you do ~, then ~ (inevitably)
+Structure: V dictionary form + と、〜
+Meaning: When one action leads INEVITABLY to another result. Cannot be used with wishes, invitations or requests in the second part.
+
+このボタンを おすと、おつりが でます。→ Press this button, and change comes out.
+みぎへ まがると、ゆうびんきょくが あります。→ Turn right, and you'll find the post office.
+
+
+④ N が adjective / V — subject marked by が (describing a scene)
+Structure: N が + adjective or verb
+Meaning: が marks the subject when describing a scene, condition, or natural state as it is.
+
+おとが ちいさいです。→ The volume is low.
+でんきが あかるく なりました。→ The light became brighter.
+
+
+⑤ N (place) を V (verb of movement) — move through/along a place
+Structure: Place + を + movement verb (あるきます、わたります、まがります etc.)
+Meaning: を marks the place through which one moves or passes.
+
+みちを わたります。→ I cross the road.
+こうさてんを みぎへ まがります。→ I turn right at the intersection.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishつかいかたが わからない とき、わたしに きいてください。When you don't know how to use it, please ask me.からだの ちょうしが わるい とき、「げんきちゃ」を のみます。When I'm not in good shape, I drink "Genki-cha."このみちを まっすぐ いくと、ゆうびんきょくが あります。Go straight and you'll find the post office.このつまみを まわすと、おとが おおきく なります。Turn this knob and the volume will go up.みぎへ まがると、こうえんが あります。Turn right and there's a park.すみません、しやくしょへ いく みちを おしえてください。Excuse me, please tell me the way to city hall.みっつめの バスていで おりてください。Please get off at the third bus stop.
+
+
+📘 LESSON 24
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationくれますgive (to me/my family)おばあさんが おかしを くれました。My grandmother gave me sweets.つれていきますtake (someone) somewhereこどもを こうえんへ つれていきます。I take the child to the park.つれてきますbring (someone) hereともだちを つれてきます。I bring a friend here.おくりますescort, go with, see offえきまで おくります。I walk you to the station.しょうかいしますintroduceともだちを しょうかいします。I introduce my friend.あんないしますshow around, guideまちを あんないします。I show you around the town.せつめいしますexplainつかいかたを せつめいします。I explain how to use it.いれますmake (coffee), put inコーヒーを いれます。I make coffee.おじいさん／おじいちゃんgrandfather, old manおじいさんは げんきです。My grandfather is healthy.おばあさん／おばあちゃんgrandmother, old womanおばあさんが きてくれました。My grandmother came for me.じゅんびpreparationじゅんびを します。I make preparations.いみmeaningこのことばの いみは なんですか。What is the meaning of this word?おかしsweets, snacksおかしを くれました。She gave me sweets.ぜんぶallぜんぶ じぶんで しました。I did it all by myself.じぶんでby oneselfじぶんで つくりました。I made it by myself.ほかにbesides, in additionほかに なにか いりますか。Is there anything else you need?おべんとうbox lunchおべんとうを もってきます。I bring a box lunch.
+
+2. GRAMMAR POINTS
+① くれます — give (to me or my family)
+Structure: Person が + (わたしに) + N を + くれます
+Meaning: Someone gives something TO the speaker or the speaker's family. The receiver is the speaker (わたし/わたしの〜). Different from あげます (speaker gives to others).
+
+さとうさんは わたしに クリスマスカードを くれました。→ Ms. Sato gave me a Christmas card.
+おばあさんは いもうとに おかしを くれました。→ My grandmother gave my sister sweets.
+
+
+💡 KEY RULE:
+
+あげます → I/someone gives to others
+もらいます → I receive from someone
+くれます → someone gives to ME
+
+
+
+② V て-form あげます — do something for someone (with goodwill)
+Structure: V て-form + あげます
+Meaning: You do an action FOR someone else as a favour. Shows the actor's goodwill.
+
+わたしは きむらさんに ほんを かして あげました。→ I lent Ms. Kimura a book.
+
+
+③ V て-form もらいます — receive an action from someone
+Structure: Person に + V て-form + もらいます
+Meaning: The speaker receives a favour/action from someone. Shows gratitude from the receiver.
+
+わたしは やまださんに としょかんの でんわばんごうを おしえて もらいました。→ Mr. Yamada told me the phone number of the library.
+
+
+④ V て-form くれます — someone does something for me
+Structure: Person が + V て-form + くれます
+Meaning: Someone does an action for the speaker (or speaker's family) as a favour. Also conveys gratitude.
+
+ははは [わたしに] セーターを おくって くれました。→ My mother sent me a sweater.
+やまださんが くるまで おくって くれました。→ Mr. Yamada drove me (as a favour).
+
+
+⑤ Interrogative が V — who does ~? / which is ~?
+Structure: だれが / なにが / どれが + V
+Meaning: When asking WHO or WHAT is doing something, the question word takes が (not は or を).
+
+だれが てつだいに いきますか。→ Who will go to help?
+…カリナさんが いきます。→ Ms. Karina will.
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishさとうさんは わたしに クリスマスカードを くれました。Ms. Sato gave me a Christmas card.きむらさんに ほんを かして あげました。I lent Ms. Kimura a book.やまださんに でんわばんごうを おしえて もらいました。Mr. Yamada told me the phone number.ははは セーターを おくって くれました。My mother sent me a sweater.だれが てつだいに いきますか。Who will go to help?おじいさんは いつも おかしを くれます。My grandfather always gives me sweets.ぜんぶ じぶんで りょうりを しましたか。Did you cook everything by yourself?やまださんが くるまで おくって くれました。Mr. Yamada drove me there.
+
+Type "continue" for the final Lesson 25 next! 📖continue11:24Viewed 6 files, ran a commandViewed 6 files, ran a commandI now have everything for Lesson 25. Here is the complete and final study material:
+
+📘 LESSON 25 ✅ (FINAL LESSON)
+
+1. VOCABULARY
+Word (Kana)MeaningExampleTranslationかんがえますthink, considerよく かんがえます。I think carefully.つきますarrive (at a place)えきに つきます。I arrive at the station.りゅうがくしますstudy abroadアメリカへ りゅうがくします。I study abroad in America.とりますgrow oldとしを とります。I grow old.いなかcountryside, hometownいなかへ かえります。I return to my hometown.たいしかんembassyたいしかんへ いきます。I go to the embassy.グループgroupグループで りょこうします。I travel in a group.チャンスchanceチャンスが あります。There is a chance.おくhundred millionいちおくえん あったら…If I had 100 million yen...もし〔〜たら〕if ~もし おかねが あったら、りょこうします。If I had money, I would travel.いくら〔〜ても〕however ~, even if ~いくら たかくても、かいます。No matter how expensive, I'll buy it.ことthing, matterにほんごの ことthings about Japaneseてんきんtransfer (to another office)てんきん します。I am transferred.がんばりますdo one's bestがんばります！I'll do my best!どうぞ おげんきで。Best of luck. (long farewell)どうぞ おげんきで。Take care of yourself.いろいろ おせわに なりました。Thank you for everything.いろいろ おせわに なりました。Thank you for all your help.
+
+2. GRAMMAR POINTS
+① plain past form + たら、〜 — If ~, then ~
+Structure: V た-form / い-adj (かった) / な-adj (だった) / N (だった) → replace final だ/た with たら
+Meaning: Expresses a condition — "if ~ happens/is true, then ~." Used for opinions, requests, hopes, and suggestions (MORE flexible than と).
+How to form たら:
+
+V た-form → replace た with たら: たべた → たべたら
+い-adj: さむかった → さむかったら
+な-adj: しずかだった → しずかだったら
+Noun: あめだった → あめだったら
+
+Examples:
+
+あめが ふったら、でかけません。→ If it rains, I won't go out.
+ひまだったら、てつだって ください。→ If you're free, please help me.
+うちへ かえったら、すぐ シャワーを あびます。→ When I get home, I take a shower right away.
+
+
+💡 Unlike と (inevitable result), たら CAN be followed by wishes, requests, invitations:
+
+いい てんきだったら、さんぽしませんか。→ If it's nice weather, won't you take a walk?
+
+
+
+② V た-form + たら、〜 — When (after) ~ / Once ~
+Structure: V た-form + たら (completed action sense)
+Meaning: When the action in the たら clause is SURE to happen in the future and is completed, then the main clause action follows. Main sentence always in present/future tense.
+
+10じに なったら、でかけましょう。→ Let's go out when it gets to ten.
+うちへ かえったら、すぐ シャワーを あびます。→ I take a shower as soon as I get home.
+
+
+③ 〜ても、〜 — Even if ~, ~ / Even though ~
+Structure:
+
+V て-form + も
+い-adj: drop い → くて + も
+な-adj: drop な → で + も
+N + でも
+
+Meaning: Expresses a reverse condition — "even if ~ is the case, the result is still ~." The result is unexpected or goes against the normal expectation.
+
+あめが ふっても、せんたくします。→ Even if it rains, I'll do the laundry.
+やすくても、わたしは グループりょこうが きらいです。→ Even if it's cheap, I don't like group tours.
+にちようびでも、はたらきます。→ Even if it's Sunday, I work.
+
+
+④ もし + たら — If (hypothetical/emphasised condition)
+Structure: もし + [condition] たら、〜
+Meaning: もし signals beforehand that a condition is coming. Makes the hypothetical nature clearer. Used together with たら.
+
+もし 1おくえん あったら、いろいろな くにを りょこうしたいです。→ If I had 100 million yen, I would want to travel to various countries.
+
+
+⑤ いくら〜ても — No matter how ~
+Structure: いくら + [condition] ても、〜
+Meaning: Stresses the degree of conditionality — "no matter how ~ it is, still ~."
+
+いくら かんがえても、わかりません。→ No matter how much I think, I can't understand.
+いくら たかくても、かいます。→ No matter how expensive it is, I'll buy it.
+
+
+⑥ N が (subject in subordinate clauses)
+Structure: In clauses using たら、ても、とき、と、まえに — the subject takes が (not は)
+Meaning: When a subordinate clause has its own subject, it is marked with が.
+
+ともだちが くる まえに、へやを そうじします。→ I'll clean my room before my friends come.
+つまが びょうきの とき、かいしゃを やすみます。→ When my wife is sick, I take a day off.
+ともだちが やくそくの じかんに こなかったら、どう しますか。→ If your friend doesn't come on time, what will you do?
+
+
+3. IMPORTANT SENTENCES
+Japanese (Kana)Englishもし 1おくえん あったら、なにを したいですか。If you had 100 million yen, what would you like to do?ともだちが こなかったら、すぐ うちへ かえります。If my friend doesn't come, I'll go home right away.やすかったら、かいたいです。If it's inexpensive, I want to buy it.いくら やすくても、グループりょこうは きらいです。No matter how cheap, I don't like group tours.うちへ かえったら、すぐ シャワーを あびます。When I get home, I take a shower right away.10じに なったら、でかけましょう。Let's go out when it gets to ten.いろいろ おせわに なりました。Thank you for everything you have done for me.がんばります！どうぞ おげんきで。I'll do my best! Take care of yourself.
+
+
+🎉 COMPLETE! ALL LESSONS 19–25 DONE!
+Here's a quick summary of what each lesson covered:
+LessonMain Topic19た-form, experience (〜たことがあります), listing actions (〜たりします), become (〜なります)20Plain form / informal speech, casual conversation style, けど21Opinions (〜とおもいます), quoting (〜といいます), でしょう？, events held (〜があります)22Relative clauses (noun modification), が in clauses, time/appointment expressions23When (〜とき), if-then (〜と), movement through places (〜をV), giving directions24Giving & receiving (あげます／もらいます／くれます), V て-form あげます／もらいます／くれます25Conditional (〜たら), even if (〜ても), もし, いくら〜ても
+Best of luck on your JLPT N5! がんばってください！🌸

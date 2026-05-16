@@ -1,148 +1,121 @@
-import React, { useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import type { KanjiItem } from '../types'
 import { Empty } from './Flashcards'
 
-interface Props { kanji: KanjiItem[] }
+interface Props {
+  kanji: KanjiItem[]
+  dark: boolean
+}
 
-export default function KanjiView({ kanji }: Props) {
+export default function KanjiView({ kanji, dark }: Props) {
   const [idx, setIdx] = useState(0)
-  const [showDetail, setShowDetail] = useState(false)
+  const [showDetail, setShowDetail] = useState(true)
 
-  if (!kanji.length) return <Empty msg="No kanji for this lesson." dark />
+  useEffect(() => {
+    setIdx(0)
+    setShowDetail(true)
+  }, [kanji])
 
   const item = kanji[idx]
+  const styles = useMemo(() => createStyles(dark), [dark])
 
   function speak(text: string) {
-    if (!window.speechSynthesis) return
+    if (!window.speechSynthesis || !text) return
     window.speechSynthesis.cancel()
-    const u = new SpeechSynthesisUtterance(text)
-    u.lang = 'ja-JP'
-    u.rate = 0.8
-    const v = window.speechSynthesis.getVoices().find(v => v.lang.startsWith('ja'))
-    if (v) u.voice = v
-    window.speechSynthesis.speak(u)
+    const utterance = new SpeechSynthesisUtterance(text)
+    utterance.lang = 'ja-JP'
+    utterance.rate = 0.82
+    const voice = window.speechSynthesis.getVoices().find((candidate) => candidate.lang.startsWith('ja'))
+    if (voice) utterance.voice = voice
+    window.speechSynthesis.speak(utterance)
   }
 
-  // Auto-play audio when Kanji changes
-  React.useEffect(() => {
-    // slight delay for UI settle
-    const t = setTimeout(() => speak(item.reading), 300)
-    return () => clearTimeout(t)
-  }, [idx, item.reading])
+  function speakCurrent() {
+    if (!item) return
+    const speechText = [item.onyomi, item.kunyomi].filter(Boolean).join('、') || item.reading
+    speak(speechText)
+  }
+
+  useEffect(() => {
+    if (!item) return
+    const timer = window.setTimeout(() => speakCurrent(), 250)
+    return () => window.clearTimeout(timer)
+  }, [idx, item?.kanji])
+
+  if (!kanji.length) return <Empty msg="No kanji for this lesson." dark={dark} />
+  if (!item) return null
 
   return (
-    <div style={s.wrap}>
-      <div style={s.header}>
-        <div style={s.title}>漢字 · Kanji</div>
-        <div style={s.counter}>{idx + 1}/{kanji.length}</div>
+    <motion.div 
+      initial={{ opacity: 0 }} 
+      animate={{ opacity: 1 }} 
+      transition={{ duration: 0.5 }}
+      style={styles.wrap}
+    >
+      <div style={styles.header}>
+        <div style={styles.title}>漢字 · Kanji</div>
+        <div style={styles.counter}>{idx + 1}/{kanji.length}</div>
       </div>
 
-      {/* Progress */}
-      <div style={s.track}>
-        <motion.div style={s.fill} animate={{ width: ((idx + 1) / kanji.length * 100) + '%' }} />
+      <div style={styles.track}>
+        <motion.div
+          style={styles.fill}
+          animate={{ width: `${((idx + 1) / kanji.length) * 100}%` }}
+          transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+        />
       </div>
 
-      {/* Main kanji card */}
       <AnimatePresence mode="wait">
         <motion.div
-          key={idx}
-          initial={{ opacity: 0, scale: 0.9, rotateY: -15 }}
-          animate={{ opacity: 1, scale: 1, rotateY: 0 }}
-          exit={{ opacity: 0, scale: 0.9, rotateY: 15 }}
-          transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          style={s.card}
-          onClick={() => setShowDetail(!showDetail)}
+          key={item.kanji}
+          initial={{ opacity: 0, y: 18, scale: 0.96 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={{ opacity: 0, y: -14, scale: 0.97 }}
+          transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
+          style={styles.mainCard}
         >
-          {/* Ink spread effect */}
-          <motion.div
-            initial={{ clipPath: 'circle(0% at 50% 50%)' }}
-            animate={{ clipPath: 'circle(100% at 50% 50%)' }}
-            transition={{ duration: 0.8, ease: 'easeOut' }}
-            style={s.inkBg}
-          />
-
-          <div style={s.cardContent}>
-            {/* Big kanji with stroke animation */}
-            <motion.div
-              style={{ ...s.bigKanjiHover, ...s.bigKanji }}
-              initial={{ clipPath: 'polygon(0 0, 0 0, 0 100%, 0 100%)', opacity: 0, filter: 'blur(8px)' }}
-              animate={{ clipPath: 'polygon(0 0, 100% 0, 100% 100%, 0 100%)', opacity: 1, filter: 'blur(0px)' }}
-              transition={{ delay: 0.1, duration: 1.2, ease: 'easeOut' }}
-              whileHover={{ scale: 1.1, filter: 'brightness(1.5)' }}
-              whileTap={{ scale: 0.95 }}
-              onClick={(e) => { e.stopPropagation(); speak(item.reading); }}
-            >
-              {item.kanji}
-            </motion.div>
-
-            {/* Reading */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              style={s.reading}
-            >
-              {item.reading}
-            </motion.div>
-
-            {/* Meaning */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5 }}
-              style={s.meaning}
-            >
-              {item.meaning}
-            </motion.div>
-
-            {/* Emoji */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0 }}
-              animate={{ opacity: 0.4, scale: 1 }}
-              transition={{ delay: 0.6, type: 'spring' }}
-              style={s.emoji}
-            >
-              {item.emoji}
-            </motion.div>
-          </div>
+          <div style={styles.kanjiChar}>{item.kanji}</div>
+          <div style={styles.reading}>{item.reading}</div>
+          <div style={styles.meaning}>{item.meaning}</div>
+          <div style={styles.emoji}>{item.emoji}</div>
         </motion.div>
       </AnimatePresence>
 
-      {/* Detail panel */}
-      <AnimatePresence>
+      <AnimatePresence initial={false}>
         {showDetail && (
           <motion.div
             initial={{ opacity: 0, height: 0, y: -10 }}
             animate={{ opacity: 1, height: 'auto', y: 0 }}
             exit={{ opacity: 0, height: 0, y: -10 }}
-            transition={{ duration: 0.3 }}
-            style={s.detailPanel}
+            transition={{ duration: 0.26 }}
+            style={styles.detailPanel}
           >
-            {/* Onyomi / Kunyomi */}
-            <div style={s.readingsGrid}>
-              <div style={s.readingBox}>
-                <div style={s.readingLabel}>音読み · ON'YOMI</div>
-                <div style={s.readingValue}>{item.onyomi || item.reading}</div>
+            <div style={styles.readingsGrid}>
+              <div style={styles.readingBox}>
+                <div style={styles.readingLabel}>音読み · ON&apos;YOMI</div>
+                <div style={{ ...styles.readingValue, color: styles.onColor }}>{item.onyomi || '—'}</div>
               </div>
-              <div style={s.readingBox}>
-                <div style={s.readingLabel}>訓読み · KUN'YOMI</div>
-                <div style={s.readingValue}>{item.kunyomi || '—'}</div>
+              <div style={styles.readingBox}>
+                <div style={styles.readingLabel}>訓読み · KUN&apos;YOMI</div>
+                <div style={{ ...styles.readingValue, color: styles.kunColor }}>{item.kunyomi || '—'}</div>
               </div>
             </div>
 
-            {/* Examples */}
             {item.examples && item.examples.length > 0 && (
-              <div style={s.examplesWrap}>
-                <div style={s.examplesLabel}>例 · EXAMPLES</div>
-                {item.examples.map((ex, i) => (
+              <div style={styles.examplesWrap}>
+                <div style={styles.examplesLabel}>例 · EXAMPLES</div>
+                {item.examples.map((example, exampleIndex) => (
                   <motion.div
-                    key={i}
-                    initial={{ opacity: 0, x: -10 }}
+                    key={`${item.kanji}-${exampleIndex}`}
+                    initial={{ opacity: 0, x: -8 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: i * 0.08 }}
-                    style={s.example}
-                  >{ex}</motion.div>
+                    transition={{ delay: exampleIndex * 0.06 }}
+                    style={styles.example}
+                  >
+                    <span style={styles.exampleBullet}>◆</span>
+                    <span>{example}</span>
+                  </motion.div>
                 ))}
               </div>
             )}
@@ -150,140 +123,326 @@ export default function KanjiView({ kanji }: Props) {
         )}
       </AnimatePresence>
 
-      {/* Controls */}
-      <div style={s.controls}>
+      <div style={styles.controls}>
         <motion.button
-          whileHover={{ x: -4 }} whileTap={{ scale: 0.95 }}
-          onClick={() => { setIdx(i => Math.max(0, i - 1)); setShowDetail(false) }}
-          style={s.navBtn}
+          whileHover={{ x: -3 }}
+          whileTap={{ scale: 0.96 }}
+          onClick={() => { setIdx((current) => Math.max(0, current - 1)); setShowDetail(true) }}
+          className="btn-sweep-sm"
           disabled={idx === 0}
-        >← 前</motion.button>
+          style={{ flexDirection: 'column', gap: '2px' }}
+        >
+          <span>← PREVIOUS</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+        </motion.button>
 
         <motion.button
-          whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.92 }}
-          onClick={() => speak(item.reading)}
-          style={s.speakBtn}
-        >🔊 発音</motion.button>
+          whileHover={{ scale: 1.04 }}
+          whileTap={{ scale: 0.96 }}
+          onClick={speakCurrent}
+          className="btn-sweep-sm"
+          style={{ flexDirection: 'column', gap: '2px' }}
+        >
+          <span>🔊 SPEAK</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+        </motion.button>
 
         <motion.button
-          whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}
-          onClick={() => setShowDetail(!showDetail)}
-          style={s.detailBtn}
-        >{showDetail ? '▲ Hide' : '▼ Details'}</motion.button>
+          whileHover={{ scale: 1.04 }}
+          whileTap={{ scale: 0.96 }}
+          onClick={() => setShowDetail((current) => !current)}
+          className="btn-sweep-sm"
+          style={{ flexDirection: 'column', gap: '2px' }}
+        >
+          <span>{showDetail ? '▲ HIDE' : '▼ DETAILS'}</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showDetail ? '隠す' : '詳細'}</span>
+        </motion.button>
 
         <motion.button
-          whileHover={{ x: 4 }} whileTap={{ scale: 0.95 }}
-          onClick={() => { setIdx(i => Math.min(kanji.length - 1, i + 1)); setShowDetail(false) }}
-          style={s.navBtn}
+          whileHover={{ x: 3 }}
+          whileTap={{ scale: 0.96 }}
+          onClick={() => { setIdx((current) => Math.min(kanji.length - 1, current + 1)); setShowDetail(true) }}
+          className="btn-sweep-sm"
           disabled={idx === kanji.length - 1}
-        >次 →</motion.button>
+          style={{ flexDirection: 'column', gap: '2px' }}
+        >
+          <span>NEXT →</span>
+          <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+        </motion.button>
       </div>
 
-      {/* Kanji grid */}
-      <div style={s.gridWrap}>
-        {kanji.map((k, i) => (
-          <motion.button
-            key={i}
-            whileHover={{ scale: 1.1, y: -3 }}
-            onClick={() => { setIdx(i); setShowDetail(false) }}
-            style={{
-              ...s.gridItem,
-              background: i === idx ? 'rgba(255,92,138,0.15)' : 'rgba(255,255,255,0.05)',
-              borderColor: i === idx ? 'rgba(255,92,138,0.4)' : 'rgba(255,255,255,0.08)',
-              color: i === idx ? 'var(--sakura)' : 'rgba(255,255,255,0.6)',
-            }}
-          >
-            {k.kanji}
-          </motion.button>
-        ))}
+      <div style={styles.gridWrap}>
+        {kanji.map((entry, entryIndex) => {
+          const active = entryIndex === idx
+          return (
+            <motion.button
+              key={`${entry.kanji}-${entryIndex}`}
+              whileHover={{ y: -3, scale: 1.05 }}
+              whileTap={{ scale: 0.96 }}
+              onClick={() => { setIdx(entryIndex); setShowDetail(true) }}
+              style={{
+                ...styles.gridItem,
+                ...(active ? styles.gridItemActive : null),
+              }}
+            >
+              {entry.kanji}
+            </motion.button>
+          )
+        })}
       </div>
-    </div>
+    </motion.div>
   )
 }
 
-const s: Record<string, React.CSSProperties> = {
-  wrap: { display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.25rem' },
-  header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' },
-  title: { fontFamily: 'Cormorant Garamond, serif', fontSize: '1.3rem', fontWeight: 600, color: 'white' },
-  counter: { fontFamily: 'Orbitron, sans-serif', fontSize: '0.85rem', fontWeight: 700, color: 'var(--sakura)' },
-  track: { width: '100%', height: '3px', background: 'rgba(255,255,255,0.08)', borderRadius: '4px', overflow: 'hidden' },
-  fill: { height: '100%', background: 'linear-gradient(90deg, var(--sakura), var(--gold))', borderRadius: '4px' },
-  card: {
-    width: '100%', maxWidth: '420px', minHeight: '300px',
-    background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,92,138,0.15)',
-    borderRadius: '24px', cursor: 'pointer', position: 'relative', overflow: 'hidden',
-    display: 'flex', alignItems: 'center', justifyContent: 'center',
-    boxShadow: '0 20px 60px rgba(0,0,0,0.4)',
-  },
-  inkBg: {
-    position: 'absolute', inset: 0,
-    background: 'radial-gradient(circle at 50% 50%, rgba(255,92,138,0.06), transparent 70%)',
-  },
-  cardContent: {
-    position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column',
-    alignItems: 'center', gap: '0.75rem', padding: '2.5rem',
-  },
-  bigKanjiHover: { cursor: 'pointer' },
-  bigKanji: {
-    fontFamily: 'Noto Serif JP, serif', fontSize: '7rem', fontWeight: 900,
-    color: 'white', lineHeight: 1,
-    textShadow: '0 0 40px rgba(255,92,138,0.3), 0 0 80px rgba(255,200,0,0.15)',
-  },
-  reading: {
-    fontFamily: 'Noto Serif JP, serif', fontSize: '1.2rem', color: 'rgba(255,255,255,0.7)',
-  },
-  meaning: {
-    fontFamily: 'Cormorant Garamond, serif', fontSize: '1.4rem', fontWeight: 600,
-    color: 'rgba(255,255,255,0.9)', textAlign: 'center',
-  },
-  emoji: { fontSize: '2rem' },
-  detailPanel: {
-    width: '100%', maxWidth: '420px',
-    background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)',
-    borderRadius: '16px', padding: '1.5rem', overflow: 'hidden',
-  },
-  readingsGrid: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1.25rem' },
-  readingBox: {
-    background: 'rgba(255,255,255,0.04)', borderRadius: '12px', padding: '1rem', textAlign: 'center',
-    border: '1px solid rgba(255,255,255,0.06)',
-  },
-  readingLabel: {
-    fontSize: '0.55rem', letterSpacing: '2px', color: 'rgba(255,255,255,0.3)',
-    textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.4rem',
-  },
-  readingValue: {
-    fontFamily: 'Noto Serif JP, serif', fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)',
-  },
-  examplesWrap: { display: 'flex', flexDirection: 'column', gap: '0.4rem' },
-  examplesLabel: {
-    fontSize: '0.55rem', letterSpacing: '2px', color: 'var(--gold)',
-    textTransform: 'uppercase' as const, fontFamily: 'JetBrains Mono, monospace', marginBottom: '0.3rem',
-  },
-  example: {
-    fontSize: '0.88rem', color: 'rgba(255,255,255,0.65)', lineHeight: 1.6,
-    padding: '4px 0', fontFamily: 'Noto Serif JP, serif',
-  },
-  controls: { display: 'flex', gap: '0.75rem', alignItems: 'center', flexWrap: 'wrap', justifyContent: 'center' },
-  navBtn: {
-    background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)',
-    color: 'var(--sakura)', padding: '8px 20px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem', fontWeight: 500,
-  },
-  speakBtn: {
-    background: 'rgba(255,92,138,0.15)', border: '1px solid rgba(255,92,138,0.3)',
-    color: 'var(--sakura)', padding: '8px 20px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem', fontWeight: 500,
-  },
-  detailBtn: {
-    background: 'rgba(255,200,0,0.1)', border: '1px solid rgba(255,200,0,0.2)',
-    color: 'var(--gold)', padding: '8px 20px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem', fontWeight: 500,
-  },
-  gridWrap: { display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center' },
-  gridItem: {
-    width: '50px', height: '50px', borderRadius: '12px', border: '1px solid',
-    fontFamily: 'Noto Serif JP, serif', fontSize: '1.4rem', fontWeight: 700,
-    display: 'flex', alignItems: 'center', justifyContent: 'center',
-    cursor: 'pointer', transition: 'all 0.2s',
-  },
+function createStyles(dark: boolean) {
+  const cardBg = dark ? 'rgba(34, 22, 29, 0.9)' : 'rgba(249, 245, 239, 0.97)'
+  const detailBg = dark ? 'rgba(33, 20, 28, 0.92)' : 'rgba(248, 244, 238, 0.98)'
+  const panelBorder = dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(188, 153, 113, 0.2)'
+  const mutedText = dark ? 'rgba(255,255,255,0.68)' : 'rgba(96, 72, 46, 0.8)'
+  const faintText = dark ? 'rgba(255,255,255,0.4)' : 'rgba(136, 107, 76, 0.86)'
+  const tileBg = dark ? 'rgba(255,255,255,0.03)' : 'linear-gradient(180deg, rgba(252,249,244,0.98), rgba(246,240,232,0.98))'
+
+  return {
+    onColor: dark ? '#ff9ab8' : '#dc8ba3',
+    kunColor: dark ? '#ffacc4' : '#d4859a',
+    wrap: {
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      gap: '1.1rem',
+      color: dark ? '#fff8ff' : 'var(--text-main)',
+    } as const,
+    header: {
+      width: '100%',
+      maxWidth: '1000px',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      gap: '1rem',
+    } as const,
+    title: {
+      fontFamily: 'M PLUS U, sans-serif',
+      fontSize: '1.55rem',
+      fontWeight: 700,
+      color: dark ? '#fff7fb' : '#2f1f14',
+    } as const,
+    counter: {
+      fontFamily: 'JetBrains Mono, monospace',
+      fontSize: '0.95rem',
+      fontWeight: 700,
+      color: dark ? 'var(--sakura)' : '#d4708a',
+    } as const,
+    track: {
+      width: '100%',
+      maxWidth: '1000px',
+      height: '4px',
+      borderRadius: '999px',
+      background: dark ? 'rgba(255,255,255,0.08)' : 'rgba(120, 90, 56, 0.12)',
+      overflow: 'hidden',
+    } as const,
+    fill: {
+      height: '100%',
+      borderRadius: '999px',
+      background: 'linear-gradient(90deg, var(--sakura), var(--gold))',
+    } as const,
+    mainCard: {
+      width: '100%',
+      maxWidth: '480px',
+      minHeight: '340px',
+      position: 'relative',
+      overflow: 'hidden',
+      borderRadius: '24px',
+      border: panelBorder,
+      background: cardBg,
+      boxShadow: dark ? '0 28px 80px rgba(0,0,0,0.45)' : '0 26px 70px rgba(218, 194, 152, 0.38)',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      padding: '2rem 1.8rem 1.6rem',
+      textAlign: 'center',
+    } as const,
+    kanjiChar: {
+      position: 'relative',
+      zIndex: 1,
+      fontFamily: 'Noto Serif JP, Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, serif',
+      fontSize: '8.25rem',
+      lineHeight: 1,
+      // Use an extra-light weight for thin, elegant strokes
+      fontWeight: 200,
+      letterSpacing: '-0.08em',
+      color: dark ? '#ffffff' : '#22140b',
+      textShadow: dark
+        ? '0 0 30px rgba(255,255,255,0.08), 0 0 50px rgba(255,92,138,0.12)'
+        : '0 0 18px rgba(160, 125, 76, 0.08)',
+      marginBottom: '0.8rem',
+    } as const,
+    reading: {
+      position: 'relative',
+      zIndex: 1,
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '1.15rem',
+      fontWeight: 400,
+      letterSpacing: '0.06em',
+      color: dark ? 'rgba(255,255,255,0.72)' : '#85705d',
+      marginBottom: '0.5rem',
+    } as const,
+    meaning: {
+      position: 'relative',
+      zIndex: 1,
+      fontFamily: 'M PLUS U, sans-serif',
+      fontSize: '1.4rem',
+      fontWeight: 600,
+      color: dark ? '#f7ecef' : '#332015',
+      marginBottom: '0.9rem',
+    } as const,
+    emoji: {
+      position: 'relative',
+      zIndex: 1,
+      fontSize: '1.3rem',
+    } as const,
+    detailPanel: {
+      width: '100%',
+      maxWidth: '480px',
+      background: detailBg,
+      border: panelBorder,
+      borderRadius: '22px',
+      padding: '1.5rem',
+      overflow: 'hidden',
+      boxShadow: dark ? '0 20px 50px rgba(0,0,0,0.28)' : '0 18px 50px rgba(205, 178, 131, 0.26)',
+    } as const,
+    readingsGrid: {
+      display: 'grid',
+      gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+      gap: '1rem',
+      marginBottom: '1.5rem',
+    } as const,
+    readingBox: {
+      minHeight: '110px',
+      borderRadius: '18px',
+      border: dark ? '1px dashed rgba(255,255,255,0.12)' : '1px dashed rgba(206, 171, 128, 0.7)',
+      background: tileBg,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: '0.7rem',
+      padding: '0.9rem',
+      textAlign: 'center',
+      boxShadow: dark ? 'none' : '0 12px 22px rgba(225, 206, 176, 0.22)',
+    } as const,
+    readingLabel: {
+      fontFamily: 'JetBrains Mono, monospace',
+      fontSize: '0.84rem',
+      fontWeight: 700,
+      letterSpacing: '1.2px',
+      color: dark ? faintText : '#99754e',
+      lineHeight: 1.5,
+      textTransform: 'uppercase',
+    } as const,
+    readingValue: {
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '1.75rem',
+      fontWeight: 300,
+      letterSpacing: '0.05em',
+      lineHeight: 1.15,
+    } as const,
+    examplesWrap: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: '0.95rem',
+    } as const,
+    examplesLabel: {
+      fontFamily: 'JetBrains Mono, monospace',
+      fontSize: '0.95rem',
+      fontWeight: 700,
+      letterSpacing: '1.4px',
+      color: dark ? 'var(--gold)' : '#c9921f',
+      marginBottom: '0.35rem',
+    } as const,
+    example: {
+      display: 'flex',
+      alignItems: 'flex-start',
+      gap: '0.65rem',
+      color: dark ? mutedText : '#7d6650',
+      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '1.16rem',
+      fontWeight: 300,
+      lineHeight: 1.82,
+    } as const,
+    exampleBullet: {
+      color: dark ? 'var(--gold)' : '#b6841d',
+      fontSize: '0.96rem',
+      lineHeight: '1.9rem',
+      flexShrink: 0,
+    } as const,
+    controls: {
+      display: 'flex',
+      flexWrap: 'wrap',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: '0.85rem',
+    } as const,
+    navLabel: {
+      fontSize: '0.58rem', letterSpacing: '1.5px',
+      color: dark ? 'rgba(255,255,255,0.4)' : 'var(--text-light)',
+      fontFamily: 'JetBrains Mono, monospace',
+      textTransform: 'uppercase' as const,
+    } as const,
+    audioBtn: {
+      minWidth: '92px',
+      padding: '0.7rem 1.15rem',
+      borderRadius: '999px',
+      border: dark ? '1px solid rgba(255,92,138,0.28)' : '1px solid rgba(212,112,138,0.24)',
+      background: dark ? 'rgba(255,92,138,0.16)' : 'rgba(212,112,138,0.12)',
+      color: 'var(--sakura)',
+      cursor: 'pointer',
+      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '0.92rem',
+      fontWeight: 600,
+    } as const,
+    detailBtn: {
+      minWidth: '98px',
+      padding: '0.7rem 1.15rem',
+      borderRadius: '999px',
+      border: dark ? '1px solid rgba(255,200,0,0.22)' : '1px solid rgba(166,120,50,0.2)',
+      background: dark ? 'rgba(255,200,0,0.12)' : 'rgba(166,120,50,0.1)',
+      color: 'var(--gold)',
+      cursor: 'pointer',
+      fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '0.92rem',
+      fontWeight: 600,
+    } as const,
+    gridWrap: {
+      width: '100%',
+      maxWidth: '860px',
+      display: 'flex',
+      flexWrap: 'wrap',
+      justifyContent: 'center',
+      gap: '0.65rem',
+    } as const,
+    gridItem: {
+      width: '42px',
+      height: '42px',
+      borderRadius: '12px',
+      border: dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(191, 160, 118, 0.2)',
+      background: tileBg,
+      color: dark ? 'rgba(255,255,255,0.68)' : 'rgba(58,34,20,0.75)',
+      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, M PLUS U, "Noto Serif JP", sans-serif',
+      fontSize: '1.35rem',
+      fontWeight: 400,
+      lineHeight: 1,
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      boxShadow: 'none',
+    } as const,
+    gridItemActive: {
+      background: dark ? 'rgba(255,92,138,0.16)' : 'rgba(212,112,138,0.14)',
+      border: dark ? '1px solid rgba(255,92,138,0.34)' : '1px solid rgba(212,112,138,0.3)',
+      color: 'var(--sakura)',
+      boxShadow: dark ? '0 0 18px rgba(255,92,138,0.15)' : '0 0 16px rgba(212,112,138,0.12)',
+    } as const,
+  }
 }

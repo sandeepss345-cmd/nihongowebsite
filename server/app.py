@@ -98,7 +98,8 @@ def get_lessons(level):
         p = progress_map.get(lesson['id'], {'status': 'locked', 'score': 0, 'xp': 0})
         result.append({
             'id': lesson['id'],
-            'title': lesson['title'],
+            'lessonNumber': lesson.get('lessonNumber', lesson['id']),
+            'title': lesson.get('title') or '',
             'topic': lesson.get('topic', ''),
             'status': p.get('status', 'locked'),
             'score': p.get('score', 0),

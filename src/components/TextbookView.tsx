@@ -97,10 +97,14 @@ export default function TextbookView({ level }: Props) {
             whileHover={{ scale: 1.04, y: -2 }}
             whileTap={{ scale: 0.96 }}
             onClick={() => fileRef.current?.click()}
-            style={s.uploadBtn}
+            className="btn-sweep"
             disabled={uploading}
+            style={{ flexDirection: 'column', gap: '4px' }}
           >
-            {uploading ? 'Uploading...' : '📤 Choose PDF File'}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <span>{uploading ? 'UPLOADING...' : '📤 CHOOSE PDF FILE'}</span>
+            </div>
+            <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '2px', fontWeight: 400 }}>ファイルを選択</span>
           </motion.button>
             <p style={s.uploadNote}>Your file stays local and private.</p>
           </div>
@@ -116,9 +120,11 @@ export default function TextbookView({ level }: Props) {
             <motion.button
               whileHover={{ scale: 1.05 }}
               onClick={() => { setPdfUrl(null) }}
-              style={s.changeBtn}
+              className="btn-sweep-sm"
+              style={{ flexDirection: 'column', gap: '2px', padding: '0.4rem 1rem' }}
             >
-              Change PDF
+              <span>CHANGE PDF</span>
+              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>PDFを変更</span>
             </motion.button>
           </div>
           <iframe
@@ -135,7 +141,7 @@ export default function TextbookView({ level }: Props) {
 const s: Record<string, React.CSSProperties> = {
   wrap: { display: 'flex', flexDirection: 'column', gap: '1.25rem' },
   header: {},
-  title: { fontFamily: 'Cormorant Garamond, serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
+  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
   subtitle: { fontSize: '0.78rem', color: 'var(--text-light)', marginTop: '0.25rem' },
   uploadArea: {
     background: 'var(--bg-card)', border: '2px dashed var(--border)',
@@ -145,7 +151,7 @@ const s: Record<string, React.CSSProperties> = {
   },
   uploadIcon: { fontSize: '4rem' },
   uploadTitle: {
-    fontFamily: 'Cormorant Garamond, serif', fontSize: '1.5rem',
+    fontFamily: 'M PLUS U, sans-serif', fontSize: '1.5rem',
     fontWeight: 600, color: 'var(--text-main)',
   },
   uploadDesc: {
@@ -154,7 +160,7 @@ const s: Record<string, React.CSSProperties> = {
   uploadBtn: {
     background: 'var(--ink)', color: 'var(--bg-card)', border: 'none',
     padding: '12px 28px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.95rem', fontWeight: 500,
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.95rem', fontWeight: 500,
     boxShadow: '0 6px 25px rgba(26,14,6,0.2)',
   },
   uploadNote: {
@@ -170,13 +176,13 @@ const s: Record<string, React.CSSProperties> = {
     borderRadius: '12px', border: '1px solid var(--border)',
   },
   pdfLabel: {
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem',
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
     color: 'var(--text-main)', fontWeight: 500,
   },
   changeBtn: {
     background: 'var(--sakura-pale)', border: '1px solid var(--border-sakura)',
     color: 'var(--sakura-dark)', padding: '5px 14px', borderRadius: '20px',
-    cursor: 'pointer', fontFamily: 'DM Sans, sans-serif', fontSize: '0.78rem',
+    cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
   },
   pdfFrame: {
     width: '100%', height: 'calc(100vh - 200px)', border: '1px solid var(--border)',

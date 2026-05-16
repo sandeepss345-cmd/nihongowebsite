@@ -3,6 +3,18 @@ import { motion, AnimatePresence } from 'framer-motion'
 import type { GrammarPoint } from '../types'
 import { Empty } from './Flashcards'
 
+function speakJP(text: string) {
+  if (!window.speechSynthesis) return
+  window.speechSynthesis.cancel()
+  const u = new SpeechSynthesisUtterance(text)
+  u.lang = 'ja-JP'
+  u.rate = 0.85
+  const voices = window.speechSynthesis.getVoices()
+  const jaVoice = voices.find(v => v.lang.startsWith('ja'))
+  if (jaVoice) u.voice = jaVoice
+  window.speechSynthesis.speak(u)
+}
+
 interface Props { grammar: GrammarPoint[]; dark?: boolean }
 
 export default function GrammarView({ grammar, dark }: Props) {
@@ -14,6 +26,10 @@ export default function GrammarView({ grammar, dark }: Props) {
 
   const g = grammar[gIdx]
   const examples = g.examples || []
+  const explanationText =
+    g.explanation?.trim() ||
+    [g.structure, g.meaning].filter(Boolean).join('\n\n').trim() ||
+    ''
 
   return (
     <div style={s.wrap}>
@@ -60,9 +76,11 @@ export default function GrammarView({ grammar, dark }: Props) {
           <motion.button
             whileHover={{ scale: 1.02 }}
             onClick={() => setShowExplanation(!showExplanation)}
-            style={s.explToggle}
+            className="btn-sweep-sm"
+            style={{ marginBottom: '0.8rem', flexDirection: 'column', gap: '2px' }}
           >
-            {showExplanation ? '▲ Hide Explanation' : '▼ Show Explanation'}
+            <span>{showExplanation ? '▲ HIDE' : '▼ DETAILS'}</span>
+            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showExplanation ? '隠す' : '詳細'}</span>
           </motion.button>
 
           <AnimatePresence>
@@ -74,7 +92,7 @@ export default function GrammarView({ grammar, dark }: Props) {
                 transition={{ duration: 0.3 }}
                 style={s.explanation}
               >
-                {g.explanation}
+                {explanationText}
               </motion.div>
             )}
           </AnimatePresence>
@@ -104,24 +122,44 @@ export default function GrammarView({ grammar, dark }: Props) {
             >
               <div style={s.exNum}>例 {String(exIdx + 1).padStart(2, '0')}</div>
               <div style={s.exText}>{examples[exIdx]}</div>
+              <button
+                className="btn-sweep-sm"
+                onClick={() => speakJP(examples[exIdx])}
+                style={{ marginTop: '0.75rem', fontSize: '0.75rem', padding: '0.35rem 1rem', flexDirection: 'column', gap: '2px' }}
+              >
+                <span>🔊 SPEAK</span>
+                <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+              </button>
             </motion.div>
           )}
         </AnimatePresence>
 
         <div style={s.exControls}>
-          <motion.button
-            whileHover={{ x: -3 }} whileTap={{ scale: 0.95 }}
-            onClick={() => setExIdx(i => Math.max(0, i - 1))}
-            style={s.exBtn}
-            disabled={exIdx === 0}
-          >← Previous</motion.button>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '0.2rem' }}>
+            <motion.button
+              whileHover={{ x: -3 }} whileTap={{ scale: 0.95 }}
+              onClick={() => setExIdx(i => Math.max(0, i - 1))}
+              className="btn-sweep-sm"
+              disabled={exIdx === 0}
+              style={{ flexDirection: 'column', gap: '2px' }}
+            >
+              <span>← PREVIOUS</span>
+              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+            </motion.button>
+          </div>
 
-          <motion.button
-            whileHover={{ x: 3 }} whileTap={{ scale: 0.95 }}
-            onClick={() => setExIdx(i => Math.min(examples.length - 1, i + 1))}
-            style={s.exBtnNext}
-            disabled={exIdx >= examples.length - 1}
-          >Next →</motion.button>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '0.2rem' }}>
+            <motion.button
+              whileHover={{ x: 3 }} whileTap={{ scale: 0.95 }}
+              onClick={() => setExIdx(i => Math.min(examples.length - 1, i + 1))}
+              className="btn-sweep-sm"
+              disabled={exIdx >= examples.length - 1}
+              style={{ flexDirection: 'column', gap: '2px' }}
+            >
+              <span>NEXT →</span>
+              <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+            </motion.button>
+          </div>
         </div>
 
         {/* Example dots */}
@@ -146,12 +184,12 @@ export default function GrammarView({ grammar, dark }: Props) {
 const s: Record<string, React.CSSProperties> = {
   wrap: { display: 'flex', flexDirection: 'column', gap: '1.25rem' },
   header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
-  title: { fontFamily: 'Cormorant Garamond, serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
+  title: { fontFamily: 'M PLUS U, sans-serif', fontSize: '1.3rem', fontWeight: 600, color: 'var(--text-main)' },
   counter: { fontFamily: 'Orbitron, sans-serif', fontSize: '0.85rem', fontWeight: 700, color: 'var(--sakura-dark)' },
   pointTabs: { display: 'flex', gap: '0.5rem', flexWrap: 'wrap' },
   pointTab: {
     padding: '6px 14px', borderRadius: '20px', border: '1px solid',
-    cursor: 'pointer', fontFamily: 'DM Sans, sans-serif', fontSize: '0.78rem',
+    cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.78rem',
     fontWeight: 500, background: 'transparent', transition: 'all 0.2s',
   },
   card: {
@@ -159,14 +197,14 @@ const s: Record<string, React.CSSProperties> = {
     borderRadius: '20px', padding: '2rem', boxShadow: 'var(--shadow-card)',
   },
   pattern: {
-    fontFamily: 'Noto Serif JP, serif', fontSize: '1.6rem', fontWeight: 600,
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.6rem', fontWeight: 600,
     color: 'var(--sakura-dark)', marginBottom: '1rem', lineHeight: 1.4,
     padding: '0.75rem 1rem', background: 'var(--sakura-pale)',
     borderRadius: '12px', border: '1px solid var(--border-sakura)',
   },
   explToggle: {
     background: 'none', border: 'none', color: 'var(--text-light)',
-    fontSize: '0.75rem', cursor: 'pointer', fontFamily: 'DM Sans, sans-serif',
+    fontSize: '0.75rem', cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif',
     padding: '4px 0', marginBottom: '0.5rem',
   },
   explanation: {
@@ -192,19 +230,19 @@ const s: Record<string, React.CSSProperties> = {
     marginBottom: '0.6rem',
   },
   exText: {
-    fontFamily: 'Noto Serif JP, serif', fontSize: '1.05rem',
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '1.05rem',
     color: 'var(--text-main)', lineHeight: 1.8,
   },
   exControls: { display: 'flex', justifyContent: 'space-between', gap: '1rem' },
   exBtn: {
     background: 'var(--bg-card)', border: '1px solid var(--border)',
     color: 'var(--text-light)', padding: '8px 20px', borderRadius: '40px',
-    cursor: 'pointer', fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem',
+    cursor: 'pointer', fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
   },
   exBtnNext: {
     background: 'var(--ink)', color: 'var(--bg-card)', border: 'none',
     padding: '8px 24px', borderRadius: '40px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem', fontWeight: 500,
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem', fontWeight: 500,
   },
   exDots: { display: 'flex', gap: '3px', justifyContent: 'center', flexWrap: 'wrap' },
   exDot: { height: '5px', borderRadius: '10px', cursor: 'pointer' },

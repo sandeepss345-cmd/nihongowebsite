@@ -1,0 +1,960 @@
+KANJI STUDY DATA - Extracted from ABK-AOTS DOSOKAI Kanji Workbook
+==================================================================
+
+FORMAT: #ID | Kanji | Meaning | On-yomi | Kun-yomi | Lesson | Vocabulary | Example Sentence
+==================================================================
+
+LESSON 1 - Nature / Geography
+-------------------------------
+001 | 森 | forest, woods | シン | もり | L1
+  Vocab: 森(もり)forest, 森林(しんりん)forest
+  Example (On): 森林の 空気は、気持ちが いいです。
+  Example (Kun): 森へ 薬になる草を 取りに行きます。
+
+002 | 林 | wood, grove | リン | はやし | L1
+  Vocab: 林(はやし)woods, 森林(しんりん)forest, 小林(こばやし)a Japanese surname
+  Example (On): 森林の 空気は、気持ちが いいです。
+  Example (Kun): 林(はやし) — woods
+
+003 | 海 | sea | カイ | うみ | L1
+  Vocab: 海(うみ)sea, 海水(かいすい)sea water
+  Example (On/Kun): 窓からは 海が よく 見える。
+
+004 | 洋 | sea, western style | ヨウ | — | L1
+  Vocab: 洋風(ようふう)western style, 洋服(ようふく)western clothes
+  Example: 日本の 女性は 洋服が 好きです。
+
+005 | 湖 | lake | コ | みずうみ | L1
+  Vocab: 湖(みずうみ)lake
+  Example: 琵琶湖は 日本で 一番大きい 湖です。
+
+006 | 池 | pond | チ | いけ | L1
+  Vocab: 池(いけ)pond, 電池(でんち)battery
+  Example (Kun): 池に ハスの花が 咲いています。大きくて きれいです。
+
+007 | 谷 | valley | — | たに | L1
+  Vocab: 谷(たに)valley
+  Example (Kun): 谷に流れている 水は冷たくて きれいです。
+
+008 | 田 | rice field | デン | た | L1
+  Vocab: 田(た)a rice field
+  Example: 田に 水を 入れます。
+
+009 | 産 | produce, to be born | サン/ザン | うまれる | L1
+  Vocab: 産まれる(うまれる)to be born, 生産(せいさん)to produce, 産業(さんぎょう)industry
+  Example (On): その工場は バイクを 月に800台 生産する。
+  Example (Kun): 産まれる(うまれる) — to be born
+
+010 | 地 | ground, earth | チ/ジ | — | L1
+  Vocab: 地図(ちず)a map, 地下(ちか)underground, 地震(じしん)an earthquake
+  Example: この 世界地図を かべに はりましょう。
+
+011 | 鉄 | iron | テツ | — | L1
+  Vocab: 鉄(てつ)iron, 鉄道(てつどう)railroad, 地下鉄(ちかてつ)underground train
+  Example: 毎朝、地下鉄で 会社に 行きます。
+
+012 | 物 | thing | ブツ/モツ | もの | L1
+  Vocab: 食べ物(たべもの)food, 飲み物(のみもの)drink, 動物(どうぶつ)animal, 荷物(にもつ)luggage
+  Example: アパートでは 動物は 飼えない ことが多いです。
+
+==================================================================
+LESSON 2 - Animals
+-------------------------------
+013 | 鳥 | bird | チョウ | とり | L2
+  Vocab: 鳥(とり)a bird
+  Example: 鳥は 冬になると 南へ 飛んで行く。
+
+014 | 牛 | cow, ox, cattle | ギュウ | うし | L2
+  Vocab: 牛(うし)cow, 牛肉(ぎゅうにく)beef, 牛乳(ぎゅうにゅう)milk
+  Example: インドで、牛は 神様と 同じです。
+
+015 | 馬 | horse | バ | うま | L2
+  Vocab: 馬(うま)horse
+  Example: 昔は 馬で 人や荷物を 運びました。
+
+016 | 犬 | dog | ケン | いぬ | L2
+  Vocab: 犬(いぬ)dog, 子犬(こいぬ)small dog
+  Example: 日本では 犬を 飼っている 人が 多い。
+
+017 | 虫 | insect | チュウ | むし | L2
+  Vocab: 虫(むし)insect, 虫歯(むしば)bad teeth
+  Example: 子供のころ 夏休みに 虫を たくさん 取りました。
+
+018 | 鳴 | cry, ring | メイ | なく/なる/ならす | L2
+  Vocab: 鳴く(なく)to sing (bird), 鳴き声(なきごえ)cry of an animal, 鳴る(なる)ring
+  Example: 日本では 春に うぐいすの きれいな 鳴き声が 聞けます。
+
+019 | 羽 | feather | ウ | はね | L2
+  Vocab: 羽(はね)feather
+  Example (Kun): はとの 羽が 美しいです。
+
+020 | 毛 | hair, wool | モウ | け | L2
+  Vocab: 毛糸(けいと)wool, 毛布(もうふ)blanket
+  Example: 祖母は 毛糸のセーターを 着ています。
+
+021 | 服 | clothes, dress | フク | — | L2
+  Vocab: 洋服(ようふく)clothes, 和服(わふく)Japanese clothes
+  Example: 日本のそう式では 黒い服を 着ます。
+
+022 | 部 | department, part, section, club | ブ | — | L2
+  Vocab: 全部(ぜんぶ)all, 部長(ぶちょう)head of a department, 部下(ぶか)subordinate, 部屋(へや)room
+  Example: 部長は 部下に 優しいです。
+
+023 | 品 | goods | ヒン | しな | L2
+  Vocab: 品物(しなもの)goods, 食品(しょくひん)food stuff/groceries, 製品(せいひん)product
+  Example: この スーパーは 品物が いいので 有名です。
+
+024 | 質 | quality, question | シツ/シチ | — | L2
+  Vocab: 質問(しつもん)question
+  Example: その事故について 彼に 質問をしました。
+
+==================================================================
+LESSON 3 - Weather / Colors
+-------------------------------
+025 | 雲 | cloud | ウン | くも | L3
+  Vocab: 雲(くも)cloud
+  Example: 夕方になって 少し 雲が 出てきました。
+
+026 | 雪 | snow | セツ | ゆき | L3
+  Vocab: 雪(ゆき)snow, 大雪(おおゆき)heavy snow
+  Example: 今日は 朝から 雪が 降っています。
+
+027 | 晴 | fine weather | セイ | はれる/はらす | L3
+  Vocab: 晴れる(はれる)to be sunny, 晴れ(はれ)fine weather, 晴天(せいてん)fine weather
+  Example: 晴れている間に 洗濯しなければなりません。
+
+028 | 風 | wind, style | フウ | かぜ | L3
+  Vocab: 風(かぜ)wind, 台風(たいふう)typhoon, 風邪(かぜ)cold
+  Example: 台風で 庭の 木が 折れました。
+
+029 | 星 | star | セイ | ほし | L3
+  Vocab: 星(ほし)star
+  Example: きのう見た星は、大きくて きれいでした。
+
+030 | 光 | light | コウ | ひかる/ひかり | L3
+  Vocab: 光る(ひかる)to shine, 光(ひかり)light, 観光(かんこう)sightseeing
+  Example: 月の光が 部屋の 中に 入ってきました。
+
+031 | 色 | color | ショク/シキ/ジキ | いろ | L3
+  Vocab: 色(いろ)color, 茶色(ちゃいろ)brown
+  Example: 結婚式の日に、いろいろな 色や デザインの 服を 見るのが 楽しみです。
+
+032 | 黒 | black | コク | くろ/くろい | L3
+  Vocab: 黒(くろ)black, 黒い(くろい)black
+  Example: 小林さんは 赤いセーターを 着て、黒いスカートを はいています。
+
+033 | 赤 | red | セキ | あか/あかい | L3
+  Vocab: 赤(あか)red, 赤い(あかい)red, 赤ちゃん(あかちゃん)baby
+  Example: 田中さんの赤ちゃんは 先週 生まれました。
+
+034 | 青 | blue | セイ | あお/あおい | L3
+  Vocab: 青(あお)blue, 青い(あおい)blue
+  Example: 日本の 交通信号は 赤と 黄と 青です。
+
+035 | 黄 | yellow | オウ/コウ | き | L3
+  Vocab: 黄色(きいろ)yellow, 黄色い(きいろい)yellow
+  Example: 日本の 交通信号は 赤と 黄と 青です。
+
+036 | 緑 | green | リョク | みどり | L3
+  Vocab: 緑(みどり)green, 緑色(みどりいろ)green
+  Example: 緑色は 君に とても 似合う。
+
+==================================================================
+LESSON 4 - Family / Home
+-------------------------------
+037 | 家 | house | カ/ケ | いえ/や | L4
+  Vocab: 家(いえ)house, 家族(かぞく)family, 家賃(やちん)house rent
+  Example: 近くに 姉の 家が あります。
+
+038 | 族 | family, tribe | ゾク | — | L4
+  Vocab: 家族(かぞく)family
+  Example: 私は 家族と 日光に 行きます。
+
+039 | 内 | inside, house | ナイ | うち | L4
+  Vocab: 内(うち)inside, 家内(かない)wife, 以内(いない)within
+  Example: 私の家族は 3人で 家内と 男の子が 1人 います。
+
+040 | 兄 | elder brother | キョウ | あに | L4
+  Vocab: 兄(あに)elder brother, お兄さん(おにいさん)someone else's elder brother, 兄弟(きょうだい)brother and sister
+  Example: 山田さんのお兄さんは 中学校の 先生です。
+
+041 | 弟 | younger brother | テイ/ダイ | おとうと | L4
+  Vocab: 弟(おとうと)younger brother, 兄弟(きょうだい)brother and sister
+  Example: 私の 兄弟は 2人です。
+
+042 | 姉 | elder sister | シ | あね | L4
+  Vocab: 姉(あね)elder sister, お姉さん(おねえさん)someone else's elder sister
+  Example: 姉は 結婚して 外国に 住んでいます。
+
+043 | 妹 | younger sister | マイ | いもうと | L4
+  Vocab: 妹(いもうと)younger sister
+  Example: 妹は 時計を 集めて います。
+
+044 | 主 | chief, main | シュ | ぬし/おも | L4
+  Vocab: 主人(しゅじん)husband, master
+  Example: 主人は 今日 遅く 帰ります。
+
+045 | 妻 | wife | サイ | つま | L4
+  Vocab: 妻(つま)wife
+  Example: 妻は 図書館で 働いています。
+
+046 | 奥 | inner part, inside, interior | オウ | おく | L4
+  Vocab: 奥(おく)inside, 奥さん(おくさん)someone else's wife
+  Example: 田中さんの 奥さんは 銀行員です。
+
+047 | 親 | parent, relationship | シン | おや/したしい | L4
+  Vocab: 親しい(したしい)close/intimate, 親切(しんせつ)kind, 親友(しんゆう)close friend
+  Example: 山田さんは とても 親切な人です。
+
+048 | 祖 | ancestor | ソ | — | L4
+  Vocab: 祖母(そぼ)grandmother, 祖父(そふ)grandfather
+  Example: 祖母に 旅行の 写真を 送りました。
+
+==================================================================
+LESSON 5 - Places / Geography (Administrative)
+-------------------------------
+049 | 京 | capital | キョウ/ケイ | — | L4
+  Vocab: 京都(きょうと)Kyoto, 東京(とうきょう)Tokyo
+  Example: 新幹線で 京都へ 行きました。
+
+050 | 都 | capital, big city, Tokyo | ト/ツ | みやこ | L4
+  Vocab: 都市(とし)city, 首都(しゅと)capital, 都合(つごう)convenience
+  Example: 日本の 首都は 東京で ある。
+
+051 | 府 | prefecture, administrative | フ | — | L4
+  Vocab: 政府(せいふ)government
+  Example: 兄が 政府の 仕事を している。
+
+052 | 県 | prefecture | ケン | — | L5
+  Vocab: 県庁(けんちょう)prefectural government, 青森県(あおもりけん)Aomori prefecture
+  Example: 青森県は 日本の 北にあり、とても 寒いです。
+
+053 | 市 | city, market | シ | いち | L5
+  Vocab: 市民(しみん)citizen, 市役所(しやくしょ)city council office
+  Example: 書類を 出しに 市役所へ 行きました。
+
+054 | 区 | section, ward | ク | — | L5
+  Vocab: 地区(ちく)district
+  Example: 町は 工場地区と 住宅地区に 分けられた。
+
+055 | 町 | town | チョウ | まち | L5
+  Vocab: 町(まち)town
+  Example: 駅に 町の 地図が はってあります。
+
+056 | 村 | village | ソン | むら | L5
+  Vocab: 村(むら)village
+  Example: 天気がいい日に、隣の村まで 野菜を 買いに行こうと 思っています。
+
+057 | 住 | dwell, to reside | ジュウ | すむ/すまい | L5
+  Vocab: 住む(すむ)live, 住所(じゅうしょ)address, 住まい(すまい)house
+  Example: 今、住んでいる アパートは 古いです。
+
+058 | 所 | place | ショ | ところ | L5
+  Vocab: 所(ところ)place, 住所(じゅうしょ)an address, 近所(きんじょ)neighborhood
+  Example: ここに 名前と 住所を 書いてください。
+
+059 | 宅 | house, home, residence | タク | — | L5
+  Vocab: お宅(おたく)someone else's house, 自宅(じたく)one's own house
+  Example: お宅の 電話番号を 教えてください。
+
+060 | 政 | administration | セイ | — | L5
+  Vocab: 政治(せいじ)politics, 政府(せいふ)government
+  Example: 国の 経済が 悪くなったのは、政府の せいです。
+
+061 | 公 | public, official | コウ | — | L5
+  Vocab: 公園(こうえん)park, 公務員(こうむいん)civil servant
+  Example: 公園の 中に 噴水が あります。
+
+062 | 園 | garden | エン | — | L5
+  Vocab: 公園(こうえん)park, 動物園(どうぶつえん)zoo
+  Example: 小学校のときに、遠足で 動物園へ 行きました。
+
+063 | 治 | govern, cure | ジ/チ | なおる/なおす | L5
+  Vocab: 治る(なおる)to be cured, 治す(なおす)to cure, 政治(せいじ)politics
+  Example: けがを 早く治して、またスポーツを がんばりたいです。
+
+064 | 銀 | silver | ギン | — | L5
+  Vocab: 銀(ぎん)silver, 銀行(ぎんこう)bank, 銀行員(ぎんこういん)bank employee
+  Example: 銀行へ 行って、3時に 帰りました。
+
+065 | 屋 | roof, shop, house | オク | や | L5
+  Vocab: 屋根(やね)roof, 屋上(おくじょう)rooftop, 花屋(はなや)flower shop, 部屋(へや)room
+  Example: 屋根の上に 鳩が たくさん 止まっています。
+
+066 | 図 | diagram, devise | ズ/ト | — | L5
+  Vocab: 図(ず)drawing/diagram, 地図(ちず)map, 図書(としょ)books
+  Example: 親切な人に 道の地図を 書いてもらいました。
+
+067 | 館 | mansion | カン | — | L5
+  Vocab: 図書館(としょかん)library, 旅館(りょかん)inn, 大使館(たいしかん)embassy
+  Example: 日本大使館は どこに ありますか。
+
+068 | 堂 | building | ドウ | — | L5
+  Vocab: 食堂(しょくどう)dining room
+  Example: 昼ご飯は いつも学校の 食堂で 食べます。
+
+069 | 室 | room | シツ | — | L5
+  Vocab: 会議室(かいぎしつ)meeting room, 教室(きょうしつ)classroom
+  Example: 教室で ビデオを 見ました。
+
+070 | 寺 | temple | ジ | てら | L5
+  Vocab: 寺(てら)temple
+  Example: 昔は お寺の 近くに 高い 木があった。
+
+071 | 客 | guest, customer | キャク | — | L5
+  Vocab: 客(きゃく)guest, 乗客(じょうきゃく)passenger
+  Example: 新幹線は 乗客で いっぱいだった。
+
+072 | 様 | appearance, Mr/Mrs | ヨウ | さま | L5
+  Vocab: 奥様(おくさま)someone else's wife, 様子(ようす)appearance, 皆様(みなさま)ladies and gentlemen
+  Example: 山田さんの奥様は 働いていらっしゃいます。
+
+==================================================================
+LESSON 7 - Medical
+-------------------------------
+073 | 医 | medical, doctor | イ | — | L7
+  Vocab: 医師(いし)doctor, 医学(いがく)medicine
+  Example: 彼の 仕事は 医師です。
+
+074 | 者 | person | シャ | もの | L7
+  Vocab: 若者(わかもの)young person, 医者(いしゃ)doctor
+  Example: 日本の 若者の 人口は 減っています。
+
+075 | 薬 | medicine | ヤク | くすり | L7
+  Vocab: 薬(くすり)medicine, 薬屋(くすりや)pharmacy
+  Example: 風邪を ひきました。1日に3回 薬を 飲みます。
+
+076 | 病 | sick | ビョウ | — | L7
+  Vocab: 病気(びょうき)sickness, 病院(びょういん)hospital
+  Example: 祖父は 病院が きらいです。
+
+077 | 院 | institutional building | イン | — | L7
+  Vocab: 病院(びょういん)hospital
+  Example: 母は体の 調子が悪いので、病院に 行きました。
+
+078 | 体 | body | タイ | からだ | L7
+  Vocab: 体(からだ)body
+  Example: 子供たちは 体が 大きくて 元気です。
+
+==================================================================
+LESSON 8 - World / Writing
+-------------------------------
+079 | 力 | power, force, ability | リョク | ちから | L8
+  Vocab: 力(ちから)power
+  Example: 男は 女より 力が あります。
+
+080 | 頭 | head | トウ/ズ | あたま | L8
+  Vocab: 頭(あたま)head
+  Example: あの人は 中学時代は とても 頭がよかったです。
+
+081 | 顔 | face | ガン | かお | L8
+  Vocab: 顔(かお)face
+  Example: その人の 顔を 忘れて しまいました。
+
+085 | 世 | world, century, generation | セ/セイ | よ | L8
+  Vocab: 世話(せわ)to take care of, 世界(せかい)world
+  Example: 小さい子の 世話をするのは 大変でしょう。
+
+086 | 界 | world | カイ | — | L8
+  Vocab: 世界(せかい)world
+  Example: 船で 世界 一周するのが 夢です。
+
+087 | 文 | writing, letter, sentence | ブン/モン | ふみ | L8
+  Vocab: 文(ぶん)sentence, 文法(ぶんほう)grammar, 文学(ぶんがく)literature, 文化(ぶんか)culture
+  Example: 日本語の 文法を 覚えるのは 難しいです。
+
+==================================================================
+LESSON 9 - Mind / Change
+-------------------------------
+082 | 血 | blood | ケツ | ち | L9
+  Vocab: 血(ち)blood
+  Example: 傷から 血が 出てきた。
+
+083 | 声 | voice | セイ | こえ | L9
+  Vocab: 声(こえ)voice
+  Example: すみませんが、もっと 大きい 声で 話してください。
+
+084 | 心 | heart | シン | こころ | L9
+  Vocab: 心(こころ)heart, 心配(しんぱい)anxiety, 安心(あんしん)be relieved
+  Example: 母の 病気が 治って 安心しました。
+
+088 | 思 | think, memory | シ | おもう | L9
+  Vocab: 思う(おもう)to think, 思い出(おもいで)a memory, 思い出す(おもいだす)recall/remember
+  Example: 写真を 見て 中学校 時代の ことを 思い出しました。
+
+089 | 考 | think | コウ | かんがえる | L9
+  Vocab: 考える(かんがえる)to think about/take into consideration
+  Example: よく 考えてから 電話します。
+
+088 | 化 | change | カ/ケ | ばける/ばかす | L9
+  Vocab: 化学(かがく)chemistry, 文化(ぶんか)culture
+  Example: 日本の 文化について 勉強したいです。
+
+089 | 進 | proceed, advance | シン | すすむ/すすめる | L9
+  Vocab: 進む(すすむ)to advance/go forward, 進める(すすめる)to advance
+  Example: このビルの工事は あまり 進んでいません。
+
+090 | 代 | substitution, period, fee | ダイ/タイ | かわる/かえる | L9
+  Vocab: 代わる(かわる)to substitute for, 時代(じだい)times/era/period
+  Example: 彼の 考え方は 時代に おくれています。
+
+==================================================================
+LESSON 10 - Travel / Music / Transport
+-------------------------------
+091 | 旅 | travel | リョ | たび | L10
+  Vocab: 旅(たび)travel, 旅行(りょこう)travel, 旅館(りょかん)inn
+  Example: 明日から 旅行するので、今 用意しています。
+
+092 | 音 | sound | オン/イン | おと | L10
+  Vocab: 音(おと)sound, 音楽(おんがく)music
+  Example: I-podは 音が いいですね。
+
+093 | 楽 | music, pleasure | ガク/ラク | たのしい/たのしむ | L10
+  Vocab: 楽しい(たのしい)pleasant, 音楽(おんがく)music, 楽(らく)easy
+  Example: 暇なとき よく音楽を 聞きます。
+
+094 | 歌 | song | カ | うた/うたう | L10
+  Vocab: 歌(うた)song, 歌う(うたう)to sing
+  Example: 彼女の 趣味は、歌を 歌うことです。
+
+095 | 特 | special | トク/トッ | — | L10
+  Vocab: 特に(とくに)specially, 特別な(とくべつな)special
+  Example: 日本語の 特別な 研修に 出席します。
+
+096 | 別 | separate | ベツ | わかれる | L10
+  Vocab: 別れる(わかれる)to be divided/separate, 別(べつ)different, 特別な(とくべつな)special
+  Example: 友達と あの交差点で 別れました。
+
+100 | 交 | cross, exchange | コウ | まじわる | L10
+  Vocab: 交差点(こうさてん)cross road
+  Example: 交差点で 事故が あって 遅れました。
+
+101 | 通 | pass, commute | ツウ | とおる/かよう | L10
+  Vocab: 通る(とおる)to pass, 通り(とおり)street, 通う(かよう)to commute
+  Example: 交通が 便利な所に 住みたいです。
+
+102 | 運 | carry, fate | ウン | はこぶ | L10
+  Vocab: 運ぶ(はこぶ)to carry, 運(うん)luck, 運動(うんどう)exercise
+  Example: 健康のために 何か 運動を しましょう。
+
+103 | 転 | roll, turn | テン | ころぶ/ころがる | L10
+  Vocab: 転ぶ(ころぶ)to tumble/fall, 転勤(てんきん)transfer, 自転車(じてんしゃ)bicycle, 運転する(うんてんする)to drive
+  Example: 兄は 車の 運転が 好きです。
+
+104 | 持 | hold | ジ | もつ | L10
+  Vocab: 持つ(もつ)to hold/carry, 持っている(もっている)to have, 気持ち(きもち)feeling
+  Example: 私は 電子辞書を 持っています。
+
+105 | 待 | wait | タイ | まつ | L10
+  Vocab: 待つ(まつ)to wait
+  Example: 駅で 1時間も 待ちましたが、友達は 来ませんでした。
+
+109 | 朝 | morning | チョウ | あさ | L10
+  Vocab: 朝(あさ)morning, 毎朝(まいあさ)every morning, 朝食(ちょうしょく)breakfast
+  Example: 朝 果物を 食べると、健康に いいです。
+
+110 | 昼 | noon, daytime | チュウ | ひる | L10
+  Vocab: 昼(ひる)day time, 昼休み(ひるやすみ)lunch hour
+  Example: 昼休みは 12時から 1時までです。
+
+111 | 晩 | night | バン | — | L10
+  Vocab: 晩(ばん)evening, 今晩(こんばん)this evening
+  Example: 今晩 7時に 食事を しましょう。
+
+==================================================================
+LESSON 11 - Food / Time / Numbers
+-------------------------------
+106 | 台 | stand, table | ダイ/タイ | — | L11
+  Vocab: 台所(だいどころ)kitchen, 台風(たいふう)typhoon, 〜台(〜だい)counter for machines/cars
+  Example: 病院の駐車場に 車が5台 止まっています。
+
+107 | 引 | draw, pull | イン | ひく/ひける | L11
+  Vocab: 引く(ひく)to draw/to pull
+  Example: おばあさんか孫の 手を引いて 歩いています。
+
+108 | 方 | direction, way, means | ホウ/ボウ | かた | L11
+  Vocab: 〜方(〜かた)way of〜, 使い方(つかいかた)way of using, 夕方(ゆうがた)evening, 方法(ほうほう)method
+  Example: このパソコンは 使い方が 簡単です。
+
+112 | 料 | fee, fare, materials | リョウ | — | L11
+  Vocab: 料金(りょうきん)charge, 資料(しりょう)material for work, 料理(りょうり)cooking
+  Example: 母は 料理が 上手です。
+
+113 | 理 | reason, logic | リ | — | L11
+  Vocab: 理由(りゆう)reason, 料理(りょうり)cooking, 整理(せいり)to sort
+  Example: 田中さんは 整理が 上手です。
+
+114 | 肉 | flesh, meat | ニク | — | L11
+  Vocab: 肉(にく)meat, 牛肉(ぎゅうにく)beef
+  Example: 肉より 野菜を 多く 食べます。
+
+115 | 野 | field, wild | ヤ | の | L11
+  Vocab: 野菜(やさい)vegetable
+  Example: 肉や魚と いっしょに 野菜も 食べなければなりません。
+
+116 | 菜 | vegetable, greens | サイ | な | L11
+  Vocab: 野菜(やさい)vegetable
+  Example: いろいろな 種類の 野菜を 食べましょう。
+
+117 | 米 | rice, america | ベイ/マイ | こめ | L11
+  Vocab: 米(こめ)rice
+  Example: 日本の お米は おいしいです。
+
+117 | 夕 | evening | セキ | ゆう | L11
+  Vocab: 夕食(ゆうしょく)evening meal, 夕方(ゆうがた)evening, 七夕(たなばた)star festival
+  Example: 夕食は 家族全員で 食べました。
+
+118 | 夜 | night | ヤ | よ/よる | L11
+  Vocab: 夜中(よなか)in the middle of the night, 今夜(こんや)tonight, 夜(よる)night
+  Example: これは、夜 寝る 前に 飲む 薬です。
+
+119 | 曜 | day of the week | ヨウ | — | L11
+  Vocab: 曜日(ようび)days of the week, 日曜日(にちようび)Sunday, 何曜日(なんようび)what day
+  Example: 何曜日に 教会に 行きますか。
+
+120 | 度 | degree, frequency | ド | たび | L11
+  Vocab: 温度(おんど)temperature, 今度(こんど)this time/next time, 一度(いちど)once
+  Example: 私は 一度も 富士山に 登った ことが ありません。
+
+121 | 合 | suit, combine | ゴウ | あう/あわせる | L11
+  Vocab: 合う(あう)to fit/to suit, 合わせる(あわせる)match/combine, 試合(しあい)match, 都合(つごう)convenience
+  Example: 私たちは 両手を 合わせて 祈ります。
+
+122 | 計 | plot, plan, scheme, measure | ケイ | はかる/はからう | L11
+  Vocab: 計る(はかる)to measure, 時計(とけい)clock, 計画(けいかく)plan
+  Example: これは 父に もらった 古い 時計です。
+
+123 | 去 | past, leave | キョ/コ | さる | L11
+  Vocab: 去年(きょねん)last year
+  Example: グナさんは 去年 日本に 行きました。
+
+124 | 以 | in view of, by means of | イ | — | L11
+  Vocab: 以上(いじょう)the above/or more, 以下(いか)the below/or less, 以内(いない)within, 以外(いがい)except
+  Example: 熱が 37度 以上ある ときは、薬を 飲んだ ほうが いいです。
+
+125 | 回 | turn, to round | カイ | まわる/まわす | L11
+  Vocab: 回る(まわる)to turn, 〜回(〜かい)counter for frequency, 一回(いっかい)once
+  Example: レバーを 上げると、モーターが 回ります。
+
+127 | 飯 | cooked rice, meal, food | ハン | めし | L11
+  Vocab: ご飯(ごはん)cooked rice, 朝ご飯(あさごはん)breakfast
+  Example: 8時に 朝ご飯を 食べました。
+
+128 | 茶 | tea | チャ | — | L11
+  Vocab: お茶(おちゃ)(green) tea, 紅茶(こうちゃ)tea, 茶わん(ちゃわん)(rice) bowl
+  Example: お茶を たてて いただけますか。
+
+129 | 酒 | wine, liquor | シュ | さけ/さか | L11
+  Vocab: 酒(さけ)alcohol, 日本酒(にほんしゅ)Japanese sake
+  Example: 日本酒は 米から 作られます。
+
+==================================================================
+LESSON 12 - Work / Business
+-------------------------------
+126 | 映 | reflect, project | エイ | うつる/うつす | L12
+  Vocab: 映る(うつる)to be reflected, 映画(えいが)film
+  Example: その 映画を もう一度 見たいです。
+
+127 | 画 | picture, stroke | ガ/カク | — | L12
+  Vocab: 映画(えいが)film, 計画(けいかく)plan, 絵画(かいが)picture
+  Example: 日本の 映画は インドでも 見られます。
+
+128 | 写 | copy | シャ | うつる/うつす | L12
+  Vocab: 写る(うつる)to be reflected, 写真(しゃしん)photograph, 写す(うつす)to duplicate/photograph
+  Example: これは デジタル カメラで 写しました。
+
+130 | 使 | use | シ | つかう | L12
+  Vocab: 使う(つかう)to use, 大使館(たいしかん)embassy
+  Example: 外国人登録に 大使館へ 行きました。
+
+131 | 用 | use, errand | ヨウ | もちいる | L12
+  Vocab: 用(よう)business/something to do, 用事(ようじ)errand, 使用(しよう)usage
+  Example: このコピー機は、「使用禁止」と 書いてあります。
+
+132 | 知 | know, intelligence | チ | しる | L12
+  Vocab: 知る(しる)to learn/to know
+  Example: どこで 歓迎会を するか 知っていますか。
+
+133 | 仕 | serve, work | シ | つかえる | L12
+  Vocab: 仕事(しごと)work
+  Example: 会社は 有名ですが、仕事は あまり おもしろくないです。
+
+134 | 事 | matter, incident, circumstances | ジ | こと | L12
+  Vocab: 事(こと)matter, 仕事(しごと)work, 行事(ぎょうじ)event, 事故(じこ)accident
+  Example: すみません。交差点で 交通事故があり、バスが 止まっておくれました。
+
+135 | 働 | to work, to operate | ドウ | はたらく | L12
+  Vocab: 働く(はたらく)to work
+  Example: 父と 兄は 銀行で 働いています。
+
+136 | 工 | manufacture, construction | コウ/ク | — | L12
+  Vocab: 工場(こうじょう)factory, 工事(こうじ)construction
+  Example: この辺は 車の工場が たくさん あります。
+
+137 | 場 | place, scene | ジョウ | ば | L12
+  Vocab: 場所(ばしょ)place, 駐車場(ちゅうしゃじょう)car park, 工場(こうじょう)factory
+  Example: その 駐車場は 無料です。
+
+138 | 員 | member, employee | イン | — | L12
+  Vocab: 社員(しゃいん)company staff, 公務員(こうむいん)civil servant, 係員(かかりいん)person in charge
+  Example: 姉は 会社員で、父は 公務員です。
+
+139 | 作 | make, produce | サク/サ | つくる | L12
+  Vocab: 作る(つくる)to make, 作文(さくぶん)composition
+  Example: きのう 家で カレーを 作りました。
+
+140 | 業 | work, business | ギョウ | わざ | L12
+  Vocab: 作業(さぎょう)work, 授業(じゅぎょう)class/lesson, 工業(こうぎょう)industry
+  Example: これから 作業が 始まります。
+
+141 | 真 | genuine, truth, fact | シン | ま | L12
+  Vocab: 真ん中(まんなか)middle/center, 写真(しゃしん)photograph
+  Example: 父は 写真を 撮るのが 趣味です。
+
+==================================================================
+LESSON 13 - Transportation
+-------------------------------
+142 | 乗 | ride | ジョウ | のる/のせる | L13
+  Vocab: 乗る(のる)to get on (train/plane/bus/ship), 乗せる(のせる)to load, 乗り物(のりもの)vehicle
+  Example: 日本へ 行ったとき 初めて 新幹線に 乗りました。
+
+143 | 降 | descent | コウ | おりる/ふる | L13
+  Vocab: 降りる(おりる)to get off, 降る(ふる)to fall (rain/snow)
+  Example: 東京駅から 新幹線に 乗って、新大阪で 降りました。
+
+144 | 発 | issue, start | ハツ | — | L13
+  Vocab: 出発(しゅっぱつ)departure
+  Example: このバスは 8時10分に 出発します。
+
+==================================================================
+LESSON 14 - Actions / Verbs
+-------------------------------
+145 | 止 | stop | シ | とまる/とめる | L14
+  Vocab: 止まる(とまる)to stop, 止める(とめる)to stop, 中止(ちゅうし)suspension, 禁止(きんし)prohibited
+  Example: スーパーの 駐車場に 車を 止めました。
+
+146 | 泳 | swim | エイ | およぐ | L14
+  Vocab: 泳ぐ(およぐ)to swim, 水泳(すいえい)swimming
+  Example: 弟は 水泳 クラブに 入りました。
+
+147 | 送 | send | ソウ | おくる | L14
+  Vocab: 送る(おくる)to send
+  Example: 今朝、会社に ファクスを 送りました。
+
+148 | 着 | reach, arrive, put on | チャク | きる/つく | L14
+  Vocab: 着る(きる)to put on, 着く(つく)to arrive, 到着(とうちゃく)arrival
+  Example: 日本人でも 着物を 着るのは 難しいです。
+
+149 | 走 | run | ソウ | はしる | L14
+  Vocab: 走る(はしる)to run
+  Example: 時間が ありませんから、走りましょう。
+
+150 | 歩 | walk | ホ | あるく | L14
+  Vocab: 歩く(あるく)to walk, 散歩(さんぽ)walk
+  Example: 私は 毎日 歩いて 学校へ 行きます。
+
+151 | 帰 | return, to go home | キ | かえる/かえす | L14
+  Vocab: 帰る(かえる)to go back, 帰す(かえす)to send back, 帰国(きこく)returning to one's country
+  Example: 帰国する 日は、来週の 日曜日です。
+
+152 | 集 | collect, assemble | シュウ | あつまる/あつめる | L14
+  Vocab: 集まる(あつまる)to gather, 集める(あつめる)to collect, 集合(しゅうごう)assembling/gathering
+  Example: 私の趣味は、切手を 集めることです。
+
+153 | 洗 | wash | セン | あらう | L14
+  Vocab: 洗う(あらう)to wash, 洗濯(せんたく)washing, お手洗い(おてあらい)toilet, 洗濯機(せんたくき)washing machine
+  Example: うちに帰ったら、きれいに 手を 洗いましょう。
+
+154 | 開 | open | カイ | ひらく/あく/あける | L14
+  Vocab: 開く(ひらく)to open, 開く(あく)to open (e.g. doors), 開ける(あける)to become opened up
+  Example: 家の 部屋の 窓を 開けました。
+
+155 | 閉 | close | ヘイ | とじる/しめる/しまる | L14
+  Vocab: 閉じる(とじる)to close (e.g. book/eye), 閉める(しめる)to close, 閉まる(しまる)to be closed
+  Example: 窓と ドアを 閉めてください。
+
+156 | 貸 | lend, rent | タイ | かす | L14
+  Vocab: 貸す(かす)to lend
+  Example: すみませんが、傘を 貸して いただけませんか。
+
+157 | 借 | borrow, rent | シャク | かりる | L14
+  Vocab: 借りる(かりる)to borrow
+  Example: 図書館で 本を 借りる とき、何が 要りますか。
+
+158 | 始 | begin, start | シ | はじめる/はじまる | L14
+  Vocab: 始める(はじめる)to start/to begin, 始まる(はじまる)to begin
+  Example: 日本語の 授業を 始めます。
+
+159 | 終 | end | シュウ | おわる/おえる | L14
+  Vocab: 終わる(おわる)to finish, 終える(おえる)to finish, 終わり(おわり)the end
+  Example: 楽しい 夏休みが 終わりました。
+
+160 | 切 | cut, end | セツ/サイ | きる/きれる | L14
+  Vocab: 切る(きる)to cut, 切れる(きれる)to break, 親切(しんせつ)kind, 大切(たいせつ)important
+  Example: その 店の 人たちは とても 親切です。
+
+161 | 売 | sell | バイ | うる/うれる | L14
+  Vocab: 売る(うる)to sell, 売れる(うれる)to be sold, 売り場(うりば)sales counter
+  Example: あの店で 売っている カバンは 安いです。
+
+162 | 死 | die | シ | しぬ | L14
+  Vocab: 死ぬ(しぬ)to die
+  Example: 去年、ペットの 犬が 死んでしまいました。
+
+163 | 急 | quick, hurry | キュウ | いそぐ | L14
+  Vocab: 急ぐ(いそぐ)to hurry, 救急車(きゅうきゅうしゃ)ambulance, 急に(きゅうに)suddenly
+  Example: 急に 円が 高く なりました。
+
+164 | 動 | move | ドウ | うごく/うごかす | L14
+  Vocab: 動く(うごく)to move, 動物園(どうぶつえん)zoo, 動作(どうき)action, 活動(かつどう)activity
+  Example: 日曜日に 子供と 動物園に 行きました。
+
+165 | 起 | rise, occur | キ | おきる/おこる/おこす | L14
+  Vocab: 起きる(おきる)to get up, 起こす(おこす)to wake someone, 起こる(おこる)to happen
+  Example: 母は いつも 兄を 起こします。
+
+==================================================================
+LESSON 15 - Education
+-------------------------------
+166 | 勉 | effort, hard work | ベン | — | L15
+  Vocab: 勉強(べんきょう)study
+  Example: 日本語を よく 勉強して ください。
+
+167 | 強 | force, strong | キョウ | つよい | L15
+  Vocab: 強い(つよい)strong, 勉強(べんきょう)study
+  Example: あの 人は 力が 強いです。
+
+168 | 教 | educate, teach, religion | キョウ | おしえる | L15
+  Vocab: 教える(おしえる)to teach, 教室(きょうしつ)classroom, 教育(きょういく)education
+  Example: 教室に 世界地図が はって あります。
+
+169 | 練 | practice, to train | レン | ねる | L15
+  Vocab: 練習(れんしゅう)practice, 訓練(くんれん)training
+  Example: 息子は毎日 バスケットの練習を しています。
+
+170 | 習 | practice | シュウ | ならう | L15
+  Vocab: 習う(ならう)to be taught, 復習(ふくしゅう)revision, 練習(れんしゅう)practice
+  Example: 小学校から 英語を 習っています。
+
+171 | 試 | try, test | シ | ためす | L15
+  Vocab: 試す(ためす)to test, 試合(しあい)game
+  Example: 今日の クリケットの 試合は、応援した チームが 負けました。
+
+172 | 験 | examination, testing | ケン | — | L15
+  Vocab: 試験(しけん)examination, 経験(けいけん)experience
+  Example: 今日の 試験は 易しかったです。
+
+173 | 宿 | lodging | シュク | — | L15
+  Vocab: 宿題(しゅくだい)homework
+  Example: 兄は 宿題を 忘れたことが ありません。
+
+174 | 問 | inquire, question | モン | とう/とい | L15
+  Vocab: 問う(とう)to question/enquire, 問い(とい)a question/enquiry, 質問(しつもん)a question
+  Example: 質問の 意味を よく 考えます。
+
+175 | 題 | title, theme | ダイ | — | L15
+  Vocab: 宿題(しゅくだい)homework, 問題(もんだい)question/problem
+  Example: その問題は 意見が 2つに 分かれました。
+
+176 | 答 | answer | トウ/ドウ | こたえる | L15
+  Vocab: 答える(こたえる)to answer, 答え(こたえ)an answer
+  Example: 質問の 答えを 正しく 書いてください。
+
+177 | 正 | correct, right | ショウ/セイ | ただしい | L15
+  Vocab: 正しい(ただしい)right/correct, 正月(しょうがつ)new year
+  Example: 毎年、正月に ハワイに 行きます。
+
+==================================================================
+LESSON 16 - Language / Study
+-------------------------------
+178 | 字 | letter, character | ジ | — | L16
+  Vocab: 字(し)letter, 漢字(かんじ)kanji
+  Example: 字は きれいに 書きましょう。
+
+179 | 漢 | Chinese | カン | — | L16
+  Vocab: 漢字(かんじ)kanji
+  Example: この辞典で 漢字の読み方や 意味を 調べます。
+
+180 | 数 | several, number | スウ | かぞえる/かず | L16
+  Vocab: 数える(かぞえる)to count, 数字(すうじ)number, 数学(すうがく)mathematics, 人数(にんずう)number of people
+  Example: 出席者の 人数を 数えてください。
+
+181 | 英 | English | エイ | — | L16
+  Vocab: 英語(えいご)English language
+  Example: 日本人に 英語を 教えています。
+
+182 | 説 | explain | セツ | とく | L16
+  Vocab: 説明(せつめい)explanation, 小説(しょうせつ)fiction/novel
+  Example: もう 少し 詳しく 説明してください。
+
+183 | 研 | study of, sharpen | ケン | とぐ | L16
+  Vocab: 研究(けんきゅう)research
+  Example: 彼女は バイオの 研究を しています。
+
+184 | 究 | research, to master | キュウ | きわめる | L16
+  Vocab: 研究(けんきゅう)research
+  Example: どちらの 研究所で 働いていますか。
+
+185 | 紙 | paper | シ | かみ | L16
+  Vocab: 紙(かみ)paper, 手紙(てがみ)letter, 折紙(おりがみ)origami
+  Example: 私に 手紙が 来ていますか。
+
+186 | 科 | branch, division | カ | — | L16
+  Vocab: 科目(かもく)subject, 科学(かがく)science
+  Example: 小学校のとき、どの 科目が 一番 好きでしたか。
+
+187 | 注 | pour, focus | チュウ | そそぐ | L16
+  Vocab: 注意(ちゅうい)attention/warning, 注目(ちゅうもく)attention
+  Example: 車に 注意して 歩きましょう。
+
+188 | 意 | intention, meaning | イ | — | L16
+  Vocab: 注意(ちゅうい)attention/warning, 意見(いけん)opinion, 用意(ようい)preparation
+  Example: わからない 言葉の 意味を 調べます。
+
+189 | 味 | taste | ミ | あじ/あじわう | L16
+  Vocab: 味(あじ)taste, 意味(いみ)meaning
+  Example: このレストランは 味も いいし、値段も 安いです。
+
+==================================================================
+LESSON 17 - Adjectives / Descriptions
+-------------------------------
+190 | 遠 | remote, far | エン | とおい | L17
+  Vocab: 遠い(とおい)far, 遠く(とおく)far
+  Example: このアパートは 駅から 遠いです。
+
+191 | 近 | near, recent | キン | ちかい | L17
+  Vocab: 近い(ちかい)near, 近く(ちかく)near
+  Example: 近くに 新しい スーパーが できました。
+
+192 | 重 | heavily | ジュウ | おもい/かさねる/かさなる | L17
+  Vocab: 重い(おもい)heavy, 体重(たいじゅう)weight
+  Example: おばあさんの 重そうな 荷物を 持って あげました。
+
+193 | 軽 | light | ケイ | かるい | L17
+  Vocab: 軽い(かるい)light
+  Example: この荷物は 重そうに 見えましたが、軽かったです。
+
+194 | 太 | fat | ダイ | ふとい/ふとる | L17
+  Vocab: 太い(ふとい)thick/fat, 太る(ふとる)get fat
+  Example: ダイエットを しているのに 太ってしまいました。
+
+195 | 細 | slender, minute | サイ | ほそい/こまかい | L17
+  Vocab: 細い(ほそい)thin, 細かい(こまかい)detailed
+  Example: 千円札を 細かくしてください。
+
+196 | 早 | early | ソウ | はやい/はやまる | L17
+  Vocab: 早い(はやい)early, 早く(はやく)early/quick/fast
+  Example: 私は 毎朝 早く 起きます。
+
+197 | 遅 | slow, late | チ | おそい/おくれる | L17
+  Vocab: 遅い(おそい)late/slow, 遅れる(おくれる)to delay
+  Example: バスが 遅れて、会社に 遅れました。
+
+198 | 広 | wide, spacious | コウ | ひろい | L17
+  Vocab: 広い(ひろい)large/wide
+  Example: 遠くても 広い アパートに 住みたいです。
+
+199 | 短 | short | タン | みじかい | L17
+  Vocab: 短い(みじかい)short
+  Example: この 服は 少し そでが 短いです。
+
+200 | 低 | low | テイ | ひくい | L17
+  Vocab: 低い(ひくい)low
+  Example: 私は 妹より 背が 低いです。
+
+201 | 悪 | bad | アク | わるい | L17
+  Vocab: 悪い(わるい)bad
+  Example: パソコンの 調子が 悪いです。
+
+202 | 弱 | weak | ジャク | よわい/よわる | L17
+  Vocab: 弱い(よわい)weak
+  Example: 私の 母は、体が 弱いです。
+
+203 | 好 | love, like, favorite | コウ | すき/このむ | L17
+  Vocab: 好きな(すきな)like, 大好き(だいすき)like very much
+  Example: あの大きい 黒い カバンが 好きです。
+
+204 | 若 | young | — | わかい | L17
+  Vocab: 若い(わかい)young, 若者(わかもの)young man
+  Example: 若いとき、よく 映画を 見ました。
+
+205 | 明 | bright | メイ/ミョウ | あかるい/あきらか | L17
+  Vocab: 明るい(あかるい)bright, 説明(せつめい)explanation, 明日(あした/あす)tomorrow
+  Example: 学校は 明日から 1週間 休みです。
+
+206 | 暗 | dark | アン | くらい | L17
+  Vocab: 暗い(くらい)dark
+  Example: 今夜の 月の 光は 暗いです。
+
+207 | 速 | fast, quick, early | ソク | はやい/はやめる | L17
+  Vocab: 速い(はやい)fast
+  Example: 先生の話が 速すぎて、何もわからなかったんです。
+
+==================================================================
+LESSON 18 - Miscellaneous / Change / Seasons
+-------------------------------
+208 | 便 | current, traffic, convenience | ベン/ビン | たより | L18
+  Vocab: 便利(べんり)convenient
+  Example: この 家は 駅から 遠くて 不便です。
+
+209 | 利 | profit | リ | きく | L18
+  Vocab: 便利(べんり)convenient, 利用(りよう)use
+  Example: この 旅行の 本は とても 便利です。
+
+210 | 不 | un-, in-, not | フ/ブ | — | L18
+  Vocab: 不便(ふべん)inconvenience
+  Example: ここは 電気がなくて、とても 不便です。
+
+211 | 有 | have, possess, exist | ユウ | ある | L18
+  Vocab: 有る(ある)have, 有名(ゆうめい)famous
+  Example: 有名な レストランに 行きました。
+
+212 | 元 | origin, foundation | ゲン/ガン | もと | L18
+  Vocab: 元気(げんき)health/vigour/energy, 元日(がんじつ)New Year's Day
+  Example: 日本では、1月1日を 元日と 言います。
+
+213 | 同 | same | ドウ | おなじ | L18
+  Vocab: 同じ(おなじ)same, 同窓会(どうそうかい)alumni society
+  Example: 私は 友達と 同じ 名前です。
+
+214 | 自 | self | ジ/シ | — | L18
+  Vocab: 自分(じぶん)oneself, 自動(じどう)automatic, 自由に(じゆうに)freely, 自然(しぜん)nature
+  Example: わからない ところは、自分で 復習しましょう。
+
+215 | 変 | to change, to be altered | ヘン | かえる/かわる | L18
+  Vocab: 変える(かえる)to change, 変わる(かわる)to change, 変(へん)odd/strange, 大変(たいへん)hard/serious
+  Example: パーティーの 場所が 変わりました。
+
+216 | 春 | spring | シュン | はる | L18
+  Vocab: 春(はる)spring, 春風(はるかぜ)spring wind
+  Example: 春は 暖かく なります。そして 桜が きれいです。
+
+217 | 秋 | autumn | シュウ | あき | L18
+  Vocab: 秋(あき)autumn
+  Example: 日本の秋は いい季節です。でも、短いです。
+
+218 | 冬 | winter | トウ | ふゆ | L18
+  Vocab: 冬(ふゆ)winter
+  Example: 冬休みは 国へ 帰ります。
+
+219 | 寒 | cold | カン | さむい | L18
+  Vocab: 寒い(さむい)cold
+  Example: ことしは 寒い 冬でした。
+
+220 | 門 | gate | モン | かど | L18
+  Vocab: 門(もん)gate
+  Example: お寺の 門は 大きいです。
+
+221 | 建 | build, construct | ケン | たつ/たてる | L18
+  Vocab: 建つ(たつ)to be built, 建てる(たてる)to build, 建物(たてもの)building
+  Example: 彼は その家を 建てるのに 半年をかけた。
+
+222 | 私 | private | シ | わたし/わたくし | L18
+  Vocab: 私(わたし)I, 私立(しりつ)private
+  Example: 姉は 私立高校を 卒業しました。
+
+==================================================================
+END OF FILE
+Total kanji covered: 227 (Lessons 1–18)
+Source: ABK-AOTS DOSOKAI Kanji Workbook, Tamil Nadu Centre, Chennai
+==================================================================

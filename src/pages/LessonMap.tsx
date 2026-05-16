@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import ThemeToggle from '../components/ThemeToggle'
 import type { Lesson } from '../types'
+import { lessonDisplayName } from '../utils/lessonDisplay'
 
 interface Props {
   isDark: boolean
@@ -25,7 +26,10 @@ export default function LessonMap({ isDark, onThemeToggle, level, lessons, total
       {/* Header */}
       <div style={s.header}>
         <div style={s.headerLeft}>
-          <motion.button whileHover={{ x: -3 }} onClick={onBack} style={s.backBtn}>← Levels</motion.button>
+          <motion.button whileHover={{ x: -3 }} onClick={onBack} className="btn-sweep-sm" style={{ padding: '5px 16px', fontSize: '0.85rem', flexDirection: 'column', gap: '2px' }}>
+            <span>← LEVELS</span>
+            <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>レベル</span>
+          </motion.button>
           <span style={s.levelBadge}>{level.toUpperCase()}</span>
         </div>
         <div style={s.headerRight}>
@@ -56,10 +60,12 @@ export default function LessonMap({ isDark, onThemeToggle, level, lessons, total
         {lessons.map((lesson, i) => {
           const locked = lesson.status === 'locked'
           const completed = lesson.status === 'completed'
+          const name = lessonDisplayName(lesson)
+          const num = lesson.lessonNumber ?? lesson.id
 
           return (
             <motion.div
-              key={lesson.id}
+              key={`lesson-${lesson.lessonNumber ?? lesson.id}`}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.06, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -82,12 +88,16 @@ export default function LessonMap({ isDark, onThemeToggle, level, lessons, total
                   boxShadow: completed ? '0 0 12px rgba(60,114,80,0.4)' : locked ? 'none' : '0 0 12px var(--sakura-glow)',
                 }} />
 
-                <div style={s.cardNum}>
-                  {locked ? '🔒' : completed ? '✓' : String(lesson.id).padStart(2, '0')}
-                </div>
+                <div style={s.cardTitle}>{name}</div>
 
-                <div style={s.cardTitle}>{lesson.title}</div>
-                <div style={s.cardTopic}>{lesson.topic}</div>
+                <div style={s.cardMeta}>
+                  <span style={s.cardNum}>
+                    {locked ? '🔒' : completed ? '✓' : `L${String(num).padStart(2, '0')}`}
+                  </span>
+                  {lesson.topic?.trim() && lesson.topic.trim() !== name ? (
+                    <span style={s.cardTopic}>{lesson.topic}</span>
+                  ) : null}
+                </div>
 
                 {completed && lesson.xp > 0 && (
                   <div style={s.xpEarned}>⚡ {lesson.xp} XP</div>
@@ -121,7 +131,7 @@ const s: Record<string, React.CSSProperties> = {
   backBtn: {
     background: 'none', border: '1px solid var(--border)', borderRadius: '40px',
     color: 'var(--text-light)', padding: '5px 16px', cursor: 'pointer',
-    fontFamily: 'DM Sans, sans-serif', fontSize: '0.85rem',
+    fontFamily: 'M PLUS U, "Noto Serif JP", sans-serif', fontSize: '0.85rem',
   },
   levelBadge: {
     fontFamily: 'Orbitron, sans-serif', fontSize: '0.85rem', fontWeight: 700,
@@ -154,17 +164,20 @@ const s: Record<string, React.CSSProperties> = {
   statusDot: {
     position: 'absolute', top: '1rem', right: '1rem', width: '10px', height: '10px', borderRadius: '50%',
   },
+  cardMeta: {
+    display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '0.5rem 0.75rem',
+  },
   cardNum: {
-    fontFamily: 'Orbitron, sans-serif', fontSize: '1.1rem', fontWeight: 700,
-    color: 'var(--sakura-dark)', marginBottom: '0.2rem',
+    fontFamily: 'Orbitron, sans-serif', fontSize: '0.78rem', fontWeight: 700,
+    color: 'var(--sakura-dark)', letterSpacing: '0.04em',
   },
   cardTitle: {
-    fontFamily: 'Cormorant Garamond, serif', fontSize: '1.1rem', fontWeight: 600,
-    color: 'var(--text-main)', lineHeight: 1.3,
+    fontFamily: 'M PLUS U, sans-serif', fontSize: '1.2rem', fontWeight: 600,
+    color: 'var(--text-main)', lineHeight: 1.35, paddingRight: '1rem',
   },
   cardTopic: {
     fontSize: '0.72rem', color: 'var(--text-light)', fontFamily: 'JetBrains Mono, monospace',
-    letterSpacing: '1px',
+    letterSpacing: '1px', flex: '1 1 auto', minWidth: 0,
   },
   xpEarned: {
     fontSize: '0.68rem', fontFamily: 'JetBrains Mono, monospace',
