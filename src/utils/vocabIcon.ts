@@ -489,3 +489,58 @@ export function vocabEmojiFor(item: VocabItem): string {
 
   return wordEmoji(w) ?? meaningEmoji(m) ?? stableFallback(item.word || '', item.meaning || '')
 }
+
+const EMOJI_TO_LUCIDE: Record<string, string> = {
+  '🎴': 'GalleryHorizontal', '🍵': 'Coffee', '📜': 'ScrollText', '🎋': 'TreePine', 
+  '⛩️': 'Torii', '🏮': 'Lightbulb', '🎎': 'Users', '🪷': 'Flower2', '🍙': 'Utensils', 
+  '🍡': 'UtensilsCrossed', '🍢': 'Utensils', '🫖': 'Coffee', '🍶': 'GlassWater', 
+  '🍜': 'Soup', '🍱': 'Archive', '🍣': 'Fish', '🍘': 'Cookie', '🍚': 'Bowl', 
+  '🍞': 'Croissant', '🥢': 'Utensils', '🌿': 'Leaf', '🍃': 'Wind', '🎐': 'Bell', 
+  '✨': 'Sparkles', '💮': 'Award', '🏯': 'Castle', '🌊': 'Waves', '⛰️': 'Mountain', 
+  '🌙': 'Moon', '☀️': 'Sun', '🌧️': 'CloudRain', '❄️': 'Snowflake', '🔥': 'Flame', 
+  '💧': 'Droplet', '🎵': 'Music', '📿': 'Activity', '🧧': 'Gift', '🎊': 'PartyPopper', 
+  '🪭': 'Wind', '🖌️': 'Brush', '📖': 'BookOpen', '🧾': 'Receipt', '🗾': 'Map', 
+  '🎒': 'Backpack', '🧭': 'Compass', '👤': 'User', '🙋': 'UserCheck', '👥': 'Users', 
+  '👉': 'Pointer', '👨‍🏫': 'GraduationCap', '🎓': 'GraduationCap', '🏢': 'Building2', 
+  '🏦': 'Landmark', '🔬': 'Microscope', '🩺': 'Stethoscope', '🏥': 'Hospital', 
+  '🏛️': 'Library', '⚙️': 'Settings', '🙇': 'UserMinus', '📛': 'Badge', '🤝': 'Handshake', 
+  '✈️': 'Plane', '🎂': 'Cake', '👆': 'ArrowUp', '☝️': 'MousePointerClick', '❓': 'HelpCircle', 
+  '📍': 'MapPin', '📌': 'Pin', '⏰': 'Clock', '😴': 'Moon', '💼': 'Briefcase', '🛋️': 'Armchair', 
+  '📚': 'BookMarked', '🏁': 'Flag', '🏬': 'Store', '📮': 'Mailbox', '🌅': 'Sunrise', 
+  '🌇': 'Sunset', '📅': 'Calendar', '📆': 'CalendarDays', '🌃': 'MoonStar', 
+  '📺': 'MonitorPlay', '📻': 'Radio', '📷': 'Camera', '💻': 'Laptop', '🪑': 'Armchair', 
+  '🇬🇧': 'Globe', '🇯🇵': 'Globe', '❌': 'X', '💭': 'MessageCircle', '🤲': 'HandMetal', 
+  '🙏': 'HeartHandshake', '🎁': 'Gift', '🍽️': 'Utensils', '🥤': 'CupSoda', '🚶': 'Footprints', 
+  '🏠': 'Home', '🛒': 'ShoppingCart', '✍️': 'PenTool', '👂': 'Ear', '👀': 'Eye', 
+  '⏳': 'Hourglass', '📸': 'Camera', '🖐️': 'Hand', '🚪': 'DoorOpen', '✅': 'Check', 
+  '🚌': 'Bus', '🔛': 'Power', '💡': 'Lightbulb', '📦': 'Package', '🔒': 'Lock', 
+  '🧍': 'User', '🏃': 'PersonStanding', '🎮': 'Gamepad2', '🏊': 'Waves', '🤗': 'Smile', 
+  '🗑️': 'Trash2', '📤': 'Upload', '💀': 'Skull', '🤒': 'Thermometer', '🧠': 'Brain', 
+  '🤧': 'Frown', '✋': 'Hand', '🦶': 'Footprints', '👁️': 'Eye', '👃': 'User', 
+  '👄': 'Smile', '🦷': 'Smile', '🌍': 'Globe2', '📓': 'Notebook', '📰': 'Newspaper', 
+  '🪙': 'Coins', '🎫': 'Ticket', '🃏': 'GalleryVertical', '🏨': 'Hotel', '🏪': 'Store', 
+  '🚃': 'Train', '🚗': 'Car', '🚲': 'Bike', '🚇': 'Train', '🚕': 'Car', '👮': 'Shield', 
+  '🪟': 'AppWindow', '🚿': 'ShowerHead', '🍳': 'FryingPan', '🌳': 'TreeDeciduous', 
+  '💨': 'Wind', '🥶': 'Snowflake', '🌡️': 'Thermometer', '😌': 'Smile', '📏': 'Ruler', 
+  '🔹': 'Diamond', '🏚️': 'Home', '👶': 'Baby', '👍': 'ThumbsUp', '👎': 'ThumbsDown', 
+  '😊': 'Smile', '😢': 'Frown', '😫': 'Frown', '🆓': 'Unlock', '😰': 'Frown', '💴': 'Banknote', 
+  '🏷️': 'Tag', '😬': 'Frown', '🧹': 'Paintbrush', '🐢': 'Snail', '🥚': 'Egg', 
+  '🥛': 'Milk', '☕': 'Coffee', '🍺': 'Beer', '🍷': 'Wine', '🧃': 'CupSoda', '🍎': 'Apple', 
+  '🍊': 'Apple', '🍌': 'Banana', '🥬': 'Carrot', '🍬': 'Candy', '🕐': 'Clock', '⏱️': 'Timer', 
+  '🌞': 'Sun', '🌆': 'Building', '🗓️': 'Calendar', '🌸': 'Flower2', '🍂': 'Leaf', 
+  '👨‍👩‍👧': 'Users', '👨': 'User', '👩': 'User', '👪': 'Users', '👦': 'User', '👧': 'User', 
+  '🤵': 'User', '👰': 'User', '🏙️': 'City', '🏘️': 'Home', '🛣️': 'Map', '🗺️': 'Map', 
+  '➡️': 'ArrowRight', '⬅️': 'ArrowLeft', '⬆️': 'ArrowUp', '📐': 'Ruler', '🚦': 'TrafficCone', 
+  '📞': 'Phone', '📧': 'Mail', '✉️': 'Mail', '🖼️': 'Image', '🎬': 'Film', '⚽': 'Dribbble', 
+  '🗣️': 'MessageSquare', '💬': 'MessageCircle', '🛑': 'StopCircle', '▶️': 'Play', 
+  '📂': 'FolderOpen', '📁': 'Folder', '⭕': 'Circle', '🔨': 'Hammer', '📥': 'Download', 
+  '↩️': 'Undo', '❗': 'AlertCircle', '🔮': 'Sparkles', '🎉': 'PartyPopper', 
+  '📝': 'FileText', '🔢': 'Hash', '🎨': 'Palette', '🔴': 'Circle', '🔵': 'Circle', 
+  '🟢': 'Circle', '🟡': 'Circle', '⚪': 'Circle', '⚫': 'Circle', '🔀': 'Shuffle', 
+  '♾️': 'Infinity', '🚫': 'Ban', '🔁': 'Repeat', '🔸': 'Diamond', '🌐': 'Globe'
+}
+
+export function vocabIconFor(item: VocabItem): string {
+  const emoji = vocabEmojiFor(item)
+  return EMOJI_TO_LUCIDE[emoji] || 'Sparkles'
+}

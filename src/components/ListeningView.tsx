@@ -1,7 +1,9 @@
-import { useState } from 'react'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import AudioSphere from '../three/AudioSphere'
 import { Empty } from './Flashcards'
+import { useAppStore } from '../store/appStore'
+import IllustratedIcon from './IllustratedIcon'
 
 interface Props { lines: string[] | any[] }
 type Speaker = 'A' | 'B' | null
@@ -19,37 +21,6 @@ const LETTER_KATAKANA: Record<string, string> = {
   I: 'アイ', J: 'ジェー', K: 'ケー', L: 'エル', M: 'エム', N: 'エヌ', O: 'オー', P: 'ピー',
   Q: 'キュー', R: 'アール', S: 'エス', T: 'ティー', U: 'ユー', V: 'ブイ', W: 'ダブリュー',
   X: 'エックス', Y: 'ワイ', Z: 'ゼット',
-}
-
-function inferGender(v: SpeechSynthesisVoice): 'male' | 'female' | 'unknown' {
-  const s = `${v.name} ${v.voiceURI}`.toLowerCase()
-  const maleHints = [
-    'male', 'man', 'david', 'guy', 'mark', 'james', 'daniel', 'george', 'masculine',
-    'takumi', 'ichiro', 'kazu', 'hide', 'masato'
-  ]
-  const femaleHints = [
-    'female', 'woman', 'zira', 'hazel', 'susan', 'aria', 'emma', 'sophia', 'feminine',
-    'haruka', 'nanami', 'sakura', 'yui', 'hana'
-  ]
-  if (maleHints.some(h => s.includes(h))) return 'male'
-  if (femaleHints.some(h => s.includes(h))) return 'female'
-  return 'unknown'
-}
-
-function pickRoleVoice(
-  voices: SpeechSynthesisVoice[],
-  langPrefix: string,
-  preferredGender: 'male' | 'female',
-  avoid?: SpeechSynthesisVoice | null
-): SpeechSynthesisVoice | null {
-  const pool = voices.filter(v => v.voiceURI !== avoid?.voiceURI)
-  const langPool = pool.filter(v => v.lang.toLowerCase().startsWith(langPrefix))
-  const langGender = langPool.find(v => inferGender(v) === preferredGender)
-  if (langGender) return langGender
-  const anyGender = pool.find(v => inferGender(v) === preferredGender)
-  if (anyGender) return anyGender
-  if (langPool.length) return langPool[0]
-  return pool[0] ?? null
 }
 
 function acronymToKatakana(token: string): string {
@@ -115,6 +86,7 @@ function buildPlaybackSegments(raw: string, qNum: number): SpeechSegment[] {
     const m = line.match(/^([AB])\s*:\s*(.+)$/i)
     const speaker: Speaker = m ? (m[1].toUpperCase() as Speaker) : null
     let content = m ? m[2].trim() : line
+
     if (JA_RE.test(content)) content = normalizeJapaneseLine(content)
     const chunks = splitByLanguage(content)
     if (!chunks.length) {
@@ -129,14 +101,37 @@ function buildPlaybackSegments(raw: string, qNum: number): SpeechSegment[] {
   return out
 }
 
+// Global audio manager to guarantee no double audio ever
+const audioManager = {
+  audio: null as HTMLAudioElement | null,
+  timeout: null as any,
+  stop: () => {
+    if (audioManager.audio) {
+      audioManager.audio.pause()
+      audioManager.audio.src = ''
+      audioManager.audio = null
+    }
+    if (audioManager.timeout) {
+      clearTimeout(audioManager.timeout)
+      audioManager.timeout = null
+    }
+    if (window.speechSynthesis) window.speechSynthesis.cancel()
+  }
+}
+
 export default function ListeningView({ lines }: Props) {
   const [speed, setSpeed] = useState(1)
   const [step, setStep] = useState<'listen' | 'answer' | 'result'>('listen')
-  const [idx, setIdx] = useState(0)
-  const [playing, setPlaying] = useState(false)
+  const [playbackState, setPlaybackState] = useState<'stopped' | 'playing' | 'paused'>('stopped')
   const [chosen, setChosen] = useState<number | null>(null)
   const [score, setScore] = useState(0)
   const [played, setPlayed] = useState(false)
+  const [autoPlayRequested, setAutoPlayRequested] = useState(false)
+  const { 
+    triggerListeningAudio, setTriggerListeningAudio, 
+    listeningIdx: idx, setListeningIdx: setIdx,
+    presentation, advancePresentation
+  } = useAppStore()
 
   if (!lines.length) return <Empty msg="No listening content for this lesson." dark />
 
@@ -157,59 +152,201 @@ export default function ListeningView({ lines }: Props) {
   const pct = (idx / total) * 100
   const isDone = idx >= total
 
-  function speak() {
-    if (!window.speechSynthesis) return
-    const synth = window.speechSynthesis
-    synth.cancel()
-    setPlayed(true)
+  const playbackRef = useRef({
+    session: 0,
+    iSeg: 0,
+    segments: [] as SpeechSegment[],
+    isAudioEnded: true
+  })
 
+  useEffect(() => {
+    return () => audioManager.stop()
+  }, [])
+
+  const playSegment = useCallback((session: number) => {
+    const st = playbackRef.current
+    if (st.session !== session || playbackState === 'paused') return
+
+    if (st.iSeg >= st.segments.length) {
+      setPlaybackState('stopped')
+      return
+    }
+
+    const seg = st.segments[st.iSeg]
+    const prevSeg = st.iSeg > 0 ? st.segments[st.iSeg - 1] : null
+    
+    // When the speaker changes (A→B or B→A), add a 900ms silence gap
+    if (seg.speaker && prevSeg?.speaker && seg.speaker !== prevSeg.speaker) {
+      audioManager.stop()
+      st.isAudioEnded = true
+      audioManager.timeout = setTimeout(() => {
+        if (st.session === session) playSegment(session)
+      }, 900)
+      // Mark prevSeg speaker same as seg so next call won't re-trigger gap
+      prevSeg.speaker = seg.speaker
+      return
+    }
+    
+    st.iSeg++
+    
+    // Speaker B gets a lower pitch via playbackRate to sound like a different person
+    // Speaker A = normal rate, Speaker B = slightly slower (deeper voice)
+    const isSpeakerB = seg.speaker === 'B'
+    const rate = isSpeakerB ? speed * 0.85 : speed
+    
+    const tl = seg.lang === 'en' ? 'en' : 'ja'
+    const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${tl}&q=${encodeURIComponent(seg.text)}`
+    
+    audioManager.stop()
+    const audio = new Audio(url)
+    audioManager.audio = audio
+    audio.playbackRate = rate
+    st.isAudioEnded = false
+    
+    // Determine gap: slightly longer between same-speaker consecutive lines
+    const nextSeg = st.iSeg < st.segments.length ? st.segments[st.iSeg] : null
+    const gapMs = (nextSeg?.speaker && seg.speaker && nextSeg.speaker !== seg.speaker) ? 100 : 400
+    
+    audio.onended = () => {
+      st.isAudioEnded = true
+      if (st.session === session && (playbackState as any) !== 'paused') {
+        audioManager.timeout = setTimeout(() => {
+          playSegment(session)
+        }, gapMs)
+      }
+    }
+    
+    let fallbackTriggered = false
+    const fallbackSpeak = () => {
+      if (fallbackTriggered) return
+      fallbackTriggered = true
+      if (st.session !== session || (playbackState as any) === 'paused') return
+      st.isAudioEnded = false
+      const synth = window.speechSynthesis
+      if (!synth) {
+        st.isAudioEnded = true
+        playSegment(session)
+        return
+      }
+      const u = new SpeechSynthesisUtterance(seg.text)
+      u.rate = rate
+      u.lang = seg.lang === 'en' ? 'en-US' : 'ja-JP'
+      // For Speaker B, lower the pitch to sound male/different
+      u.pitch = isSpeakerB ? 0.7 : 1.2
+      const voices = synth.getVoices()
+      const langVoices = voices.filter(v => v.lang.startsWith(seg.lang))
+      if (isSpeakerB) {
+        // Try to pick a male-sounding voice for B
+        const maleVoice = langVoices.find(v => /male|otoya|takumi|haruki/i.test(v.name) && !/female/i.test(v.name))
+        u.voice = maleVoice || langVoices.find(v => v.name.includes('Google') || v.name.includes('Natural')) || langVoices[0] || null
+      } else {
+        // Try to pick a female-sounding voice for A
+        const femaleVoice = langVoices.find(v => /female|kyoko|nanami|o-ren/i.test(v.name))
+        u.voice = femaleVoice || langVoices.find(v => v.name.includes('Google') || v.name.includes('Natural')) || langVoices[0] || null
+      }
+
+      u.onend = () => {
+        st.isAudioEnded = true
+        if (st.session === session && (playbackState as any) !== 'paused') {
+           audioManager.timeout = setTimeout(() => playSegment(session), gapMs)
+        }
+      }
+      u.onerror = () => { st.isAudioEnded = true; playSegment(session) }
+      synth.speak(u)
+    }
+    
+    audio.onerror = fallbackSpeak
+    audio.play().catch(fallbackSpeak)
+  }, [speed, playbackState])
+
+  const speak = useCallback(() => {
+    setPlayed(true)
+    setPlaybackState('playing')
+    
     const rawSentence = String(item.sentence ?? '')
     const segments = buildPlaybackSegments(rawSentence, idx + 1)
     if (!segments.length) return
 
-    const voices = synth.getVoices()
-    const jaMale = pickRoleVoice(voices, 'ja', 'male')
-    const jaFemale = pickRoleVoice(voices, 'ja', 'female', jaMale)
-    const enMale = pickRoleVoice(voices, 'en', 'male')
-    const enFemale = pickRoleVoice(voices, 'en', 'female', enMale)
-    const jaDefault = pickRoleVoice(voices, 'ja', 'male') ?? voices[0] ?? null
-    const enDefault = pickRoleVoice(voices, 'en', 'female') ?? voices[0] ?? null
+    playbackRef.current.session++
+    playbackRef.current.iSeg = 0
+    playbackRef.current.segments = segments
+    playbackRef.current.isAudioEnded = true
+    
+    audioManager.stop()
+    
+    // We must use setTimeout to ensure React state update propagates
+    setTimeout(() => playSegment(playbackRef.current.session), 0)
+  }, [item, idx, playSegment])
 
-    let iSeg = 0
-    const speakNext = () => {
-      if (iSeg >= segments.length) {
-        setPlaying(false)
-        return
+  const togglePause = useCallback(() => {
+    const st = playbackRef.current
+    if (playbackState === 'playing') {
+      setPlaybackState('paused')
+      if (audioManager.audio && !st.isAudioEnded) {
+        audioManager.audio.pause()
       }
-      const seg = segments[iSeg++]
-      const u = new SpeechSynthesisUtterance(seg.text)
-      u.rate = speed
-      if (seg.lang === 'en') {
-        const chosen = (
-          seg.speaker === 'A' ? (enMale ?? enDefault) :
-            seg.speaker === 'B' ? (enFemale ?? enDefault) :
-              enDefault
-        ) ?? undefined
-        u.lang = chosen?.lang || 'en-US'
-        u.voice = chosen
-        u.pitch = 1
+      if (window.speechSynthesis) window.speechSynthesis.pause()
+      if (audioManager.timeout) clearTimeout(audioManager.timeout)
+    } else if (playbackState === 'paused') {
+      setPlaybackState('playing')
+      if (audioManager.audio && !st.isAudioEnded) {
+        audioManager.audio.play().catch(console.error)
+      } else if (window.speechSynthesis && window.speechSynthesis.paused) {
+        window.speechSynthesis.resume()
       } else {
-        const chosen = (
-          seg.speaker === 'A' ? (jaMale ?? jaDefault) :
-            seg.speaker === 'B' ? (jaFemale ?? jaDefault) :
-              jaDefault
-        ) ?? undefined
-        u.lang = chosen?.lang || 'ja-JP'
-        u.voice = chosen
-        u.pitch = 1
+        // If we paused during the gap, we just play the next segment
+        playSegment(st.session)
       }
-      u.onstart = () => setPlaying(true)
-      u.onend = speakNext
-      u.onerror = speakNext
-      synth.speak(u)
     }
-    speakNext()
-  }
+  }, [playbackState, playSegment])
+
+  useEffect(() => {
+    if (triggerListeningAudio !== null) {
+      const trackIdx = Number(triggerListeningAudio)
+      if (!isNaN(trackIdx) && trackIdx >= 0 && trackIdx < items.length) {
+        setIdx(trackIdx)
+        setStep('listen')
+        setChosen(null)
+        setAutoPlayRequested(true)
+      }
+      setTriggerListeningAudio(null)
+    }
+  }, [triggerListeningAudio, items.length, setTriggerListeningAudio, setIdx])
+
+  const prevPresentationIdx = useRef(-1);
+  const prevPresentationActive = useRef(false);
+
+  useEffect(() => {
+    if (!presentation.active || presentation.type !== 'listen' || !presentation.items.length) {
+      prevPresentationActive.current = false;
+      prevPresentationIdx.current = -1;
+      return;
+    }
+
+    if (!prevPresentationActive.current || prevPresentationIdx.current !== presentation.currentIndex) {
+      prevPresentationActive.current = true;
+      prevPresentationIdx.current = presentation.currentIndex;
+      
+      const targetIdx = presentation.currentIndex;
+      if (targetIdx < items.length) {
+        setIdx(targetIdx);
+        setStep('listen');
+        setChosen(null);
+        setPlayed(false);
+        setPlaybackState('stopped');
+        window.speechSynthesis?.cancel();
+        
+        setTimeout(() => setAutoPlayRequested(true), 200);
+      }
+    }
+  }, [presentation.active, presentation.type, presentation.currentIndex, items.length, setIdx]);
+
+  useEffect(() => {
+    if (autoPlayRequested) {
+      setAutoPlayRequested(false)
+      speak()
+    }
+  }, [autoPlayRequested, speak])
 
   function selectAnswer(oi: number) {
     if (step !== 'answer') return
@@ -219,17 +356,28 @@ export default function ListeningView({ lines }: Props) {
   }
 
   function next() {
+    setPlayed(false)
+    setPlaybackState('stopped')
+    window.speechSynthesis?.cancel()
+
+    if (presentation.active && presentation.type === 'listen') {
+      advancePresentation()
+    }
+
     setIdx(i => i + 1)
     setStep('listen')
     setChosen(null)
-    setPlayed(false)
-    setPlaying(false)
-    window.speechSynthesis?.cancel()
   }
 
   function restart() {
-    setIdx(0); setScore(0); setStep('listen')
-    setChosen(null); setPlayed(false); setPlaying(false)
+    setPlayed(false)
+    setPlaybackState('stopped')
+    window.speechSynthesis?.cancel()
+
+    setIdx(0)
+    setScore(0)
+    setStep('listen')
+    setChosen(null)
   }
 
   if (isDone) {
@@ -243,7 +391,13 @@ export default function ListeningView({ lines }: Props) {
           transition={{ type: 'spring', stiffness: 180 }}
           style={{ ...ls.scoreBox, position: 'relative', zIndex: 2 }}
         >
-          <div style={ls.scoreEmoji}>{passed ? '🎌' : '🌸'}</div>
+          <div style={{ ...ls.scoreEmoji, display: 'inline-flex', justifyContent: 'center', marginBottom: '1rem' }}>
+            {passed ? (
+              <IllustratedIcon name="torii" size={54} glow animate="float" />
+            ) : (
+              <IllustratedIcon name="sakura" size={54} glow animate="float" />
+            )}
+          </div>
           <h2 style={{ ...ls.scoreTitle, color: passed ? 'var(--sakura)' : 'var(--gold)' }}>
             {passed ? '素晴らしい！ Excellent!' : 'よく頑張りました！ Good effort!'}
           </h2>
@@ -277,18 +431,18 @@ export default function ListeningView({ lines }: Props) {
 
       {/* 3D Sphere */}
       <motion.div
-        animate={{ opacity: playing ? 1 : 0.35, scale: playing ? 1 : 0.85 }}
+        animate={{ opacity: playbackState === 'playing' ? 1 : 0.35, scale: playbackState === 'playing' ? 1 : 0.85 }}
         transition={{ duration: 0.6 }}
         style={{ ...ls.sphereWrap, position: 'relative', zIndex: 2 }}
       >
         <div style={{ position: 'relative', zIndex: 1, width: '100%', height: '100%' }}>
-          <AudioSphere active={playing} />
+          <AudioSphere active={playbackState === 'playing'} />
         </div>
         <AnimatePresence>
-          {playing && (
+          {playbackState === 'playing' && (
             <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 8 }}
               style={ls.nowPlaying}>
-              <motion.span animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 0.7, repeat: Infinity }}>🎵</motion.span>
+              <motion.span animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 0.7, repeat: Infinity }}><IllustratedIcon lucide="Music" size={16} /></motion.span>
               <span>Playing...</span>
             </motion.div>
           )}
@@ -298,10 +452,10 @@ export default function ListeningView({ lines }: Props) {
       {/* Speed control */}
       <div style={{ ...ls.speedBar, position: 'relative', zIndex: 2 }}>
         <span style={ls.speedLabel}>速度 Speed</span>
-        <span>🐢</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-light)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 10V4l-2 2"/><path d="M12 10V4l2 2"/><ellipse cx="12" cy="14" rx="7" ry="5"/><path d="M5 14v2c0 2.76 3.13 5 7 5s7-2.24 7-5v-2"/></svg></span>
         <input type="range" min="0.5" max="2" step="0.1" value={speed}
           onChange={e => setSpeed(parseFloat(e.target.value))} style={ls.slider} />
-        <span>🐇</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-light)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M13 3l4 4-4 4"/><path d="M17 7H8a4 4 0 0 0 0 8h1"/><circle cx="12" cy="17" r="3"/><path d="M20 17a8 8 0 0 1-8 4"/></svg></span>
         <span style={ls.speedVal}>{speed.toFixed(1)}x</span>
       </div>
 
@@ -324,18 +478,34 @@ export default function ListeningView({ lines }: Props) {
               </div>
               <div style={ls.listenActions}>
                 <motion.button whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.9 }}
-                  onClick={speak}
-                  className={playing ? 'btn-sweep-sm' : 'btn-sweep-ghost'}
+                  onClick={playbackState === 'stopped' ? speak : togglePause}
+                  className="btn-sweep-sm"
                   style={{ minWidth: '120px', flexDirection: 'column', gap: '2px' }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
-                    {playing
-                      ? <motion.span animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 0.6, repeat: Infinity }}>🔊 PLAYING...</motion.span>
-                      : '▶ PLAY'}
+                    {playbackState === 'playing' ? (
+                      <motion.span animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 0.6, repeat: Infinity }}>⏸ PAUSE</motion.span>
+                    ) : playbackState === 'paused' ? (
+                      '▶ RESUME'
+                    ) : (
+                      '▶ PLAY'
+                    )}
                   </div>
-                  <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>再生</span>
+                  <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>
+                    {playbackState === 'playing' ? '一時停止' : playbackState === 'paused' ? '再開' : '再生'}
+                  </span>
                 </motion.button>
-                {played && !playing && (
+                {playbackState !== 'stopped' && (
+                  <motion.button whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.9 }}
+                    onClick={speak}
+                    className="btn-sweep-ghost"
+                    style={{ padding: '8px 16px', flexDirection: 'column', gap: '2px', borderRadius: '40px' }}
+                  >
+                    <span>↺ RESTART</span>
+                    <span style={{ fontSize: '0.65rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>最初から</span>
+                  </motion.button>
+                )}
+                {played && playbackState === 'stopped' && (
                   <motion.button initial={{ opacity: 0, x: 10 }} animate={{ opacity: 1, x: 0 }}
                     whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}
                     onClick={() => setStep('answer')}
@@ -387,7 +557,7 @@ export default function ListeningView({ lines }: Props) {
               <div style={ls.listenSentence}>{item.sentence}</div>
               <motion.button whileHover={{ scale: 1.04, y: -2 }} whileTap={{ scale: 0.96 }}
                 onClick={next} className="btn-sweep-sm" style={{ width: '100%', justifyContent: 'center', flexDirection: 'column', gap: '2px' }}>
-                <span>{idx + 1 < total ? `NEXT SENTENCE ${idx + 2}/${total} →` : 'SEE RESULTS 🎌'}</span>
+                <span>{idx + 1 < total ? `NEXT SENTENCE ${idx + 2}/${total} →` : 'SEE RESULTS'}</span>
                 <span style={{ fontSize: '0.75rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{idx + 1 < total ? '次の文' : '結果を見る'}</span>
               </motion.button>
             </motion.div>

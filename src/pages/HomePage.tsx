@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import SakuraPetals from '../three/SakuraPetals'
 import ThemeToggle from '../components/ThemeToggle'
+import IllustratedIcon from '../components/IllustratedIcon'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -13,7 +13,7 @@ const JAPAN_SECTIONS = [
     tag: '東京 · Tokyo',
     title: 'Neon Nights of Tokyo',
     body: "The world's largest city pulses with electric energy. Shibuya crossings, Shinjuku izakayas, and Akihabara's electric glow — Tokyo is a language learner's paradise.",
-    emoji: '🗼',
+    iconName: 'torii',
     gradient: 'linear-gradient(to top, rgba(13,10,24,0.95) 0%, rgba(26,14,46,0.7) 40%, transparent 100%)',
     accent: '#ff6b9d',
     textLight: true,
@@ -25,7 +25,7 @@ const JAPAN_SECTIONS = [
     tag: '富士山 · Mt. Fuji',
     title: 'The Sacred Peak',
     body: "Standing at 3,776 meters, Fuji-san has inspired poets, painters, and pilgrims for centuries. In Japanese, 富 means wealth, 士 means samurai, 山 means mountain.",
-    emoji: '🗻',
+    iconLucide: 'MountainSnow',
     gradient: 'linear-gradient(to top, rgba(30,20,10,0.95) 0%, rgba(50,30,20,0.7) 40%, transparent 100%)',
     accent: '#ffa860',
     textLight: true,
@@ -37,7 +37,7 @@ const JAPAN_SECTIONS = [
     tag: '桜 · Sakura',
     title: 'The Way of Sakura',
     body: 'The ephemeral beauty of cherry blossoms defines the Japanese spirit. For two weeks every spring, the country turns pink in celebration of life, impermanence, and breathtaking natural poetry.',
-    emoji: '🌸',
+    iconName: 'sakura',
     gradient: 'linear-gradient(to top, rgba(30,10,20,0.95) 0%, rgba(50,20,30,0.7) 40%, transparent 100%)',
     accent: '#ff9ecc',
     textLight: true,
@@ -49,7 +49,7 @@ const JAPAN_SECTIONS = [
     tag: '歴史 · History',
     title: '2,600 Years of Civilization',
     body: "From the legendary Emperor Jimmu in 660 BCE to the Samurai era and modern Japan's rise — history shaped every grammar pattern, every honorific, every word you will learn.",
-    emoji: '⚔️',
+    iconName: 'sword',
     gradient: 'linear-gradient(to top, rgba(10,5,5,0.95) 0%, rgba(20,5,5,0.7) 40%, transparent 100%)',
     accent: '#ff4444',
     textLight: true,
@@ -104,7 +104,6 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
     >
       {/* ── HERO ── */}
       <section ref={heroRef} style={s.hero}>
-        <SakuraPetals count={70} dark={isDark} />
 
         {/* Top bar */}
         <div style={s.topBar}>
@@ -200,11 +199,11 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '2rem' }}>
             {[
-              { title: 'Vocabulary', jp: '語彙', desc: 'Master strictly relevant vocabulary via active recall.', icon: '🎴' },
-              { title: 'Kanji', jp: '漢字', desc: 'Learn radicals and intuitive meanings in full 3D interactive views.', icon: '漢' },
-              { title: 'Writing', jp: '作文', desc: 'Hone syntax naturally with smart progressive context bridging.', icon: '✏️' },
-              { title: 'Listening', jp: '聴解', desc: 'Sync native audio pacing inside immersive 3D spheres.', icon: '🎧' },
-              { title: 'Textbook Upload', jp: '教科書', desc: 'Upload your own Japanese texts and parse out new content.', icon: '📚' }
+              { title: 'Vocabulary', jp: '語彙', desc: 'Master strictly relevant vocabulary via active recall.', icon: 'vocab' },
+              { title: 'Kanji', jp: '漢字', desc: 'Learn radicals and intuitive meanings in full 3D interactive views.', icon: 'kanji' },
+              { title: 'Writing', jp: '作文', desc: 'Hone syntax naturally with smart progressive context bridging.', icon: 'pen' },
+              { title: 'Listening', jp: '聴解', desc: 'Sync native audio pacing inside immersive 3D spheres.', icon: 'listening' },
+              { title: 'Textbook Upload', jp: '教科書', desc: 'Upload your own Japanese texts and parse out new content.', icon: 'textbook' }
             ].map((f, i) => (
               <motion.div key={i} className="js-reveal" whileHover={{ y: -8, scale: 1.02 }} style={{
                 background: isDark ? 'rgba(255,255,255,0.02)' : 'rgba(20,10,15,0.02)', 
@@ -213,7 +212,9 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
                 boxShadow: isDark ? '0 20px 40px rgba(0,0,0,0.4)' : '0 10px 30px rgba(0,0,0,0.05)', 
                 backdropFilter: 'blur(10px)'
               }}>
-                <div style={{ fontSize: '3rem', marginBottom: '1.5rem', filter: 'drop-shadow(0 0 10px rgba(255,92,138,0.2))' }}>{f.icon}</div>
+                <div style={{ display: 'inline-flex', justifyContent: 'center', marginBottom: '1.5rem' }}>
+                  <IllustratedIcon name={f.icon as any} size={48} glow animate="float" />
+                </div>
                 <div style={{ fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.8rem', color: 'var(--sakura)', marginBottom: '0.5rem', letterSpacing: '4px' }}>{f.jp}</div>
                 <h3 style={{ fontFamily: 'Inter, sans-serif', fontSize: '1.8rem', color: 'var(--text-main)', marginBottom: '1rem' }}>{f.title}</h3>
                 <p style={{ fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.9rem', color: 'var(--text-mid)', lineHeight: 1.6 }}>{f.desc}</p>
@@ -251,7 +252,13 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
             <div style={s.sectionText}>
               <div className="js-reveal" style={{ ...s.sectionTag, color: sec.accent }}>{sec.tag}</div>
               <h2 className="js-reveal" style={{ ...s.sectionTitle, color: 'white' }}>
-                <span style={{ fontSize: '3.2rem', display: 'block', marginBottom: '0.6rem' }}>{sec.emoji}</span>
+                <span style={{ display: 'block', marginBottom: '0.6rem' }}>
+                  {sec.iconName ? (
+                    <IllustratedIcon name={sec.iconName as any} size={48} glow animate="float" />
+                  ) : (
+                    <IllustratedIcon lucide={sec.iconLucide as any} size={48} glow animate="float" />
+                  )}
+                </span>
                 {sec.title}
               </h2>
               <p className="js-reveal" style={{ ...s.sectionBody, color: 'rgba(255,255,255,0.85)' }}>
@@ -265,7 +272,13 @@ export default function HomePage({ isDark, onThemeToggle, onStart }: Props) {
             </div>
 
             <div className="js-parallax" style={s.sectionKanji}>
-              <div style={{ ...s.bigKanji, color: sec.accent, opacity: 0.1 }}>{sec.emoji}</div>
+              <div style={{ ...s.bigKanji, color: sec.accent, opacity: 0.08, display: 'inline-flex' }}>
+                {sec.iconName ? (
+                  <IllustratedIcon name={sec.iconName as any} size={160} />
+                ) : (
+                  <IllustratedIcon lucide={sec.iconLucide as any} size={160} />
+                )}
+              </div>
             </div>
           </div>
           <div style={s.sectionDivider} />
@@ -344,7 +357,7 @@ const s: Record<string, React.CSSProperties> = {
   levelsTitle: { fontFamily: 'Inter, sans-serif', fontSize: 'clamp(2.5rem, 6vw, 4rem)', fontWeight: 300, color: 'var(--bg-card)', marginBottom: '3rem', lineHeight: 1.15 },
   levelGrid: { display: 'flex', gap: '1.5rem', justifyContent: 'center', marginBottom: '3rem', flexWrap: 'wrap' },
   levelCard: { background: 'rgba(255,255,255,0.04)', border: '1px solid', borderRadius: '20px', padding: '2.2rem', minWidth: '230px', textAlign: 'left', backdropFilter: 'blur(12px)', cursor: 'pointer' },
-  levelN: { fontFamily: 'Orbitron, sans-serif', fontSize: '2.4rem', fontWeight: 900, marginBottom: '6px' },
+  levelN: { fontFamily: 'Inter, sans-serif', fontSize: '2.4rem', fontWeight: 900, marginBottom: '6px' },
   levelJP: { fontFamily: 'Inter, "Noto Serif JP", sans-serif', fontSize: '0.85rem', color: 'rgba(255,255,255,0.4)', marginBottom: '0.5rem' },
   levelEn: { fontFamily: 'Inter, sans-serif', fontSize: '1.4rem', fontWeight: 600, color: 'rgba(255,255,255,0.85)', marginBottom: '0.5rem' },
   levelDesc: { fontSize: '0.75rem', color: 'rgba(255,255,255,0.3)', lineHeight: 1.6, fontFamily: 'JetBrains Mono, monospace' },

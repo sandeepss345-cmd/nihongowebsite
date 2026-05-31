@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import type { KanjiItem } from '../types'
 import { Empty } from './Flashcards'
+import { useAppStore } from '../store/appStore'
 
 interface Props {
   kanji: KanjiItem[]
@@ -11,11 +12,46 @@ interface Props {
 export default function KanjiView({ kanji, dark }: Props) {
   const [idx, setIdx] = useState(0)
   const [showDetail, setShowDetail] = useState(false)
+  const { presentation, advancePresentation, setKanjiIdx } = useAppStore()
+
+  useEffect(() => {
+    setKanjiIdx(idx)
+  }, [idx, setKanjiIdx])
 
   useEffect(() => {
     setIdx(0)
     setShowDetail(false)
   }, [kanji])
+
+  // Presentation Auto-Play
+  useEffect(() => {
+    if (!presentation.active || presentation.type !== 'kanji' || !presentation.items.length) return;
+    
+    const currentItem = presentation.items[presentation.currentIndex];
+    if (!currentItem) return;
+
+    const matchIdx = kanji.findIndex(k => k.kanji === currentItem.id || k.reading.includes(String(currentItem.id)));
+    
+    if (matchIdx !== -1) {
+      setIdx(matchIdx);
+    } else {
+      setIdx(presentation.currentIndex % kanji.length);
+    }
+    setShowDetail(false);
+
+    const detailTimer = setTimeout(() => {
+      setShowDetail(true);
+    }, 1500);
+
+    const nextTimer = setTimeout(() => {
+      advancePresentation();
+    }, 6000);
+
+    return () => {
+      clearTimeout(detailTimer);
+      clearTimeout(nextTimer);
+    };
+  }, [presentation.active, presentation.type, presentation.currentIndex, kanji, advancePresentation]);
 
   const item = kanji[idx]
   const styles = useMemo(() => createStyles(dark), [dark])
@@ -89,14 +125,17 @@ export default function KanjiView({ kanji, dark }: Props) {
           <AnimatePresence>
             {showDetail && (
               <motion.div 
-                initial={{ opacity: 0, height: 0, y: -10 }} 
-                animate={{ opacity: 1, height: 'auto', y: 0 }} 
-                exit={{ opacity: 0, height: 0, y: -10 }}
+                initial={{ opacity: 0, height: 0 }} 
+                animate={{ opacity: 1, height: 'auto' }} 
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: 0.3, ease: 'easeOut' }}
                 style={{ overflow: 'hidden' }}
               >
-                <div style={styles.reading}>{item.reading}</div>
-                <div style={styles.meaning}>{item.meaning}</div>
-                <div style={styles.emoji}>{item.emoji}</div>
+                <div style={{ padding: '0.5rem 0' }}>
+                  <motion.div initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.1, type: 'spring', stiffness: 120 }} style={styles.reading}>{item.reading}</motion.div>
+                  <motion.div initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.2, type: 'spring', stiffness: 120 }} style={styles.meaning}>{item.meaning}</motion.div>
+                  <motion.div initial={{ y: 20, opacity: 0, scale: 0.8 }} animate={{ y: 0, opacity: 1, scale: 1 }} transition={{ delay: 0.3, type: 'spring', stiffness: 120 }} style={styles.emoji}>{item.emoji}</motion.div>
+                </div>
               </motion.div>
             )}
           </AnimatePresence>
@@ -121,14 +160,47 @@ export default function KanjiView({ kanji, dark }: Props) {
             style={styles.detailPanel}
           >
             <div style={styles.readingsGrid}>
-              <div style={{ ...styles.readingBox, background: styles.onBg, border: styles.onBorder }}>
-                <div style={styles.readingLabel}>音読み · ON&apos;YOMI</div>
-                <div style={{ ...styles.readingValue, color: styles.onColor }}>{item.onyomi || '—'}</div>
-              </div>
-              <div style={{ ...styles.readingBox, background: styles.kunBg, border: styles.kunBorder }}>
-                <div style={{ ...styles.readingLabel, color: styles.kunColor }}>訓読み · KUN&apos;YOMI</div>
-                <div style={{ ...styles.readingValue, color: styles.kunColor }}>{item.kunyomi || '—'}</div>
-              </div>
+              <motion.div 
+                whileHover={{ scale: 1.02, y: -2 }}
+                initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15, type: 'spring' }}
+                style={{ 
+                  ...styles.readingBox, 
+                  background: dark ? 'linear-gradient(145deg, rgba(50, 15, 25, 0.75), rgba(20, 10, 15, 0.85))' : 'linear-gradient(145deg, rgba(255, 240, 245, 0.8), rgba(250, 230, 235, 0.9))', 
+                  border: dark ? '1px solid rgba(255, 154, 181, 0.3)' : '1px solid rgba(255, 154, 181, 0.4)',
+                  borderTop: dark ? '2px solid rgba(255, 154, 181, 0.6)' : '2px solid rgba(255, 154, 181, 0.7)',
+                  boxShadow: dark ? 'inset 0 2px 15px rgba(255, 154, 181, 0.15), 0 0 25px rgba(255, 154, 181, 0.15)' : 'inset 0 2px 15px rgba(255, 154, 181, 0.2), 0 10px 25px rgba(255, 154, 181, 0.15)'
+                }}
+              >
+                <div style={styles.readingLabel}>
+                  <span style={{ fontWeight: 500, color: dark ? '#f2e8ec' : '#6b4b57' }}>音読み</span>
+                  <span style={{ color: dark ? '#b3a4aa' : '#947a84' }}>・</span>
+                  <span style={{ fontWeight: 700, letterSpacing: '0.18em', color: dark ? '#b3a4aa' : '#947a84', fontSize: '0.75rem', textTransform: 'uppercase' }}>ON&apos;YOMI</span>
+                </div>
+                <div style={{ ...styles.readingValue, color: dark ? '#ff9ab5' : '#d45b7a', textShadow: dark ? '0 0 20px rgba(255, 154, 181, 0.4)' : 'none' }}>
+                  {item.onyomi || '—'}
+                </div>
+              </motion.div>
+
+              <motion.div 
+                whileHover={{ scale: 1.02, y: -2 }}
+                initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.25, type: 'spring' }}
+                style={{ 
+                  ...styles.readingBox, 
+                  background: dark ? 'linear-gradient(145deg, rgba(40, 30, 15, 0.75), rgba(20, 15, 10, 0.85))' : 'linear-gradient(145deg, rgba(255, 250, 235, 0.8), rgba(245, 235, 210, 0.9))', 
+                  border: dark ? '1px solid rgba(240, 194, 91, 0.3)' : '1px solid rgba(200, 150, 50, 0.4)',
+                  borderTop: dark ? '2px solid rgba(240, 194, 91, 0.6)' : '2px solid rgba(200, 150, 50, 0.7)',
+                  boxShadow: dark ? 'inset 0 2px 15px rgba(240, 194, 91, 0.12), 0 0 25px rgba(240, 194, 91, 0.12)' : 'inset 0 2px 15px rgba(240, 194, 91, 0.2), 0 10px 25px rgba(240, 194, 91, 0.15)'
+                }}
+              >
+                <div style={styles.readingLabel}>
+                  <span style={{ fontWeight: 500, color: dark ? '#f2e8ec' : '#6b5d43' }}>訓読み</span>
+                  <span style={{ color: dark ? '#b3a4aa' : '#918062' }}>・</span>
+                  <span style={{ fontWeight: 700, letterSpacing: '0.18em', color: dark ? '#b3a4aa' : '#918062', fontSize: '0.75rem', textTransform: 'uppercase' }}>KUN&apos;YOMI</span>
+                </div>
+                <div style={{ ...styles.readingValue, color: dark ? '#f0c25b' : '#b38217', textShadow: dark ? '0 0 20px rgba(240, 194, 91, 0.4)' : 'none' }}>
+                  {item.kunyomi || '—'}
+                </div>
+              </motion.div>
             </div>
 
             {item.examples && item.examples.length > 0 && (
@@ -137,9 +209,9 @@ export default function KanjiView({ kanji, dark }: Props) {
                 {item.examples.map((example, exampleIndex) => (
                   <motion.div
                     key={`${item.kanji}-${exampleIndex}`}
-                    initial={{ opacity: 0, x: -8 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: exampleIndex * 0.06 }}
+                    initial={{ opacity: 0, y: 15 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.3 + exampleIndex * 0.1, type: 'spring' }}
                     style={styles.example}
                   >
                     <span style={styles.exampleBullet}>◆</span>
@@ -157,46 +229,38 @@ export default function KanjiView({ kanji, dark }: Props) {
           whileHover={{ x: -3 }}
           whileTap={{ scale: 0.96 }}
           onClick={() => { setIdx((current) => Math.max(0, current - 1)); setShowDetail(false) }}
-          className="btn-sweep-sm"
+          style={styles.navBtn}
           disabled={idx === 0}
-          style={{ flexDirection: 'column', gap: '2px' }}
         >
-          <span>← PREVIOUS</span>
-          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>前</span>
+          ‹ 前
         </motion.button>
 
         <motion.button
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.96 }}
           onClick={speakCurrent}
-          className="btn-sweep-sm"
-          style={{ flexDirection: 'column', gap: '2px' }}
+          style={styles.speakBtn}
         >
-          <span>🔊 SPEAK</span>
-          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>発音</span>
+          🔊 発音
         </motion.button>
 
         <motion.button
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.96 }}
           onClick={() => setShowDetail((current) => !current)}
-          className="btn-sweep-sm"
-          style={{ flexDirection: 'column', gap: '2px' }}
+          style={styles.hideBtn}
         >
-          <span>{showDetail ? '▲ HIDE' : '▼ DETAILS'}</span>
-          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>{showDetail ? '隠す' : '詳細'}</span>
+          {showDetail ? '▲ Hide' : '▼ Details'}
         </motion.button>
 
         <motion.button
           whileHover={{ x: 3 }}
           whileTap={{ scale: 0.96 }}
           onClick={() => { setIdx((current) => Math.min(kanji.length - 1, current + 1)); setShowDetail(false) }}
-          className="btn-sweep-sm"
+          style={styles.navBtn}
           disabled={idx === kanji.length - 1}
-          style={{ flexDirection: 'column', gap: '2px' }}
         >
-          <span>NEXT →</span>
-          <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '1px', fontWeight: 400 }}>次</span>
+          次 ›
         </motion.button>
       </div>
 
@@ -224,20 +288,19 @@ export default function KanjiView({ kanji, dark }: Props) {
 }
 
 function createStyles(dark: boolean) {
-  const cardBg = dark ? 'rgba(34, 22, 29, 0.9)' : 'rgba(249, 245, 239, 0.97)'
-  const detailBg = dark ? 'rgba(33, 20, 28, 0.92)' : 'rgba(248, 244, 238, 0.98)'
-  const panelBorder = dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(188, 153, 113, 0.2)'
+  const cardBg = dark ? 'rgba(34, 22, 29, 0.9)' : 'var(--bg-card)'
+  const detailBg = dark ? 'rgba(33, 20, 28, 0.92)' : 'var(--bg-card2)'
+  const panelBorder = dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid var(--border)'
   const mutedText = dark ? 'rgba(255,255,255,0.68)' : 'rgba(96, 72, 46, 0.8)'
-  const faintText = dark ? 'rgba(255,255,255,0.4)' : 'rgba(136, 107, 76, 0.86)'
-  const tileBg = dark ? 'rgba(255,255,255,0.03)' : 'linear-gradient(180deg, rgba(252,249,244,0.98), rgba(246,240,232,0.98))'
+
 
   return {
     onColor: dark ? 'var(--sakura-light)' : 'var(--sakura-dark)',
     kunColor: dark ? 'var(--gold-light)' : 'var(--gold)',
-    onBg: dark ? 'rgba(255,92,138,0.08)' : 'rgba(212,112,138,0.06)',
-    onBorder: dark ? '1px solid rgba(255,92,138,0.2)' : '1px solid rgba(212,112,138,0.25)',
-    kunBg: dark ? 'rgba(255,200,0,0.08)' : 'rgba(166,120,50,0.06)',
-    kunBorder: dark ? '1px solid rgba(255,200,0,0.2)' : '1px solid rgba(166,120,50,0.25)',
+    onBg: dark ? 'rgba(255,92,138,0.03)' : 'rgba(212,112,138,0.03)',
+    onBorder: dark ? '1px solid rgba(255,92,138,0.3)' : '1px solid rgba(212,112,138,0.35)',
+    kunBg: dark ? 'rgba(255,200,0,0.03)' : 'rgba(166,120,50,0.03)',
+    kunBorder: dark ? '1px solid rgba(255,200,0,0.3)' : '1px solid rgba(166,120,50,0.35)',
     wrap: {
       display: 'flex',
       flexDirection: 'column',
@@ -351,34 +414,33 @@ function createStyles(dark: boolean) {
       marginBottom: '1.5rem',
     } as const,
     readingBox: {
-      minHeight: '110px',
-      borderRadius: '18px',
-      border: dark ? '1px dashed rgba(255,255,255,0.12)' : '1px dashed rgba(206, 171, 128, 0.7)',
-      background: tileBg,
+      minHeight: '140px',
+      borderRadius: '24px',
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
       justifyContent: 'center',
-      gap: '0.7rem',
-      padding: '0.9rem',
+      gap: '1rem',
+      padding: '1.4rem',
       textAlign: 'center',
-      boxShadow: dark ? 'none' : '0 12px 22px rgba(225, 206, 176, 0.22)',
+      backdropFilter: 'blur(16px)',
+      position: 'relative',
+      overflow: 'hidden',
     } as const,
     readingLabel: {
-      fontFamily: 'JetBrains Mono, monospace',
-      fontSize: '0.84rem',
-      fontWeight: 700,
-      letterSpacing: '1.2px',
-      color: dark ? faintText : '#99754e',
-      lineHeight: 1.5,
-      textTransform: 'uppercase',
+      fontFamily: '"Noto Sans JP", "Zen Kaku Gothic New", "Inter", sans-serif',
+      fontSize: '0.85rem',
+      display: 'flex',
+      alignItems: 'center',
+      gap: '0.15rem',
     } as const,
     readingValue: {
-      fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, Inter, "Noto Serif JP", sans-serif',
-      fontSize: '1.75rem',
-      fontWeight: 300,
-      letterSpacing: '0.05em',
-      lineHeight: 1.15,
+      fontFamily: '"Noto Sans JP", "Zen Kaku Gothic New", "Shippori Mincho", "Hiragino Mincho ProN", serif',
+      fontSize: '2.2rem', // ~35px
+      fontWeight: 200,
+      letterSpacing: '0.04em',
+      lineHeight: 1.3,
+      wordBreak: 'break-word',
     } as const,
     examplesWrap: {
       display: 'flex',
@@ -416,35 +478,47 @@ function createStyles(dark: boolean) {
       justifyContent: 'center',
       gap: '0.85rem',
     } as const,
-    navLabel: {
-      fontSize: '0.58rem', letterSpacing: '1.5px',
-      color: dark ? 'rgba(255,255,255,0.4)' : 'var(--text-light)',
-      fontFamily: 'JetBrains Mono, monospace',
-      textTransform: 'uppercase' as const,
-    } as const,
-    audioBtn: {
-      minWidth: '92px',
-      padding: '0.7rem 1.15rem',
+    navBtn: {
+      padding: '0.55rem 1.4rem',
       borderRadius: '999px',
-      border: dark ? '1px solid rgba(255,92,138,0.28)' : '1px solid rgba(212,112,138,0.24)',
-      background: dark ? 'rgba(255,92,138,0.16)' : 'rgba(212,112,138,0.12)',
+      border: dark ? '1px solid rgba(255,92,138,0.2)' : '1px solid rgba(212,112,138,0.3)',
+      background: dark ? 'rgba(255,92,138,0.05)' : 'rgba(212,112,138,0.05)',
       color: 'var(--sakura)',
-      cursor: 'pointer',
       fontFamily: 'Inter, "Noto Serif JP", sans-serif',
-      fontSize: '0.92rem',
-      fontWeight: 600,
+      fontSize: '0.9rem',
+      fontWeight: 400,
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      gap: '0.4rem',
     } as const,
-    detailBtn: {
-      minWidth: '98px',
-      padding: '0.7rem 1.15rem',
+    speakBtn: {
+      padding: '0.55rem 1.4rem',
       borderRadius: '999px',
-      border: dark ? '1px solid rgba(255,200,0,0.22)' : '1px solid rgba(166,120,50,0.2)',
-      background: dark ? 'rgba(255,200,0,0.12)' : 'rgba(166,120,50,0.1)',
-      color: 'var(--gold)',
-      cursor: 'pointer',
+      border: '1px solid rgba(255,92,138,0.3)',
+      background: dark ? 'rgba(255,92,138,0.15)' : 'rgba(212,112,138,0.15)',
+      color: 'var(--sakura)',
       fontFamily: 'Inter, "Noto Serif JP", sans-serif',
-      fontSize: '0.92rem',
-      fontWeight: 600,
+      fontSize: '0.9rem',
+      fontWeight: 400,
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      gap: '0.4rem',
+    } as const,
+    hideBtn: {
+      padding: '0.55rem 1.4rem',
+      borderRadius: '999px',
+      border: dark ? '1px solid rgba(255,200,0,0.3)' : '1px solid rgba(166,120,50,0.4)',
+      background: dark ? 'rgba(255,200,0,0.08)' : 'rgba(166,120,50,0.08)',
+      color: 'var(--gold)',
+      fontFamily: 'Inter, "Noto Serif JP", sans-serif',
+      fontSize: '0.9rem',
+      fontWeight: 500,
+      cursor: 'pointer',
+      display: 'flex',
+      alignItems: 'center',
+      gap: '0.4rem',
     } as const,
     gridWrap: {
       width: '100%',
@@ -455,11 +529,11 @@ function createStyles(dark: boolean) {
       gap: '0.65rem',
     } as const,
     gridItem: {
-      width: '42px',
-      height: '42px',
-      borderRadius: '12px',
+      width: '44px',
+      height: '44px',
+      borderRadius: '8px',
       border: dark ? '1px solid rgba(255,255,255,0.08)' : '1px solid rgba(191, 160, 118, 0.2)',
-      background: tileBg,
+      background: 'transparent',
       color: dark ? 'rgba(255,255,255,0.68)' : 'rgba(58,34,20,0.75)',
       fontFamily: 'Shippori Mincho, Yu Mincho, Hiragino Mincho ProN, Zen Old Mincho, Inter, "Noto Serif JP", sans-serif',
       fontSize: '1.35rem',

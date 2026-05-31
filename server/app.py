@@ -1,11 +1,14 @@
-from flask import Flask, jsonify, request, send_file
+from flask import Flask, jsonify, request, send_file, send_from_directory
 from flask_cors import CORS
 import json
 import sqlite3
 import os
 from datetime import datetime, timedelta
 
-app = Flask(__name__)
+# In production, serve the built React frontend from dist/
+DIST_DIR = os.path.join(os.path.dirname(__file__), '..', 'dist')
+
+app = Flask(__name__, static_folder=DIST_DIR, static_url_path='')
 CORS(app)
 
 DB_PATH = os.path.join(os.path.dirname(__file__), 'database.db')
@@ -226,6 +229,18 @@ def upload_pdf():
     file.save(path)
     return jsonify({'success': True})
 
+# ── Serve React frontend ──
+@app.route('/')
+def serve_index():
+    return send_from_directory(DIST_DIR, 'index.html')
+
+@app.errorhandler(404)
+def fallback(e):
+    """Catch-all: serve index.html so React Router handles client-side routes."""
+    return send_from_directory(DIST_DIR, 'index.html')
+
+# Initialize DB at module level (needed for gunicorn which doesn't run __main__)
+init_db()
+
 if __name__ == '__main__':
-    init_db()
     app.run(debug=True, port=5000)

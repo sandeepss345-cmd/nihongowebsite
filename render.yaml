@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nihon-partner
+    runtime: python
+    buildCommand: bash render-build.sh
+    startCommand: cd server && gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: NODE_VERSION
+        value: "20.11.0"

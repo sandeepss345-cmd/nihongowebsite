@@ -1,7 +1,9 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Empty } from './Flashcards'
 import type { ReadingItem } from '../types'
+import { useAppStore } from '../store/appStore'
+import IllustratedIcon from './IllustratedIcon'
 
 interface Props {
   reading: ReadingItem[]
@@ -11,6 +13,28 @@ interface Props {
 export default function ReadingView({ reading, dark }: Props) {
   const [activeIndex, setActiveIndex] = useState(0)
   const [focusMode, setFocusMode] = useState(false)
+  const { presentation, advancePresentation, setReadingIdx } = useAppStore()
+
+  useEffect(() => {
+    setReadingIdx(activeIndex)
+  }, [activeIndex, setReadingIdx])
+
+  const isAIGuiding = presentation.active && presentation.type === 'reading'
+  const currentHint = isAIGuiding ? presentation.items[presentation.currentIndex]?.explanation : null
+
+  // AI guide: sync active passage to presentation index
+  useEffect(() => {
+    if (!isAIGuiding || !presentation.items.length) return
+    const targetIdx = Number(presentation.items[presentation.currentIndex]?.id)
+    if (!isNaN(targetIdx)) setActiveIndex(targetIdx)
+  }, [presentation.currentIndex, isAIGuiding])
+
+  // AI guide: auto-advance after 10s
+  useEffect(() => {
+    if (!isAIGuiding) return
+    const timer = setTimeout(() => advancePresentation(), 10000)
+    return () => clearTimeout(timer)
+  }, [presentation.currentIndex, isAIGuiding])
 
   if (!reading.length) {
     return (
@@ -77,6 +101,58 @@ export default function ReadingView({ reading, dark }: Props) {
         </div>
       </motion.section>
 
+      {/* AI Guide Banner */}
+      <AnimatePresence>
+        {currentHint && (
+          <motion.div
+            key={`reading-hint-${presentation.currentIndex}`}
+            initial={{ opacity: 0, y: -8, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -8, scale: 0.98 }}
+            transition={{ type: 'spring', stiffness: 260, damping: 24 }}
+            style={{
+              display: 'flex', flexDirection: 'column', gap: '0.3rem',
+              position: 'relative', overflow: 'hidden',
+              background: dark
+                ? 'linear-gradient(135deg, rgba(80,40,130,0.32), rgba(255,92,138,0.12))'
+                : 'linear-gradient(135deg, rgba(220,210,255,0.55), rgba(255,220,235,0.45))',
+              border: dark ? '1px solid rgba(160,100,255,0.35)' : '1px solid rgba(160,100,255,0.28)',
+              borderRadius: '16px', padding: '1rem 1.2rem',
+              backdropFilter: 'blur(12px)',
+              boxShadow: dark ? '0 6px 28px rgba(100,50,200,0.2)' : '0 4px 20px rgba(160,100,255,0.12)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <span style={{ fontSize: '1.1rem', display: 'inline-flex' }}><IllustratedIcon lucide="Bot" size={18} /></span>
+              <span style={{
+                fontFamily: 'JetBrains Mono, monospace', fontSize: '0.56rem',
+                letterSpacing: '2.5px', textTransform: 'uppercase',
+                color: dark ? 'rgba(200,160,255,0.9)' : 'rgba(120,60,200,0.9)', fontWeight: 700,
+              }}>AI READING GUIDE</span>
+              <span style={{
+                marginLeft: 'auto', fontFamily: 'JetBrains Mono, monospace',
+                fontSize: '0.62rem', color: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.3)',
+              }}>Passage {Number(presentation.items[presentation.currentIndex]?.id ?? 0) + 1} / {presentation.items.length}</span>
+            </div>
+            <p style={{
+              margin: 0, fontFamily: 'Inter, sans-serif', fontSize: '0.9rem',
+              color: dark ? 'rgba(245,235,255,0.9)' : 'rgba(40,20,70,0.85)',
+              lineHeight: 1.6, fontWeight: 400,
+            }}>{currentHint}</p>
+            {/* Progress bar */}
+            <motion.div
+              initial={{ scaleX: 0 }} animate={{ scaleX: 1 }}
+              transition={{ duration: 10, ease: 'linear' }}
+              style={{
+                position: 'absolute', bottom: 0, left: 0, height: '2.5px', width: '100%',
+                transformOrigin: 'left', borderRadius: '0 0 16px 16px',
+                background: 'linear-gradient(90deg, rgba(160,100,255,0.8), rgba(255,92,138,0.7))',
+              }}
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
+
       {passages.length > 1 && (
         <div style={s.passageTabs}>
           {passages.map((p, i) => {
@@ -119,8 +195,14 @@ export default function ReadingView({ reading, dark }: Props) {
           ...s.readingCard,
           background: dark
             ? 'linear-gradient(160deg, rgba(16,12,23,0.88), rgba(10,18,29,0.84))'
-            : 'linear-gradient(160deg, rgba(255,255,255,0.86), rgba(247,241,231,0.88))',
-          border: dark ? '1px solid rgba(255,255,255,0.1)' : '1px solid rgba(166,120,50,0.16)',
+            : 'linear-gradient(160deg, var(--bg-card), var(--bg-card2))',
+          border: isAIGuiding
+            ? '1px solid rgba(160,100,255,0.5)'
+            : dark ? '1px solid rgba(255,255,255,0.1)' : '1px solid var(--border)',
+          boxShadow: isAIGuiding
+            ? '0 0 0 3px rgba(160,100,255,0.12), 0 16px 42px rgba(0,0,0,0.14)'
+            : '0 16px 42px rgba(0,0,0,0.14)',
+          transition: 'border 0.4s ease, box-shadow 0.4s ease',
         }}
       >
         <div style={s.leftRail}>
@@ -209,7 +291,7 @@ const s: Record<string, React.CSSProperties> = {
     color: 'rgba(255,255,255,0.62)',
   },
   statValue: {
-    fontFamily: 'Orbitron, sans-serif',
+    fontFamily: 'Inter, sans-serif',
     fontWeight: 700,
     fontSize: '0.86rem',
   },

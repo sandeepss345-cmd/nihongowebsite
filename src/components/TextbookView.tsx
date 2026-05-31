@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import { motion } from 'framer-motion'
+import IllustratedIcon from './IllustratedIcon'
 import FloatingLines from './FloatingLines'
 
 // Module-level cache — survives tab switches (component unmount/remount)
@@ -81,7 +82,7 @@ export default function TextbookView({ level }: Props) {
           </div>
 
           <div style={{ position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
-            <div style={s.uploadIcon}>📚</div>
+            <div style={s.uploadIcon}><IllustratedIcon name="book" lucide="BookOpen" size={48} /></div>
           <h3 style={s.uploadTitle}>Upload Your Textbook</h3>
           <p style={s.uploadDesc}>
             Upload your Minna no Nihongo {level.toUpperCase()} textbook PDF to reference while learning.
@@ -102,7 +103,7 @@ export default function TextbookView({ level }: Props) {
             style={{ flexDirection: 'column', gap: '4px' }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span>{uploading ? 'UPLOADING...' : '📤 CHOOSE PDF FILE'}</span>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>{uploading ? 'UPLOADING...' : <><IllustratedIcon lucide="Upload" size={14} /> CHOOSE PDF FILE</>}</span>
             </div>
             <span style={{ fontSize: '0.85rem', opacity: 0.8, letterSpacing: '2px', fontWeight: 400 }}>ファイルを選択</span>
           </motion.button>
@@ -116,7 +117,7 @@ export default function TextbookView({ level }: Props) {
           style={s.pdfWrap}
         >
           <div style={s.pdfToolbar}>
-            <span style={s.pdfLabel}>📖 {level.toUpperCase()} Textbook</span>
+            <span style={{ ...s.pdfLabel, display: 'inline-flex', alignItems: 'center', gap: '6px' }}><IllustratedIcon name="book" lucide="BookOpen" size={16} /> {level.toUpperCase()} Textbook</span>
             <motion.button
               whileHover={{ scale: 1.05 }}
               onClick={() => { setPdfUrl(null) }}
